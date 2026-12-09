@@ -19,3 +19,17 @@ playwright-report/
 __agent__/
 .remember/
 omnirush-session-*.html
+
+# Private certificates and keys
+auto.crt
+auto.key
+
+# Environment secrets
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
