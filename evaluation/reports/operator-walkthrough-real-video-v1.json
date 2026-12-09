@@ -1,0 +1,83 @@
+{
+  "reportId": "operator-walkthrough-real-video-v1",
+  "generatedAt": "2026-10-09T11:35:35.142Z",
+  "databasePath": "/mnt/c/Suraksha/.local/evaluation/real-api-validation-1791533693927/suraksha.sqlite",
+  "origin": "http://127.0.0.1:5274",
+  "siteId": "4cd1111d-316c-407a-a145-a758d28b1aee",
+  "incidentId": "9cb270ea-9a7f-44a9-a9d4-8cbb49f80f57",
+  "steps": [
+    {
+      "id": "01-login",
+      "label": "LOGIN",
+      "url": "http://127.0.0.1:5274/"
+    },
+    {
+      "id": "02-site",
+      "label": "SITE",
+      "url": "http://127.0.0.1:5274/#sites"
+    },
+    {
+      "id": "03-camera",
+      "label": "CAMERA",
+      "url": "http://127.0.0.1:5274/#cameras"
+    },
+    {
+      "id": "04-analysis",
+      "label": "ANALYSIS",
+      "url": "http://127.0.0.1:5274/#analysis"
+    },
+    {
+      "id": "05-detections",
+      "label": "DETECTIONS",
+      "url": "http://127.0.0.1:5274/#analysis"
+    },
+    {
+      "id": "06-tracks",
+      "label": "TRACKS",
+      "url": "http://127.0.0.1:5274/#analysis"
+    },
+    {
+      "id": "07-events",
+      "label": "EVENTS",
+      "url": "http://127.0.0.1:5274/#analysis"
+    },
+    {
+      "id": "08-incident",
+      "label": "INCIDENT",
+      "url": "http://127.0.0.1:5274/#incidents?incident=9cb270ea-9a7f-44a9-a9d4-8cbb49f80f57",
+      "incidentId": "9cb270ea-9a7f-44a9-a9d4-8cbb49f80f57"
+    },
+    {
+      "id": "09-why",
+      "label": "WHY",
+      "url": "http://127.0.0.1:5274/#incidents?incident=9cb270ea-9a7f-44a9-a9d4-8cbb49f80f57"
+    },
+    {
+      "id": "10-review",
+      "label": "REVIEW",
+      "url": "http://127.0.0.1:5274/#incidents?incident=9cb270ea-9a7f-44a9-a9d4-8cbb49f80f57"
+    },
+    {
+      "id": "11-investigation",
+      "label": "INVESTIGATION",
+      "url": "http://127.0.0.1:5274/#investigate"
+    },
+    {
+      "id": "12-evidence",
+      "label": "EVIDENCE",
+      "url": "http://127.0.0.1:5274/#evidence"
+    },
+    {
+      "id": "13-audit",
+      "label": "AUDIT",
+      "url": "http://127.0.0.1:5274/#administration"
+    }
+  ],
+  "evidence": {
+    "detections": "Rendered semantic-detection overlays from persisted semanticDetections.",
+    "tracks": "Rendered temporary track trajectory SVG and data-track-id references.",
+    "events": "Rendered semantic observation receipt and temporal access correlation in the persisted run.",
+    "review": "Reached human disposition panel; this walkthrough records reachability and does not imply an operator decision.",
+    "limitations": "The UI walkthrough is local browser evidence against a public-video validation database, not site commissioning or continuous RTSP acceptance."
+  }
+}

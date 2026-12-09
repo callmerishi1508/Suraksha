@@ -1,0 +1,133 @@
+{
+  "id": "semantic-golden-v1",
+  "version": "1.0.0",
+  "title": "SURAKSHA semantic contract golden control",
+  "kind": "synthetic_control",
+  "license": "SURAKSHA internal test fixture",
+  "provenance": "Deterministic local fixture; no camera or customer footage.",
+  "frameCount": 7,
+  "videoCount": 1,
+  "classes": ["person", "vehicle", "backpack", "book", "bottle", "laptop", "phone"],
+  "scenarios": [
+    { "id": "one_person", "status": "fixture_only" },
+    { "id": "three_people", "status": "fixture_only" },
+    { "id": "ten_people", "status": "not_run" },
+    { "id": "twenty_five_people", "status": "not_run" },
+    { "id": "clear_indoor", "status": "fixture_only" },
+    { "id": "outdoor", "status": "not_run" },
+    { "id": "multiple_people", "status": "fixture_only" },
+    { "id": "crowded", "status": "not_run" },
+    { "id": "partial_occlusion", "status": "not_run" },
+    { "id": "heavy_occlusion", "status": "not_run" },
+    { "id": "small_objects", "status": "fixture_only" },
+    { "id": "distant_people", "status": "not_run" },
+    { "id": "low_light", "status": "not_run" },
+    { "id": "backlighting", "status": "not_run" },
+    { "id": "motion_blur", "status": "not_run" },
+    { "id": "camera_compression", "status": "not_run" },
+    { "id": "camera_angle_change", "status": "not_run" },
+    { "id": "stationary_people", "status": "fixture_only" },
+    { "id": "fast_moving_people", "status": "not_run" },
+    { "id": "partially_hidden_objects", "status": "not_run" },
+    { "id": "frame_entry_exit", "status": "fixture_only" },
+    { "id": "long_duration", "status": "not_run" }
+  ],
+  "groundTruth": [
+    {
+      "frameId": "g1",
+      "trackId": "P-001",
+      "category": "person",
+      "bbox": { "x": 0.1, "y": 0.3, "width": 0.15, "height": 0.4 }
+    },
+    {
+      "frameId": "g2",
+      "trackId": "P-001",
+      "category": "person",
+      "bbox": { "x": 0.25, "y": 0.3, "width": 0.15, "height": 0.4 }
+    },
+    {
+      "frameId": "g3",
+      "trackId": "P-001",
+      "category": "person",
+      "bbox": { "x": 0.4, "y": 0.3, "width": 0.15, "height": 0.4 }
+    },
+    {
+      "frameId": "g1",
+      "trackId": "P-002",
+      "category": "person",
+      "bbox": { "x": 0.7, "y": 0.3, "width": 0.12, "height": 0.35 }
+    },
+    {
+      "frameId": "g2",
+      "trackId": "P-002",
+      "category": "person",
+      "bbox": { "x": 0.68, "y": 0.3, "width": 0.12, "height": 0.35 }
+    },
+    {
+      "frameId": "g3",
+      "trackId": "P-002",
+      "category": "person",
+      "bbox": { "x": 0.66, "y": 0.3, "width": 0.12, "height": 0.35 }
+    },
+    {
+      "frameId": "g1",
+      "trackId": "O-001",
+      "category": "backpack",
+      "bbox": { "x": 0.16, "y": 0.52, "width": 0.08, "height": 0.12 }
+    },
+    {
+      "frameId": "g2",
+      "trackId": "O-001",
+      "category": "backpack",
+      "bbox": { "x": 0.31, "y": 0.52, "width": 0.08, "height": 0.12 }
+    },
+    {
+      "frameId": "g3",
+      "trackId": "O-001",
+      "category": "backpack",
+      "bbox": { "x": 0.5, "y": 0.7, "width": 0.08, "height": 0.12 }
+    },
+    {
+      "frameId": "g1",
+      "trackId": "O-002",
+      "category": "vehicle",
+      "bbox": { "x": 0.05, "y": 0.78, "width": 0.2, "height": 0.16 }
+    },
+    {
+      "frameId": "g2",
+      "trackId": "O-002",
+      "category": "vehicle",
+      "bbox": { "x": 0.12, "y": 0.78, "width": 0.2, "height": 0.16 }
+    },
+    {
+      "frameId": "g3",
+      "trackId": "O-002",
+      "category": "vehicle",
+      "bbox": { "x": 0.2, "y": 0.78, "width": 0.2, "height": 0.16 }
+    },
+    {
+      "frameId": "g4",
+      "trackId": "O-003",
+      "category": "book",
+      "bbox": { "x": 0.05, "y": 0.05, "width": 0.12, "height": 0.1 }
+    },
+    {
+      "frameId": "g5",
+      "trackId": "O-004",
+      "category": "bottle",
+      "bbox": { "x": 0.25, "y": 0.05, "width": 0.08, "height": 0.16 }
+    },
+    {
+      "frameId": "g6",
+      "trackId": "O-005",
+      "category": "laptop",
+      "bbox": { "x": 0.45, "y": 0.05, "width": 0.16, "height": 0.12 }
+    },
+    {
+      "frameId": "g7",
+      "trackId": "O-006",
+      "category": "phone",
+      "bbox": { "x": 0.7, "y": 0.05, "width": 0.05, "height": 0.1 }
+    }
+  ]
+}

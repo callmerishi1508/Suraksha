@@ -1,0 +1,9 @@
+{
+  "reportId": "full-regression-failures-v3",
+  "sourceReport": "evaluation/reports/full-regression-v3.json",
+  "classification": "no_failures",
+  "failureCount": 0,
+  "newSemanticRegressionNames": [],
+  "priorWslControl": "evaluation/reports/full-regression-v2.json",
+  "promotionState": "registered"
+}

@@ -1,0 +1,165 @@
+{
+  "reportId": "schema11-acceptance-attempt-2026-10-15",
+  "generatedAt": "2026-10-15T19:09:26Z",
+  "decision": "BLOCKED_SCHEMA11_NOT_ACCEPTED",
+  "modelState": "REGISTERED",
+  "architectureExpansion": false,
+  "environment": {
+    "host": "WSL2 Linux",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "platform": "linux",
+    "arch": "x64",
+    "defaultNode": "v22.23.3",
+    "acceptanceNode": "v24.21.0",
+    "nativeWindowsAvailable": false,
+    "wineAvailable": false,
+    "powershellAvailable": false
+  },
+  "freshReceipts": {
+    "schema11WindowsRelease": "NOT_GENERATED_NATIVE_WINDOWS_UNAVAILABLE",
+    "schema11WindowsRegression": "NOT_GENERATED_NATIVE_WINDOWS_UNAVAILABLE",
+    "schema11Rtsp": "NOT_GENERATED_NATIVE_WINDOWS_UNAVAILABLE",
+    "schema11BackupRestore": "NOT_GENERATED_NATIVE_WINDOWS_UNAVAILABLE",
+    "schema11PackagedOperator": "NOT_GENERATED_NATIVE_WINDOWS_UNAVAILABLE"
+  },
+  "localChecks": [
+    {
+      "id": "model-install",
+      "command": "npm run semantic:model:install",
+      "status": "PASSED_LOCAL_VERIFICATION",
+      "detail": "Registered YOLOX-S model already installed and verified."
+    },
+    {
+      "id": "media-install",
+      "command": "npm run media:install",
+      "status": "BLOCKED_PLATFORM",
+      "detail": "The project installer is Windows-only; no runtime was installed or replaced."
+    },
+    {
+      "id": "browser-install",
+      "command": "npm run test:browser:install",
+      "status": "PASSED_LOCAL_SETUP",
+      "detail": "Command exited successfully; this does not prove packaged acceptance."
+    },
+    {
+      "id": "source-schema",
+      "command": "npm exec --yes --package=node@24.21.0 -- node --input-type=module -e ...",
+      "status": "PASSED",
+      "detail": "Source reports schemaVersion 11 on Node v24.21.0 linux x64."
+    },
+    {
+      "id": "release-preflight",
+      "command": "npm exec --yes --package=node@24.21.0 -- node scripts/release-preflight.mjs",
+      "status": "BLOCKED_PLATFORM",
+      "detail": "Build the Windows desktop using Windows Node 24 and the project-local Windows Electron installation."
+    },
+    {
+      "id": "focused-schema11",
+      "command": "npm exec --yes --package=node@24.21.0 -- node --test --test-concurrency=1 tests/captures.test.mjs tests/sources.test.mjs tests/streams.test.mjs tests/integrations.test.mjs tests/live-analysis.test.mjs tests/live-recording-retention.test.mjs",
+      "status": "PASSED",
+      "tests": 93,
+      "passed": 93,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "id": "full-linux-regression",
+      "command": "npm exec --yes --package=node@24.21.0 -- node --test --test-concurrency=1 tests/*.test.mjs",
+      "status": "FAILED_NOT_RELEASE_ACCEPTANCE",
+      "tests": 339,
+      "passed": 308,
+      "failed": 22,
+      "skipped": 9,
+      "detail": "The 22 failures are the audited Windows FFmpeg/publication cases; 9 tests remain platform/fixture skipped."
+    },
+    {
+      "id": "browser-fixture",
+      "command": "SURAKSHA_TEST_RTSP_FIXTURE=1 SURAKSHA_TEST_ANALYSIS_FIXTURE=1 npm run test:browser",
+      "status": "FAILED_PLATFORM",
+      "detail": "Synthetic RTSP broker could not start from the Windows PE executable on Linux."
+    },
+    {
+      "id": "browser-baseline",
+      "command": "npm run test:browser",
+      "status": "PASSED_WITH_SKIPS_NOT_ACCEPTANCE",
+      "passed": 19,
+      "failed": 0,
+      "skipped": 6
+    },
+    {
+      "id": "desktop-tests",
+      "command": "npm run test:desktop",
+      "status": "PASSED_WITH_SKIPS_NOT_ACCEPTANCE",
+      "tests": 17,
+      "passed": 9,
+      "failed": 0,
+      "skipped": 8
+    },
+    {
+      "id": "vite-build",
+      "command": "npm exec --yes --package=node@24.21.0 -- node node_modules/vite/bin/vite.js build",
+      "status": "PASSED_LOCAL_WEB_BUILD"
+    },
+    {
+      "id": "desktop-build",
+      "command": "npm run build:desktop",
+      "status": "BLOCKED_PLATFORM",
+      "detail": "Build the Windows desktop using Windows Node 24 and the project-local Windows Electron installation."
+    },
+    {
+      "id": "historical-verifier-control",
+      "command": "npm exec --yes --package=node@24.21.0 -- node scripts/verify-release.mjs --directory release/Suraksha-win32-x64",
+      "status": "PASSED_HISTORICAL_ONLY",
+      "schemaVersion": 9,
+      "manifestPinned": false,
+      "detail": "This receipt is explicitly excluded from schema-11 acceptance."
+    },
+    {
+      "id": "intake-procedure-tests",
+      "command": "Node 24 syntax checks plus tests/evaluation.test.mjs",
+      "status": "PASSED_FAIL_CLOSED_CHECKS",
+      "tests": 5,
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "detail": "No media, annotations, registration receipt or evaluation output was created."
+    }
+  ],
+  "remainingPrerequisites": {
+    "windowsExecution": [
+      "Native Windows x64 or supported Windows CI runner",
+      "Node 24.x and project-local Electron 44.5.1",
+      "Pinned FFmpeg and separately provisioned/versioned MediaMTX v1.21.1",
+      "Schema-11 preflight, package, zero-skip regression, desktop and browser receipts",
+      "Persisted recording retention and isolated backup/restore receipts"
+    ],
+    "authorizedLiveSource": [
+      "Source-owner authorization",
+      "Permitted recording purpose and test window",
+      "Credential handling approval",
+      "Retention/deletion decision",
+      "Permission for interruption, reconnect and restart drills"
+    ],
+    "representativeData": [
+      "Original footage outside the repository",
+      "Consent or license records and original SHA-256",
+      "Completed derivative manifest and scenario coverage",
+      "Frame-level annotations with stable within-sequence track IDs",
+      "Separate authorization-control metadata"
+    ],
+    "independentReview": [
+      "Independent reviewer identity",
+      "Named adjudicator",
+      "Disagreement report and resolutions",
+      "Adjudicated annotation manifest hash",
+      "annotationReview.status = adjudicated"
+    ]
+  },
+  "historicalEvidenceExcluded": [
+    "release-preflight-windows-v2.json",
+    "release-verification-windows-v2.json",
+    "windows-full-regression-v4.log",
+    "windows-desktop-tests-v4.log",
+    "windows-browser-tests-v3.log"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "reportId": "authorized-representative-status-v1",
+  "generatedAt": "2026-10-12",
+  "status": "intake_kit_ready_no_assets_registered",
+  "plan": "evaluation/datasets/authorized-representative-v1-plan.json",
+  "datasetId": "authorized-representative-v1",
+  "datasetVersion": "1.0.0",
+  "registeredAssets": 0,
+  "authorizedMediaAvailable": false,
+  "licenseOrAuthorizationRecords": 0,
+  "scenarioCoverage": {
+    "passed": 0,
+    "failed": 0,
+    "notRun": 16,
+    "blockedByEnvironment": 0
+  },
+  "blocker": "No authorized local or appropriately licensed representative footage has been supplied or registered. Public Wikimedia footage remains a separate public control baseline.",
+  "intakeKit": "evaluation/AUTHORIZED_FOOTAGE_INTAKE_KIT.md",
+  "manifestTemplate": "evaluation/datasets/authorized-representative-v1-manifest.template.json",
+  "ledger": "evaluation/reports/external-evidence-blocker-ledger-v1.json",
+  "nextRequirement": "Register immutable source media, provenance/authorization records, hashes and independently adjudicated annotations without fabricating coverage.",
+  "promotionState": "registered"
+}

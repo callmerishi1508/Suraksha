@@ -1,0 +1,50 @@
+{
+  "reportId": "input-robustness-v1",
+  "generatedAt": "2026-10-09T08:11:58.610Z",
+  "source": {
+    "id": "hong-kong-pasejo",
+    "license": "CC BY-SA 4.0",
+    "author": "RG72",
+    "mediaSha256": "5d15fffccf4ffbc95c8a1a56f7a7f83373bdfee162118192e38e9cb4b82da894",
+    "sourceDimensions": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "comparison": [
+    {
+      "label": "bounded_rejection",
+      "status": "failed",
+      "errorCode": "SEMANTIC_FRAME_DIMENSIONS",
+      "error": "Semantic detector frame dimensions are outside the bounded range.",
+      "wallClockMs": 2182.891361,
+      "dimensions": {
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "label": "controlled_resize_to_1280",
+      "status": "completed",
+      "frames": 11,
+      "detections": 34,
+      "tracks": 6,
+      "situations": 5,
+      "averageInferenceMs": 416.7503940909089,
+      "p95InferenceMs": 540.4464069999995,
+      "wallClockMs": 5191.349072999999,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      }
+    }
+  ],
+  "decision": {
+    "currentDefault": "bounded_rejection",
+    "controlledResizeStatus": "measured_runtime_only",
+    "accuracyComparison": "not_available_without_matching annotations",
+    "rationale": "The current default remains fail-closed rejection. Controlled resize is measured as a separately labeled preprocessing experiment and is not silently applied or treated as an accuracy improvement.",
+    "nextStep": "Annotate matched original/resized keyframes before considering a configurable preprocessing policy."
+  },
+  "promotionState": "registered"
+}

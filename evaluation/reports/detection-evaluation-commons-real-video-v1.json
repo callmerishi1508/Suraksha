@@ -1,0 +1,42 @@
+{
+  "reportId": "detection-evaluation-commons-real-video-v1",
+  "status": "public_control_only",
+  "sourceReport": "evaluation/reports/commons-real-video-v1.json",
+  "modelState": "registered",
+  "acceptedScope": {
+    "clipsRegistered": 5,
+    "clipsCompleted": 4,
+    "preservedFailures": 1,
+    "annotatedObjects": 11,
+    "annotatedKeyframes": 6
+  },
+  "overall": {
+    "precision": 0.6667,
+    "recall": 0.7273,
+    "meanIoU": 0.8205,
+    "map": 0.8636,
+    "falsePositives": 4,
+    "falseNegatives": 3
+  },
+  "perClass": {
+    "person": {
+      "precision": 0.6364,
+      "recall": 0.7,
+      "f1": 0.6667,
+      "meanIoU": 0.81
+    },
+    "vehicle": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "meanIoU": 0.8935
+    }
+  },
+  "calibration": {
+    "ece": 0.2936,
+    "interpretation": "Sparse public control only; raw model confidence is not event confidence or risk priority."
+  },
+  "errorAnalysisStatus": "pending_representative_annotations",
+  "promotionEvidence": false,
+  "nextRequirement": "Annotate longer authorized sequences, all visible supported classes and reviewed occlusion/blur/lighting cases."
+}

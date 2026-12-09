@@ -1,0 +1,40 @@
+{
+  "reportVersion": "semantic-gate-status-v1",
+  "generatedAt": "2026-10-06T00:00:00.000Z",
+  "model": "yolox-s-coco@2022nov",
+  "artifactSha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+  "promotionState": "registered",
+  "gates": {
+    "modelArtifactHash": { "status": "passed", "evidence": "semantic:model:install" },
+    "licenseProvenance": { "status": "passed", "evidence": "docs/MODEL_PROVENANCE.md" },
+    "contractAndPipelineTests": {
+      "status": "passed",
+      "evidence": "tests/evaluation.test.mjs, tests/semantic-pipeline.test.mjs"
+    },
+    "failureInjection": { "status": "passed", "evidence": "tests/semantic-failure.test.mjs" },
+    "syntheticBenchmarkHarness": {
+      "status": "passed",
+      "evidence": "evaluation/reports/semantic-baseline.json"
+    },
+    "cpuRuntimeBaseline": {
+      "status": "passed",
+      "evidence": "evaluation/reports/semantic-runtime-baseline.json"
+    },
+    "representativeLocalVideo": {
+      "status": "not_run",
+      "reason": "Authorized representative footage has not been registered."
+    },
+    "realRtspWorkflow": {
+      "status": "blocked_by_environment",
+      "reason": "Repository RTSP fixture requires Windows FFmpeg/MediaMTX tooling in this WSL session."
+    },
+    "windowsDesktopWorkflow": {
+      "status": "blocked_by_environment",
+      "reason": "Windows Node 24 release/build/preflight policy cannot execute in this WSL session."
+    },
+    "productionPromotion": {
+      "status": "blocked",
+      "reason": "Promotion requires authorized local evaluation, realistic scenarios and Windows/RTSP validation."
+    }
+  }
+}

@@ -1,0 +1,1171 @@
+{
+  "evaluationVersion": "suraksha-evaluation-v1",
+  "generatedAt": "2026-10-09T11:41:32.846Z",
+  "model": {
+    "contractVersion": "suraksha-intelligence-contract-v1",
+    "providerId": "opencv-zoo",
+    "modelId": "yolox-s-coco",
+    "version": "2022nov",
+    "artifactSha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+    "status": "registered",
+    "runtime": "cpu",
+    "capabilities": ["detection", "supported_classes", "cpu_inference"],
+    "input": {
+      "media": "png-frame",
+      "colorSpace": "rgb",
+      "minimumWidth": 32,
+      "minimumHeight": 32
+    },
+    "outputSchemaVersion": "v1",
+    "license": {
+      "name": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/opencv/opencv_zoo/main/models/object_detection_yolox/LICENSE",
+      "reviewStatus": "cleared",
+      "evidenceRef": "docs/MODEL_PROVENANCE.md"
+    },
+    "failureModes": [
+      "COCO-trained detector has not been site-calibrated.",
+      "Small-object and occlusion performance is unmeasured for the local site.",
+      "No identity, intent, threat or criminality classification is available."
+    ]
+  },
+  "dataset": {
+    "id": "semantic-golden-v1",
+    "version": "1.0.0",
+    "title": "SURAKSHA semantic contract golden control",
+    "kind": "synthetic_control",
+    "license": "SURAKSHA internal test fixture",
+    "provenance": "Deterministic local fixture; no camera or customer footage.",
+    "frameCount": 7,
+    "videoCount": 1,
+    "scenarios": [
+      {
+        "id": "one_person",
+        "status": "fixture_only"
+      },
+      {
+        "id": "three_people",
+        "status": "fixture_only"
+      },
+      {
+        "id": "ten_people",
+        "status": "not_run"
+      },
+      {
+        "id": "twenty_five_people",
+        "status": "not_run"
+      },
+      {
+        "id": "clear_indoor",
+        "status": "fixture_only"
+      },
+      {
+        "id": "outdoor",
+        "status": "not_run"
+      },
+      {
+        "id": "multiple_people",
+        "status": "fixture_only"
+      },
+      {
+        "id": "crowded",
+        "status": "not_run"
+      },
+      {
+        "id": "partial_occlusion",
+        "status": "not_run"
+      },
+      {
+        "id": "heavy_occlusion",
+        "status": "not_run"
+      },
+      {
+        "id": "small_objects",
+        "status": "fixture_only"
+      },
+      {
+        "id": "distant_people",
+        "status": "not_run"
+      },
+      {
+        "id": "low_light",
+        "status": "not_run"
+      },
+      {
+        "id": "backlighting",
+        "status": "not_run"
+      },
+      {
+        "id": "motion_blur",
+        "status": "not_run"
+      },
+      {
+        "id": "camera_compression",
+        "status": "not_run"
+      },
+      {
+        "id": "camera_angle_change",
+        "status": "not_run"
+      },
+      {
+        "id": "stationary_people",
+        "status": "fixture_only"
+      },
+      {
+        "id": "fast_moving_people",
+        "status": "not_run"
+      },
+      {
+        "id": "partially_hidden_objects",
+        "status": "not_run"
+      },
+      {
+        "id": "frame_entry_exit",
+        "status": "fixture_only"
+      },
+      {
+        "id": "long_duration",
+        "status": "not_run"
+      }
+    ],
+    "classes": ["person", "vehicle", "backpack", "book", "bottle", "laptop", "phone"]
+  },
+  "configuration": {
+    "id": "semantic-golden-v1-config",
+    "version": "1.0.0",
+    "iouThreshold": 0.5,
+    "confidenceThreshold": 0.35,
+    "trackingIouThreshold": 0.5,
+    "operatingConditions": ["synthetic_control dataset", "CPU-only metric harness"],
+    "expectedClasses": ["person", "vehicle", "backpack", "book", "bottle", "laptop", "phone"],
+    "canonicalMappings": {
+      "vehicle": "car, motorcycle, bus, train, truck",
+      "phone": "cell phone"
+    }
+  },
+  "runtime": {
+    "provider": "fixture_predictions",
+    "selectedProvider": "cpu",
+    "fallbackProvider": null,
+    "fallbackReason": null,
+    "detectorVersion": "fixture-predictions-v1"
+  },
+  "hardware": {
+    "platform": "linux",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "logicalCores": 12,
+    "totalMemoryBytes": 8163377152,
+    "process": "v24.21.0"
+  },
+  "detection": {
+    "metricVersion": "suraksha-evaluation-v1",
+    "method": "greedy-frame-class-IoU; AP uses interpolated 11-point precision-recall; canonical classes are evaluated after mapping",
+    "iouThreshold": 0.5,
+    "overall": {
+      "predictions": 16,
+      "groundTruth": 16,
+      "truePositives": 16,
+      "falsePositives": 0,
+      "falseNegatives": 0,
+      "meanIoU": 1,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "map": 1
+    },
+    "perClass": {
+      "person": {
+        "predictions": 6,
+        "groundTruth": 6,
+        "truePositives": 6,
+        "falsePositives": 0,
+        "falseNegatives": 0,
+        "meanIoU": 0.9999999999999999,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "vehicle": {
+        "predictions": 3,
+        "groundTruth": 3,
+        "truePositives": 3,
+        "falsePositives": 0,
+        "falseNegatives": 0,
+        "meanIoU": 1.0000000000000004,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "backpack": {
+        "predictions": 3,
+        "groundTruth": 3,
+        "truePositives": 3,
+        "falsePositives": 0,
+        "falseNegatives": 0,
+        "meanIoU": 0.9999999999999997,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "book": {
+        "predictions": 1,
+        "groundTruth": 1,
+        "truePositives": 1,
+        "falsePositives": 0,
+        "falseNegatives": 0,
+        "meanIoU": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "bottle": {
+        "predictions": 1,
+        "groundTruth": 1,
+        "truePositives": 1,
+        "falsePositives": 0,
+        "falseNegatives": 0,
+        "meanIoU": 1.0000000000000009,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "laptop": {
+        "predictions": 1,
+        "groundTruth": 1,
+        "truePositives": 1,
+        "falsePositives": 0,
+        "falseNegatives": 0,
+        "meanIoU": 0.9999999999999997,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "phone": {
+        "predictions": 1,
+        "groundTruth": 1,
+        "truePositives": 1,
+        "falsePositives": 0,
+        "falseNegatives": 0,
+        "meanIoU": 1.0000000000000018,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    "confidence": {
+      "count": 16,
+      "minimum": 0.61,
+      "maximum": 0.91,
+      "mean": 0.7943749999999998,
+      "p50": 0.8,
+      "p95": 0.89
+    },
+    "canonicalMappings": {
+      "vehicle": "car, motorcycle, bus, train, truck",
+      "phone": "cell phone"
+    }
+  },
+  "tracking": {
+    "metricVersion": "tracking-metrics-v2",
+    "method": "HOTA follows TrackEval-style global association alignment and Hungarian matching across IoU thresholds 0.05–0.95; IDF1/MOTA/MOTP use frame-wise greedy IoU assignment by canonical category without identity interpolation",
+    "hota": 1,
+    "hotaAtConfiguredThreshold": 1,
+    "hotaDetectionAccuracyAtConfiguredThreshold": 1,
+    "hotaAssociationAccuracyAtConfiguredThreshold": 1,
+    "hotaByThreshold": [
+      {
+        "threshold": 0.05,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.1,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.15,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.2,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.25,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.3,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.35,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.4,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.45,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.5,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.55,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.6,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.65,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.7,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.75,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.8,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.85,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.9,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      },
+      {
+        "threshold": 0.95,
+        "detectionAccuracy": 1,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 1,
+        "hota": 1
+      }
+    ],
+    "idf1": 1,
+    "mota": 1,
+    "motp": 1,
+    "idTruePositive": 16,
+    "idFalsePositive": 0,
+    "idFalseNegative": 0,
+    "idSwitches": 0,
+    "fragmentations": 0,
+    "trackLosses": 0,
+    "trackRecoveries": 0,
+    "evaluatedFrames": 7,
+    "groundTruthObjects": 16
+  },
+  "calibration": {
+    "metricVersion": "suraksha-evaluation-v1",
+    "method": "ten equal-width confidence bins; accuracy means matched at configured IoU threshold",
+    "expectedCalibrationError": 0.205625,
+    "bins": [
+      {
+        "lower": 0,
+        "upper": 0.1,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.3,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.3,
+        "upper": 0.4,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.7,
+        "count": 2,
+        "meanConfidence": 0.645,
+        "accuracy": 1
+      },
+      {
+        "lower": 0.7,
+        "upper": 0.8,
+        "count": 5,
+        "meanConfidence": 0.742,
+        "accuracy": 1
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "count": 8,
+        "meanConfidence": 0.85,
+        "accuracy": 1
+      },
+      {
+        "lower": 0.9,
+        "upper": 1,
+        "count": 1,
+        "meanConfidence": 0.91,
+        "accuracy": 1
+      }
+    ],
+    "limitations": [
+      "Calibration requires representative labeled data; synthetic calibration must not be promoted as site evidence."
+    ]
+  },
+  "latency": {
+    "count": 0,
+    "averageMs": 0,
+    "p50Ms": null,
+    "p95Ms": null,
+    "p99Ms": null,
+    "maximumMs": null
+  },
+  "failureTests": [
+    {
+      "id": "camera_disconnected",
+      "expected": "Sampling stops or becomes unavailable; no stale frame is treated as current.",
+      "status": "covered_by_existing_source_tests",
+      "evidence": "camera-preview disconnect tests and network lease termination tests",
+      "limitation": "Not a Windows RTSP semantic end-to-end run."
+    },
+    {
+      "id": "stream_stalled",
+      "expected": "Freshness becomes stale and no new semantic result is committed.",
+      "status": "covered_by_existing_source_tests",
+      "evidence": "stale delivery, stalled health probe and network freshness tests",
+      "limitation": "Not a Windows RTSP semantic end-to-end run."
+    },
+    {
+      "id": "bad_frame",
+      "expected": "Frame is rejected with an explicit semantic frame error.",
+      "status": "passed"
+    },
+    {
+      "id": "real_video_input_dimensions",
+      "expected": "A real clip exceeding the bounded PNG dimensions fails closed with SEMANTIC_FRAME_DIMENSIONS and no substitute inference.",
+      "status": "passed",
+      "classification": "unsupported_input_dimensions",
+      "evidence": "commons-real-video-v1 hong-kong-pasejo",
+      "followUp": "Measure an explicitly labeled resize-to-1280 comparison before considering preprocessing changes."
+    },
+    {
+      "id": "missing_frame",
+      "expected": "Gap is disclosed and continuity is not silently bridged.",
+      "status": "covered_by_existing_gap_tests",
+      "evidence": "visual-change receipt-gap tests reset continuity",
+      "limitation": "Semantic detector sequence-gap behavior remains to be measured on RTSP."
+    },
+    {
+      "id": "corrupted_input",
+      "expected": "Inference fails without substitute detections or incidents.",
+      "status": "passed"
+    },
+    {
+      "id": "model_missing",
+      "expected": "Run fails with SEMANTIC_MODEL_UNAVAILABLE and commits no inference.",
+      "status": "passed"
+    },
+    {
+      "id": "model_load_failure",
+      "expected": "Run fails with a provider/model load error and commits no inference.",
+      "status": "passed",
+      "evidence": "Injected provider session failure returns SEMANTIC_MODEL_LOAD_FAILED, commits no semantic detections and appends analysis.failed audit."
+    },
+    {
+      "id": "model_timeout",
+      "expected": "Frame inference stops at the configured timeout.",
+      "status": "passed"
+    },
+    {
+      "id": "slow_inference",
+      "expected": "Latency is recorded and timeout behavior is explicit.",
+      "status": "passed"
+    },
+    {
+      "id": "queue_overload",
+      "expected": "No unbounded queue is created; admission returns ANALYSIS_BUSY.",
+      "status": "covered_by_existing_analysis_tests"
+    },
+    {
+      "id": "database_unavailable",
+      "expected": "Commit fails closed and does not claim semantic success.",
+      "status": "covered_by_audit_failure_tests",
+      "evidence": "audit/database failure tests roll back analysis and preserve failed state",
+      "limitation": "A physically unavailable database process was not injected into an RTSP run."
+    },
+    {
+      "id": "storage_full",
+      "expected": "Evidence/storage failure remains visible and does not fabricate retained evidence.",
+      "status": "covered_by_existing_storage_tests",
+      "evidence": "capture storage budget, worker failure and cleanup retry tests",
+      "limitation": "Long-run semantic evidence growth remains unmeasured."
+    },
+    {
+      "id": "tracking_loss",
+      "expected": "Track continuity is broken or marked uncertain; IDs are not silently reused.",
+      "status": "passed",
+      "evidence": "Semantic pipeline gap test records trackLosses=1, trackRecoveries=0, creates a new temporary ID and preserves a continuity limitation."
+    },
+    {
+      "id": "confidence_below_threshold",
+      "expected": "Detection is filtered and no unsupported event is created.",
+      "status": "passed",
+      "evidence": "YOLOX output-decoder threshold test removes a 0.2 candidate at the 0.35 threshold and retains a 0.9 candidate."
+    },
+    {
+      "id": "invalid_geometry",
+      "expected": "Zone is rejected before analysis admission.",
+      "status": "covered_by_existing_analysis_tests"
+    },
+    {
+      "id": "duplicate_event",
+      "expected": "Duplicate event identity is rejected or deduplicated without a second incident.",
+      "status": "passed",
+      "evidence": "Semantic analysis admission rejects duplicate access event IDs with INVALID_BODY."
+    },
+    {
+      "id": "stale_event",
+      "expected": "Event outside correlation tolerance does not suppress or create an unsupported match.",
+      "status": "passed",
+      "evidence": "Persisted semantic stale-access control creates one review situation and zero suppressions."
+    }
+  ],
+  "repeatability": {
+    "status": "repeatable_input_digest",
+    "digest": "a519d2202785503e98a463e3438ec61806926c7f44bbc4f3c74f72f7d9b327f7",
+    "repeats": 1
+  },
+  "promotion": {
+    "state": "registered",
+    "eligible": false,
+    "reason": "Synthetic control fixture only; representative local video evaluation is not complete."
+  },
+  "receipt": {
+    "contractVersion": "suraksha-intelligence-contract-v1",
+    "type": "evaluation_receipt",
+    "evaluationId": "semantic-golden-v1-config",
+    "evaluationVersion": "suraksha-evaluation-v1",
+    "generatedAt": "2026-10-09T11:41:32.846Z",
+    "model": {
+      "contractVersion": "suraksha-intelligence-contract-v1",
+      "providerId": "opencv-zoo",
+      "modelId": "yolox-s-coco",
+      "version": "2022nov",
+      "artifactSha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+      "status": "registered",
+      "runtime": "cpu",
+      "capabilities": ["detection", "supported_classes", "cpu_inference"],
+      "input": {
+        "media": "png-frame",
+        "colorSpace": "rgb",
+        "minimumWidth": 32,
+        "minimumHeight": 32
+      },
+      "outputSchemaVersion": "v1",
+      "license": {
+        "name": "Apache-2.0",
+        "source": "https://raw.githubusercontent.com/opencv/opencv_zoo/main/models/object_detection_yolox/LICENSE",
+        "reviewStatus": "cleared",
+        "evidenceRef": "docs/MODEL_PROVENANCE.md"
+      },
+      "failureModes": [
+        "COCO-trained detector has not been site-calibrated.",
+        "Small-object and occlusion performance is unmeasured for the local site.",
+        "No identity, intent, threat or criminality classification is available."
+      ]
+    },
+    "dataset": {
+      "id": "semantic-golden-v1",
+      "version": "1.0.0",
+      "frameCount": 7
+    },
+    "metrics": {
+      "detection": {
+        "metricVersion": "suraksha-evaluation-v1",
+        "method": "greedy-frame-class-IoU; AP uses interpolated 11-point precision-recall; canonical classes are evaluated after mapping",
+        "iouThreshold": 0.5,
+        "overall": {
+          "predictions": 16,
+          "groundTruth": 16,
+          "truePositives": 16,
+          "falsePositives": 0,
+          "falseNegatives": 0,
+          "meanIoU": 1,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "map": 1
+        },
+        "perClass": {
+          "person": {
+            "predictions": 6,
+            "groundTruth": 6,
+            "truePositives": 6,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "meanIoU": 0.9999999999999999,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "vehicle": {
+            "predictions": 3,
+            "groundTruth": 3,
+            "truePositives": 3,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "meanIoU": 1.0000000000000004,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "backpack": {
+            "predictions": 3,
+            "groundTruth": 3,
+            "truePositives": 3,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "meanIoU": 0.9999999999999997,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "book": {
+            "predictions": 1,
+            "groundTruth": 1,
+            "truePositives": 1,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "meanIoU": 1,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "bottle": {
+            "predictions": 1,
+            "groundTruth": 1,
+            "truePositives": 1,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "meanIoU": 1.0000000000000009,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "laptop": {
+            "predictions": 1,
+            "groundTruth": 1,
+            "truePositives": 1,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "meanIoU": 0.9999999999999997,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "phone": {
+            "predictions": 1,
+            "groundTruth": 1,
+            "truePositives": 1,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "meanIoU": 1.0000000000000018,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          }
+        },
+        "confidence": {
+          "count": 16,
+          "minimum": 0.61,
+          "maximum": 0.91,
+          "mean": 0.7943749999999998,
+          "p50": 0.8,
+          "p95": 0.89
+        },
+        "canonicalMappings": {
+          "vehicle": "car, motorcycle, bus, train, truck",
+          "phone": "cell phone"
+        }
+      },
+      "tracking": {
+        "metricVersion": "tracking-metrics-v2",
+        "method": "HOTA follows TrackEval-style global association alignment and Hungarian matching across IoU thresholds 0.05–0.95; IDF1/MOTA/MOTP use frame-wise greedy IoU assignment by canonical category without identity interpolation",
+        "hota": 1,
+        "hotaAtConfiguredThreshold": 1,
+        "hotaDetectionAccuracyAtConfiguredThreshold": 1,
+        "hotaAssociationAccuracyAtConfiguredThreshold": 1,
+        "hotaByThreshold": [
+          {
+            "threshold": 0.05,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.1,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.15,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.2,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.25,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.3,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.35,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.4,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.45,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.5,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.55,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.6,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.65,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.7,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.75,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.8,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.85,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.9,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          },
+          {
+            "threshold": 0.95,
+            "detectionAccuracy": 1,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 1,
+            "hota": 1
+          }
+        ],
+        "idf1": 1,
+        "mota": 1,
+        "motp": 1,
+        "idTruePositive": 16,
+        "idFalsePositive": 0,
+        "idFalseNegative": 0,
+        "idSwitches": 0,
+        "fragmentations": 0,
+        "trackLosses": 0,
+        "trackRecoveries": 0,
+        "evaluatedFrames": 7,
+        "groundTruthObjects": 16
+      },
+      "calibration": {
+        "metricVersion": "suraksha-evaluation-v1",
+        "method": "ten equal-width confidence bins; accuracy means matched at configured IoU threshold",
+        "expectedCalibrationError": 0.205625,
+        "bins": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "count": 0,
+            "meanConfidence": 0,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "count": 0,
+            "meanConfidence": 0,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "count": 0,
+            "meanConfidence": 0,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "count": 0,
+            "meanConfidence": 0,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "count": 0,
+            "meanConfidence": 0,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "count": 0,
+            "meanConfidence": 0,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "count": 2,
+            "meanConfidence": 0.645,
+            "accuracy": 1
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "count": 5,
+            "meanConfidence": 0.742,
+            "accuracy": 1
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "count": 8,
+            "meanConfidence": 0.85,
+            "accuracy": 1
+          },
+          {
+            "lower": 0.9,
+            "upper": 1,
+            "count": 1,
+            "meanConfidence": 0.91,
+            "accuracy": 1
+          }
+        ],
+        "limitations": [
+          "Calibration requires representative labeled data; synthetic calibration must not be promoted as site evidence."
+        ]
+      },
+      "latency": {
+        "count": 0,
+        "averageMs": 0,
+        "p50Ms": null,
+        "p95Ms": null,
+        "p99Ms": null,
+        "maximumMs": null
+      }
+    },
+    "operatingConditions": ["synthetic_control dataset", "CPU-only metric harness"],
+    "limitations": [
+      "Benchmark scope and scenario coverage are limited to the registered dataset manifest.",
+      "Accuracy and calibration results must not be generalized beyond the recorded dataset and configuration."
+    ],
+    "configuration": {
+      "id": "semantic-golden-v1-config",
+      "version": "1.0.0",
+      "iouThreshold": 0.5,
+      "confidenceThreshold": 0.35,
+      "trackingIouThreshold": 0.5,
+      "operatingConditions": ["synthetic_control dataset", "CPU-only metric harness"],
+      "expectedClasses": ["person", "vehicle", "backpack", "book", "bottle", "laptop", "phone"],
+      "canonicalMappings": {
+        "vehicle": "car, motorcycle, bus, train, truck",
+        "phone": "cell phone"
+      }
+    },
+    "runtime": {
+      "provider": "fixture_predictions",
+      "selectedProvider": "cpu",
+      "fallbackProvider": null,
+      "fallbackReason": null,
+      "detectorVersion": "fixture-predictions-v1"
+    },
+    "hardware": {
+      "platform": "linux",
+      "kernel": "6.6.87.2-microsoft-standard-WSL2",
+      "logicalCores": 12,
+      "totalMemoryBytes": 8163377152,
+      "process": "v24.21.0"
+    },
+    "failureTests": [
+      {
+        "id": "camera_disconnected",
+        "expected": "Sampling stops or becomes unavailable; no stale frame is treated as current.",
+        "status": "covered_by_existing_source_tests",
+        "evidence": "camera-preview disconnect tests and network lease termination tests",
+        "limitation": "Not a Windows RTSP semantic end-to-end run."
+      },
+      {
+        "id": "stream_stalled",
+        "expected": "Freshness becomes stale and no new semantic result is committed.",
+        "status": "covered_by_existing_source_tests",
+        "evidence": "stale delivery, stalled health probe and network freshness tests",
+        "limitation": "Not a Windows RTSP semantic end-to-end run."
+      },
+      {
+        "id": "bad_frame",
+        "expected": "Frame is rejected with an explicit semantic frame error.",
+        "status": "passed"
+      },
+      {
+        "id": "real_video_input_dimensions",
+        "expected": "A real clip exceeding the bounded PNG dimensions fails closed with SEMANTIC_FRAME_DIMENSIONS and no substitute inference.",
+        "status": "passed",
+        "classification": "unsupported_input_dimensions",
+        "evidence": "commons-real-video-v1 hong-kong-pasejo",
+        "followUp": "Measure an explicitly labeled resize-to-1280 comparison before considering preprocessing changes."
+      },
+      {
+        "id": "missing_frame",
+        "expected": "Gap is disclosed and continuity is not silently bridged.",
+        "status": "covered_by_existing_gap_tests",
+        "evidence": "visual-change receipt-gap tests reset continuity",
+        "limitation": "Semantic detector sequence-gap behavior remains to be measured on RTSP."
+      },
+      {
+        "id": "corrupted_input",
+        "expected": "Inference fails without substitute detections or incidents.",
+        "status": "passed"
+      },
+      {
+        "id": "model_missing",
+        "expected": "Run fails with SEMANTIC_MODEL_UNAVAILABLE and commits no inference.",
+        "status": "passed"
+      },
+      {
+        "id": "model_load_failure",
+        "expected": "Run fails with a provider/model load error and commits no inference.",
+        "status": "passed",
+        "evidence": "Injected provider session failure returns SEMANTIC_MODEL_LOAD_FAILED, commits no semantic detections and appends analysis.failed audit."
+      },
+      {
+        "id": "model_timeout",
+        "expected": "Frame inference stops at the configured timeout.",
+        "status": "passed"
+      },
+      {
+        "id": "slow_inference",
+        "expected": "Latency is recorded and timeout behavior is explicit.",
+        "status": "passed"
+      },
+      {
+        "id": "queue_overload",
+        "expected": "No unbounded queue is created; admission returns ANALYSIS_BUSY.",
+        "status": "covered_by_existing_analysis_tests"
+      },
+      {
+        "id": "database_unavailable",
+        "expected": "Commit fails closed and does not claim semantic success.",
+        "status": "covered_by_audit_failure_tests",
+        "evidence": "audit/database failure tests roll back analysis and preserve failed state",
+        "limitation": "A physically unavailable database process was not injected into an RTSP run."
+      },
+      {
+        "id": "storage_full",
+        "expected": "Evidence/storage failure remains visible and does not fabricate retained evidence.",
+        "status": "covered_by_existing_storage_tests",
+        "evidence": "capture storage budget, worker failure and cleanup retry tests",
+        "limitation": "Long-run semantic evidence growth remains unmeasured."
+      },
+      {
+        "id": "tracking_loss",
+        "expected": "Track continuity is broken or marked uncertain; IDs are not silently reused.",
+        "status": "passed",
+        "evidence": "Semantic pipeline gap test records trackLosses=1, trackRecoveries=0, creates a new temporary ID and preserves a continuity limitation."
+      },
+      {
+        "id": "confidence_below_threshold",
+        "expected": "Detection is filtered and no unsupported event is created.",
+        "status": "passed",
+        "evidence": "YOLOX output-decoder threshold test removes a 0.2 candidate at the 0.35 threshold and retains a 0.9 candidate."
+      },
+      {
+        "id": "invalid_geometry",
+        "expected": "Zone is rejected before analysis admission.",
+        "status": "covered_by_existing_analysis_tests"
+      },
+      {
+        "id": "duplicate_event",
+        "expected": "Duplicate event identity is rejected or deduplicated without a second incident.",
+        "status": "passed",
+        "evidence": "Semantic analysis admission rejects duplicate access event IDs with INVALID_BODY."
+      },
+      {
+        "id": "stale_event",
+        "expected": "Event outside correlation tolerance does not suppress or create an unsupported match.",
+        "status": "passed",
+        "evidence": "Persisted semantic stale-access control creates one review situation and zero suppressions."
+      }
+    ],
+    "repeatability": {
+      "status": "repeatable_input_digest",
+      "digest": "a519d2202785503e98a463e3438ec61806926c7f44bbc4f3c74f72f7d9b327f7",
+      "repeats": 1
+    }
+  }
+}

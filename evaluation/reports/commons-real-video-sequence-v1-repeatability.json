@@ -1,0 +1,69 @@
+{
+  "reportId": "commons-real-video-sequence-v1-repeatability",
+  "generatedAt": "2026-10-12T16:24:38.869Z",
+  "sourceReports": [
+    "evaluation/reports/commons-real-video-sequence-v1-repeat-1.json",
+    "evaluation/reports/commons-real-video-sequence-v1-repeat-2.json"
+  ],
+  "datasetId": "commons-real-video-sequence-v1",
+  "modelArtifactSha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+  "provenance": {
+    "firstDerivativeHashesVerified": true,
+    "secondDerivativeHashesVerified": true,
+    "sourceMediaSha256Equal": true
+  },
+  "repeatability": {
+    "repeats": 2,
+    "metricIdentity": true,
+    "runtimeLatencyIdentity": false,
+    "conclusion": "Detection/tracking outputs and counts were identical across two unchanged-detector runs; latency remains runtime-variable."
+  },
+  "runs": [
+    {
+      "path": "evaluation/reports/commons-real-video-sequence-v1-repeat-1.json",
+      "metrics": {
+        "predictions": 19,
+        "groundTruth": 18,
+        "truePositives": 12,
+        "falsePositives": 7,
+        "falseNegatives": 6,
+        "meanIoU": 0.8229775406935324,
+        "precision": 0.631578947368421,
+        "recall": 0.6666666666666666,
+        "hota": 0.44161463938257334,
+        "idf1": 0.6486486486486487,
+        "mota": 0.2777777777777778,
+        "motp": 0.8229775406935324,
+        "frames": 18,
+        "detections": 19,
+        "tracks": 2,
+        "averageInferenceMs": 410.63524088888903
+      }
+    },
+    {
+      "path": "evaluation/reports/commons-real-video-sequence-v1-repeat-2.json",
+      "metrics": {
+        "predictions": 19,
+        "groundTruth": 18,
+        "truePositives": 12,
+        "falsePositives": 7,
+        "falseNegatives": 6,
+        "meanIoU": 0.8229775406935324,
+        "precision": 0.631578947368421,
+        "recall": 0.6666666666666666,
+        "hota": 0.44161463938257334,
+        "idf1": 0.6486486486486487,
+        "mota": 0.2777777777777778,
+        "motp": 0.8229775406935324,
+        "frames": 18,
+        "detections": 19,
+        "tracks": 2,
+        "averageInferenceMs": 382.5932991666667
+      }
+    }
+  ],
+  "limitations": [
+    "Two repeats on one public single-person sequence do not establish representative or promotion-grade performance.",
+    "Runtime latency is expected to vary across processes and is reported separately from output identity."
+  ]
+}

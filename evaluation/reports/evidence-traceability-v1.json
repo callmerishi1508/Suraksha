@@ -1,0 +1,28 @@
+{
+  "reportId": "evidence-traceability-v1",
+  "status": "single_camera_validated",
+  "validationRun": "real-api-validation-1791533693927",
+  "chain": [
+    "capture_frame",
+    "semantic_detection",
+    "semantic_track",
+    "semantic_event",
+    "derived_situation",
+    "incident_read",
+    "semantic_evidence",
+    "human_review",
+    "audit"
+  ],
+  "checks": [
+    "detection retains frameId, trackId, model and raw confidence",
+    "track retains detection references and trajectory",
+    "event basis retains track/frame references",
+    "situation retains WHY facts/inferences/interpretation/human decision",
+    "incident returns related events, detections, track and evidence",
+    "evidence retains frame hash, receipt time and retention state",
+    "review revision and reviewer are persisted",
+    "analysis and review actions are audited"
+  ],
+  "notClaimed": ["legal evidence validity", "identity certainty", "cross-camera continuity"],
+  "promotionState": "registered"
+}

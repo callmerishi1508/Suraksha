@@ -1,0 +1,46 @@
+{
+  "reportId": "failure-coverage-v1",
+  "status": "local_core_corpus_validated_external_source_gates_pending",
+  "source": "evaluation/failure-cases-v1.json",
+  "passedOrCovered": [
+    "bad_frame",
+    "real_video_input_dimensions",
+    "corrupted_input",
+    "model_missing",
+    "model_timeout",
+    "slow_inference",
+    "queue_overload",
+    "invalid_geometry",
+    "duplicate_event",
+    "stale_event",
+    "camera_disconnected",
+    "stream_stalled",
+    "missing_frame",
+    "database_unavailable",
+    "storage_full",
+    "model_load_failure",
+    "tracking_loss",
+    "confidence_below_threshold",
+    "persisted_low_confidence_no_event_audit",
+    "persisted_track_loss_metrics_and_audit",
+    "provider_load_retry_ownership",
+    "tracking_known_answer_fixtures"
+  ],
+  "remainingNotRun": [
+    "persisted_track_loss_operator_detail",
+    "provider_failure_recovery_in_real_runtime",
+    "resource_exhaustion",
+    "database_failure_during_semantic_commit",
+    "storage_failure_during_semantic_evidence",
+    "RTSP_decoder_disconnect_reconnect",
+    "Windows_publication_and_release"
+  ],
+  "knownFailureBehavior": {
+    "invalidDimensions": "Fails closed with SEMANTIC_FRAME_DIMENSIONS; no substitute inference.",
+    "missingModel": "Fails with SEMANTIC_MODEL_UNAVAILABLE; no semantic rows committed.",
+    "timeout": "Fails at configured inference boundary; no partial semantic result committed.",
+    "authorizedAccess": "Suppresses the situation with an explicit explanation.",
+    "ambiguousAccess": "Creates a review situation with ambiguous correlation; does not suppress."
+  },
+  "nextRequirement": "Repeat source and storage controls in the Windows RTSP environment, run the accessibility checklist, and preserve user-visible operator evidence; resource exhaustion and database/storage fault injection remain separate local gaps."
+}

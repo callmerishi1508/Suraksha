@@ -1,0 +1,114 @@
+[
+  {
+    "frameId": "g1",
+    "trackId": "P-001",
+    "category": "person",
+    "score": 0.91,
+    "bbox": { "x": 0.1, "y": 0.3, "width": 0.15, "height": 0.4 }
+  },
+  {
+    "frameId": "g2",
+    "trackId": "P-001",
+    "category": "person",
+    "score": 0.89,
+    "bbox": { "x": 0.25, "y": 0.3, "width": 0.15, "height": 0.4 }
+  },
+  {
+    "frameId": "g3",
+    "trackId": "P-001",
+    "category": "person",
+    "score": 0.87,
+    "bbox": { "x": 0.4, "y": 0.3, "width": 0.15, "height": 0.4 }
+  },
+  {
+    "frameId": "g1",
+    "trackId": "P-002",
+    "category": "person",
+    "score": 0.84,
+    "bbox": { "x": 0.7, "y": 0.3, "width": 0.12, "height": 0.35 }
+  },
+  {
+    "frameId": "g2",
+    "trackId": "P-002",
+    "category": "person",
+    "score": 0.82,
+    "bbox": { "x": 0.68, "y": 0.3, "width": 0.12, "height": 0.35 }
+  },
+  {
+    "frameId": "g3",
+    "trackId": "P-002",
+    "category": "person",
+    "score": 0.8,
+    "bbox": { "x": 0.66, "y": 0.3, "width": 0.12, "height": 0.35 }
+  },
+  {
+    "frameId": "g1",
+    "trackId": "O-001",
+    "category": "backpack",
+    "score": 0.76,
+    "bbox": { "x": 0.16, "y": 0.52, "width": 0.08, "height": 0.12 }
+  },
+  {
+    "frameId": "g2",
+    "trackId": "O-001",
+    "category": "backpack",
+    "score": 0.74,
+    "bbox": { "x": 0.31, "y": 0.52, "width": 0.08, "height": 0.12 }
+  },
+  {
+    "frameId": "g3",
+    "trackId": "O-001",
+    "category": "backpack",
+    "score": 0.72,
+    "bbox": { "x": 0.5, "y": 0.7, "width": 0.08, "height": 0.12 }
+  },
+  {
+    "frameId": "g1",
+    "trackId": "O-002",
+    "category": "vehicle",
+    "score": 0.88,
+    "bbox": { "x": 0.05, "y": 0.78, "width": 0.2, "height": 0.16 }
+  },
+  {
+    "frameId": "g2",
+    "trackId": "O-002",
+    "category": "vehicle",
+    "score": 0.86,
+    "bbox": { "x": 0.12, "y": 0.78, "width": 0.2, "height": 0.16 }
+  },
+  {
+    "frameId": "g3",
+    "trackId": "O-002",
+    "category": "vehicle",
+    "score": 0.84,
+    "bbox": { "x": 0.2, "y": 0.78, "width": 0.2, "height": 0.16 }
+  },
+  {
+    "frameId": "g4",
+    "trackId": "O-003",
+    "category": "book",
+    "score": 0.68,
+    "bbox": { "x": 0.05, "y": 0.05, "width": 0.12, "height": 0.1 }
+  },
+  {
+    "frameId": "g5",
+    "trackId": "O-004",
+    "category": "bottle",
+    "score": 0.7,
+    "bbox": { "x": 0.25, "y": 0.05, "width": 0.08, "height": 0.16 }
+  },
+  {
+    "frameId": "g6",
+    "trackId": "O-005",
+    "category": "laptop",
+    "score": 0.79,
+    "bbox": { "x": 0.45, "y": 0.05, "width": 0.16, "height": 0.12 }
+  },
+  {
+    "frameId": "g7",
+    "trackId": "O-006",
+    "category": "phone",
+    "score": 0.61,
+    "bbox": { "x": 0.7, "y": 0.05, "width": 0.05, "height": 0.1 }
+  }
+]

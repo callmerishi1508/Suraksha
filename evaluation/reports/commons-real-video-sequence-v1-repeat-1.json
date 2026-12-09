@@ -1,0 +1,488 @@
+{
+  "reportId": "commons-real-video-sequence-v1",
+  "generatedAt": "2026-10-12T15:49:26.350Z",
+  "dataset": {
+    "id": "commons-real-video-sequence-v1",
+    "version": "1.0.0",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Walking_in_the_sands.webm",
+    "mediaSha256": "f0d21f5f6e085cb8f613b02803b99c4b01a2d002300872760df2a8d5580114ef",
+    "sourceMediaSha256": "f0d21f5f6e085cb8f613b02803b99c4b01a2d002300872760df2a8d5580114ef",
+    "derivativeManifest": ".local/evaluation/media/walking-in-sands-api-frames/manifest.json",
+    "annotationStatus": "ai_assisted_single_reviewer_pending_adjudication",
+    "reviewedFrames": 18,
+    "tracks": 1
+  },
+  "provenance": {
+    "sourceFrameCount": 536,
+    "sampledDerivativeCount": 18,
+    "derivativeHashesVerified": true,
+    "hashChecks": [
+      {
+        "frameId": "frame-001",
+        "sha256": "133cb7b9ac565bd7524eb9c88503f440df7085053a466bfff45686cab5778bb2",
+        "bytes": 308826
+      },
+      {
+        "frameId": "frame-002",
+        "sha256": "8f8fc30c11a9f8b77d56dec1cfdf1115cbef10c5a4f14d7e31471dd5d823347e",
+        "bytes": 350886
+      },
+      {
+        "frameId": "frame-003",
+        "sha256": "4a905d9e04fd0f6e956bff5b79147336a1bea606bb6af0144864093417af630b",
+        "bytes": 366591
+      },
+      {
+        "frameId": "frame-004",
+        "sha256": "7bd4ab10854338c62c1355237692b7ed74fc346316f12a9489f0939b321a8a2a",
+        "bytes": 352548
+      },
+      {
+        "frameId": "frame-005",
+        "sha256": "44a5d66de61babdf80666e6651bd05782e778c937b2f7241c1254684e4a23bcc",
+        "bytes": 333830
+      },
+      {
+        "frameId": "frame-006",
+        "sha256": "97debb013750753507824c97bdc20fdcaab2e15d711f9aa25ce03c5482b90fbb",
+        "bytes": 323920
+      },
+      {
+        "frameId": "frame-007",
+        "sha256": "fb43cec4e8332906ae9dc1545a944cce9e454fe3b3f3d79df8484097a8b26dcf",
+        "bytes": 335174
+      },
+      {
+        "frameId": "frame-008",
+        "sha256": "fad0457e3354a5dccd7ad598ce8fc6c64b01ec53d5c3d2c750286677732b25c9",
+        "bytes": 340547
+      },
+      {
+        "frameId": "frame-009",
+        "sha256": "d28f814a1dc6cbc01627d9f1248d0d2fbe138fc1b0478ea6edc0d72148109150",
+        "bytes": 343245
+      },
+      {
+        "frameId": "frame-010",
+        "sha256": "4224af24ff53a83051d7e7b6e9f2c14cc23cc64a2364c610bf60d701211116b4",
+        "bytes": 301474
+      },
+      {
+        "frameId": "frame-011",
+        "sha256": "a51701f78544e0f16b81c94b53c0d3a853809df8f4684453d2f105f7907d5a3a",
+        "bytes": 310377
+      },
+      {
+        "frameId": "frame-012",
+        "sha256": "fc8c4bfadecbea612a4ccb1d19e4d6624d8dc57c8b2b6f3b1a103de231bd7c9a",
+        "bytes": 331809
+      },
+      {
+        "frameId": "frame-013",
+        "sha256": "02431dc853c941ddf7be15f7706571727968055cae70fb26702395616c1e1eab",
+        "bytes": 336055
+      },
+      {
+        "frameId": "frame-014",
+        "sha256": "663e8679c06c8fc24ccf5ed733811c48b34276007cb8057a3e9c7fc8d22e0c9b",
+        "bytes": 284038
+      },
+      {
+        "frameId": "frame-015",
+        "sha256": "2c47757fadda798e14ead37dfd9baaf47ff8af5a8500506747f27f29496038ff",
+        "bytes": 332941
+      },
+      {
+        "frameId": "frame-016",
+        "sha256": "68d167746b78fd1b70a7386897a3d1b5e61fab514587e48bda70453668d28ff7",
+        "bytes": 337813
+      },
+      {
+        "frameId": "frame-017",
+        "sha256": "6307e9f4b49c84e81eb795aa69270a5f4d827f12b9b323476d2cb8bc9e2abc88",
+        "bytes": 320807
+      },
+      {
+        "frameId": "frame-018",
+        "sha256": "b53f9a537a011638eb19d2dac73358ff7e2fc0e823cb76df001f14412e0515d2",
+        "bytes": 324088
+      }
+    ],
+    "reviewerCount": 1,
+    "adjudication": "Independent adjudication is pending; use for engineering sequence checks and error review only."
+  },
+  "model": {
+    "contractVersion": "suraksha-intelligence-contract-v1",
+    "providerId": "opencv-zoo",
+    "modelId": "yolox-s-coco",
+    "version": "2022nov",
+    "artifactSha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+    "status": "registered",
+    "runtime": "cpu",
+    "capabilities": ["detection", "supported_classes", "cpu_inference"],
+    "input": {
+      "media": "png-frame",
+      "colorSpace": "rgb",
+      "minimumWidth": 32,
+      "minimumHeight": 32
+    },
+    "outputSchemaVersion": "v1",
+    "license": {
+      "name": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/opencv/opencv_zoo/main/models/object_detection_yolox/LICENSE",
+      "reviewStatus": "cleared",
+      "evidenceRef": "docs/MODEL_PROVENANCE.md"
+    },
+    "failureModes": [
+      "COCO-trained detector has not been site-calibrated.",
+      "Small-object and occlusion performance is unmeasured for the local site.",
+      "No identity, intent, threat or criminality classification is available."
+    ]
+  },
+  "configuration": {
+    "id": "commons-real-video-sequence-v1-config",
+    "version": "1.0.0",
+    "iouThreshold": 0.5,
+    "confidenceThreshold": 0.35,
+    "trackingIouThreshold": 0.5,
+    "operatingConditions": [
+      "public Creative Commons video",
+      "reviewed 1-second sampled sequence",
+      "CPU-only"
+    ],
+    "expectedClasses": ["person"],
+    "canonicalMappings": {}
+  },
+  "runtime": {
+    "frames": 18,
+    "detections": 19,
+    "tracks": 2,
+    "situations": 1,
+    "inferenceMs": 9044.90656,
+    "averageInferenceMs": 410.63524088888903,
+    "modelInferenceMs": 7391.434336000002,
+    "orchestrationMs": 1653.4722239999974,
+    "fps": 1.9900703098031784,
+    "runtime": "cpu",
+    "provider": "cpu",
+    "cpu": {
+      "userMs": 46035.76,
+      "systemMs": 605.254,
+      "utilizationPercent": 42.97171165764555,
+      "logicalCores": 12
+    },
+    "latency": {
+      "averageMs": 410.63524088888903,
+      "p50Ms": 398.18780700000025,
+      "p95Ms": 668.6304680000012,
+      "p99Ms": 668.6304680000012,
+      "maximumMs": 951.0004360000003
+    },
+    "framesDropped": 0,
+    "queueDepth": 0,
+    "streams": 1,
+    "rssBytes": 275460096,
+    "memoryProfile": {
+      "rssStartBytes": 74842112,
+      "rssEndBytes": 275460096,
+      "rssGrowthBytes": 200617984,
+      "peakRssBytes": 275460096,
+      "heapUsedStartBytes": 6979096,
+      "heapUsedEndBytes": 7613848,
+      "heapUsedGrowthBytes": 634752
+    },
+    "trackLosses": 0,
+    "trackRecoveries": 0
+  },
+  "detection": {
+    "metricVersion": "suraksha-evaluation-v1",
+    "method": "greedy-frame-class-IoU; AP uses interpolated 11-point precision-recall; canonical classes are evaluated after mapping",
+    "iouThreshold": 0.5,
+    "overall": {
+      "predictions": 19,
+      "groundTruth": 18,
+      "truePositives": 12,
+      "falsePositives": 7,
+      "falseNegatives": 6,
+      "meanIoU": 0.8229775406935324,
+      "precision": 0.631578947368421,
+      "recall": 0.6666666666666666,
+      "f1": 0.6486486486486486,
+      "map": 0.4848484848484848
+    },
+    "perClass": {
+      "person": {
+        "predictions": 19,
+        "groundTruth": 18,
+        "truePositives": 12,
+        "falsePositives": 7,
+        "falseNegatives": 6,
+        "meanIoU": 0.8229775406935324,
+        "precision": 0.631578947368421,
+        "recall": 0.6666666666666666,
+        "f1": 0.6486486486486486
+      }
+    },
+    "confidence": {
+      "count": 19,
+      "minimum": 0.443690440989883,
+      "maximum": 0.9237685315941064,
+      "mean": 0.8835021851568914,
+      "p50": 0.9095878633793291,
+      "p95": 0.9184237940586399
+    },
+    "canonicalMappings": {}
+  },
+  "tracking": {
+    "metricVersion": "tracking-metrics-v2",
+    "method": "HOTA follows TrackEval-style global association alignment and Hungarian matching across IoU thresholds 0.05–0.95; IDF1/MOTA/MOTP use frame-wise greedy IoU assignment by canonical category without identity interpolation",
+    "hota": 0.44161463938257334,
+    "hotaAtConfiguredThreshold": 0.4898979485566356,
+    "hotaDetectionAccuracyAtConfiguredThreshold": 0.48,
+    "hotaAssociationAccuracyAtConfiguredThreshold": 0.5,
+    "hotaByThreshold": [
+      {
+        "threshold": 0.05,
+        "detectionAccuracy": 0.7619047619047619,
+        "associationAccuracy": 0.8,
+        "localizationAccuracy": 0.6615932856512329,
+        "hota": 0.7807200583588266
+      },
+      {
+        "threshold": 0.1,
+        "detectionAccuracy": 0.6818181818181818,
+        "associationAccuracy": 0.7142857142857143,
+        "localizationAccuracy": 0.6999741851876392,
+        "hota": 0.6978631577988531
+      },
+      {
+        "threshold": 0.15,
+        "detectionAccuracy": 0.6818181818181818,
+        "associationAccuracy": 0.7142857142857143,
+        "localizationAccuracy": 0.6999741851876392,
+        "hota": 0.6978631577988531
+      },
+      {
+        "threshold": 0.2,
+        "detectionAccuracy": 0.5416666666666666,
+        "associationAccuracy": 0.5652173913043478,
+        "localizationAccuracy": 0.7803602585914524,
+        "hota": 0.5533167449931866
+      },
+      {
+        "threshold": 0.25,
+        "detectionAccuracy": 0.5416666666666666,
+        "associationAccuracy": 0.5652173913043478,
+        "localizationAccuracy": 0.7803602585914524,
+        "hota": 0.5533167449931866
+      },
+      {
+        "threshold": 0.3,
+        "detectionAccuracy": 0.48,
+        "associationAccuracy": 0.5,
+        "localizationAccuracy": 0.8229775406935324,
+        "hota": 0.4898979485566356
+      },
+      {
+        "threshold": 0.35,
+        "detectionAccuracy": 0.48,
+        "associationAccuracy": 0.5,
+        "localizationAccuracy": 0.8229775406935324,
+        "hota": 0.4898979485566356
+      },
+      {
+        "threshold": 0.4,
+        "detectionAccuracy": 0.48,
+        "associationAccuracy": 0.5,
+        "localizationAccuracy": 0.8229775406935324,
+        "hota": 0.4898979485566356
+      },
+      {
+        "threshold": 0.45,
+        "detectionAccuracy": 0.48,
+        "associationAccuracy": 0.5,
+        "localizationAccuracy": 0.8229775406935324,
+        "hota": 0.4898979485566356
+      },
+      {
+        "threshold": 0.5,
+        "detectionAccuracy": 0.48,
+        "associationAccuracy": 0.5,
+        "localizationAccuracy": 0.8229775406935324,
+        "hota": 0.4898979485566356
+      },
+      {
+        "threshold": 0.55,
+        "detectionAccuracy": 0.4230769230769231,
+        "associationAccuracy": 0.44,
+        "localizationAccuracy": 0.848436199838795,
+        "hota": 0.43145549730400484
+      },
+      {
+        "threshold": 0.6,
+        "detectionAccuracy": 0.4230769230769231,
+        "associationAccuracy": 0.44,
+        "localizationAccuracy": 0.848436199838795,
+        "hota": 0.43145549730400484
+      },
+      {
+        "threshold": 0.65,
+        "detectionAccuracy": 0.4230769230769231,
+        "associationAccuracy": 0.44,
+        "localizationAccuracy": 0.848436199838795,
+        "hota": 0.43145549730400484
+      },
+      {
+        "threshold": 0.7,
+        "detectionAccuracy": 0.37037037037037035,
+        "associationAccuracy": 0.38461538461538464,
+        "localizationAccuracy": 0.864899780312447,
+        "hota": 0.3774256780481986
+      },
+      {
+        "threshold": 0.75,
+        "detectionAccuracy": 0.32142857142857145,
+        "associationAccuracy": 0.3333333333333333,
+        "localizationAccuracy": 0.8830858007141278,
+        "hota": 0.3273268353539886
+      },
+      {
+        "threshold": 0.8,
+        "detectionAccuracy": 0.23333333333333334,
+        "associationAccuracy": 0.2413793103448276,
+        "localizationAccuracy": 0.9122872551632881,
+        "hota": 0.23732222626728364
+      },
+      {
+        "threshold": 0.85,
+        "detectionAccuracy": 0.1935483870967742,
+        "associationAccuracy": 0.20000000000000004,
+        "localizationAccuracy": 0.929595388874672,
+        "hota": 0.1967477507351859
+      },
+      {
+        "threshold": 0.9,
+        "detectionAccuracy": 0.1935483870967742,
+        "associationAccuracy": 0.20000000000000004,
+        "localizationAccuracy": 0.929595388874672,
+        "hota": 0.1967477507351859
+      },
+      {
+        "threshold": 0.95,
+        "detectionAccuracy": 0.027777777777777776,
+        "associationAccuracy": 0.02857142857142857,
+        "localizationAccuracy": 0.9512620793108567,
+        "hota": 0.02817180849095055
+      }
+    ],
+    "idf1": 0.6486486486486487,
+    "mota": 0.2777777777777778,
+    "motp": 0.8229775406935324,
+    "idTruePositive": 12,
+    "idFalsePositive": 7,
+    "idFalseNegative": 6,
+    "idSwitches": 0,
+    "fragmentations": 3,
+    "trackLosses": 6,
+    "trackRecoveries": 1,
+    "evaluatedFrames": 18,
+    "groundTruthObjects": 18
+  },
+  "calibration": {
+    "metricVersion": "suraksha-evaluation-v1",
+    "method": "ten equal-width confidence bins; accuracy means matched at configured IoU threshold",
+    "expectedCalibrationError": 0.30610036080224895,
+    "bins": [
+      {
+        "lower": 0,
+        "upper": 0.1,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.3,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.3,
+        "upper": 0.4,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "count": 1,
+        "meanConfidence": 0.443690440989883,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.7,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.7,
+        "upper": 0.8,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "count": 5,
+        "meanConfidence": 0.8970634662738206,
+        "accuracy": 1
+      },
+      {
+        "lower": 0.9,
+        "upper": 1,
+        "count": 13,
+        "meanConfidence": 0.9121179804324577,
+        "accuracy": 0.5384615384615384
+      }
+    ],
+    "limitations": [
+      "Calibration requires representative labeled data; synthetic calibration must not be promoted as site evidence."
+    ]
+  },
+  "annotationSummary": {
+    "groundTruthObjects": 18,
+    "predictedObjects": 19,
+    "classes": ["person"],
+    "missingClasses": ["vehicle", "backpack", "book", "bottle", "laptop", "phone"]
+  },
+  "limitations": [
+    "This is one public single-person sequence sampled every 1 second; it does not establish crowded-scene, occlusion, multi-person or capacity performance.",
+    "The boxes are reviewed normalized annotations on 640x360 derivatives, not a complete annotation of every source frame.",
+    "Single-reviewer labels require independent adjudication before use as promotion-grade ground truth."
+  ],
+  "promotion": {
+    "state": "registered",
+    "eligible": false,
+    "reason": "One public single-person sequence with one reviewer is useful sequence evidence but is not representative authorized site evidence or promotion evidence."
+  }
+}

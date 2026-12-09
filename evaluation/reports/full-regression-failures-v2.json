@@ -1,0 +1,11 @@
+{
+  "reportId": "full-regression-failures-v2",
+  "sourceReport": "evaluation/reports/full-regression-v2.json",
+  "classification": "environment_blocked",
+  "failureCount": 13,
+  "failureGroup": "windows_publication_backup_recovery",
+  "representativeError": "Race-safe new-directory publication currently requires Windows Node.js.",
+  "newSemanticRegressionNames": [],
+  "requiredRecheck": "Run the unchanged suite on supported Windows Node 24 with approved project-local Windows FFmpeg/MediaMTX/Electron/publication tooling.",
+  "promotionState": "registered"
+}

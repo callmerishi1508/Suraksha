@@ -1,0 +1,13 @@
+{
+  "reportId": "release-preflight-windows-v2",
+  "generatedAt": "2026-10-13T05:44:00Z",
+  "status": "passed",
+  "platform": "win32",
+  "node": "24.21.0",
+  "electron": "44.5.1",
+  "chrome": "152.0.7977.130",
+  "schemaVersion": 9,
+  "packageVersion": "0.1.0",
+  "commandLog": "evaluation/reports/release-preflight-windows-v2.json",
+  "promotionState": "registered"
+}

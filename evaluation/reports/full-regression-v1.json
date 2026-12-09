@@ -1,0 +1,45 @@
+{
+  "reportId": "full-regression-v1",
+  "generatedAt": "2026-10-12T16:08:46Z",
+  "command": "npm test",
+  "status": "environment_blocked",
+  "tests": 294,
+  "passed": 274,
+  "failed": 13,
+  "skipped": 7,
+  "cancelled": 0,
+  "todo": 0,
+  "environment": {
+    "platform": "WSL2 Linux",
+    "windowsFfmpegFixture": "not executable in this environment",
+    "windowsMediamtxFixture": "not executable in this environment",
+    "windowsPublication": "requires Windows Node.js"
+  },
+  "failureGroups": [
+    {
+      "group": "windows_publication_backup_recovery",
+      "count": 13,
+      "effect": "Offline backup/publication and related lifecycle tests require Windows race-safe directory publication.",
+      "classification": "blocked_by_environment"
+    }
+  ],
+  "semanticTargetedRegression": {
+    "status": "passed",
+    "scope": "semantic persistence, provider-load retry/audit, persisted low-confidence no-event recovery, persisted tracking-loss metrics/audit, ambiguity/suppression/stale controls, model unavailable, timeout, invalid frame, HOTA known answers and evaluation harness"
+  },
+  "promotionState": "registered",
+  "comparisonToPrevious": {
+    "previousTests": 294,
+    "previousPassed": 265,
+    "previousFailed": 22,
+    "previousSkipped": 7,
+    "newTests": 0,
+    "newTestsPassed": 0,
+    "existingFailureNamesIntroduced": [],
+    "resolvedPreviousEnvironmentFailure": null,
+    "recurrence": "The retention/orphan test passed after changing its observation to await bounded asynchronous purge completion; this is a test-observation correction, not a product stability proof.",
+    "resolvedPreviousFailures": 9,
+    "interpretation": "Nine previously blocked decoder-dependent tests pass in the current Node 24/Linux environment. The remaining 13 failures are Windows race-safe publication/backup prerequisites; no semantic failure name is present."
+  },
+  "nextRequirement": "Repeat npm test on Windows Node 24 with approved local FFmpeg/MediaMTX and project-local publication tooling."
+}

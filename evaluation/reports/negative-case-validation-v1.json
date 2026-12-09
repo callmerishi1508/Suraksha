@@ -1,0 +1,46 @@
+{
+  "reportId": "negative-case-validation-v1",
+  "status": "passed_for_current_single_camera_contract",
+  "validationRun": "real-api-validation-1791533693927",
+  "source": "walking-in-sands",
+  "controls": [
+    {
+      "case": "no_authorization",
+      "input": "No access event supplied",
+      "situations": 1,
+      "suppressed": 0,
+      "outcome": "review situation created",
+      "explanation": "No matching confirmed authorized access event was temporally correlated."
+    },
+    {
+      "case": "confirmed_authorization",
+      "input": "Access event within configured tolerance, authorizationState=confirmed",
+      "situations": 0,
+      "suppressed": 1,
+      "outcome": "no incident created",
+      "explanation": "Alert suppressed because a matching authorized access event was observed within the configured time tolerance."
+    },
+    {
+      "case": "ambiguous_authorization",
+      "input": "Access event within tolerance, authorizationState=ambiguous",
+      "situations": 1,
+      "suppressed": 0,
+      "outcome": "review situation created",
+      "explanation": "A matching access event was ambiguous; the situation remains a human review lead."
+    },
+    {
+      "case": "stale_authorization",
+      "input": "Confirmed access event outside configured tolerance",
+      "situations": 1,
+      "suppressed": 0,
+      "outcome": "review situation created",
+      "explanation": "No matching confirmed authorized access event was temporally correlated."
+    }
+  ],
+  "audit": {
+    "analysisRequested": true,
+    "humanReview": true,
+    "evidenceRetainedForNoMatch": 18
+  },
+  "promotionState": "registered"
+}

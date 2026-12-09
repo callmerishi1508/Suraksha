@@ -1,0 +1,355 @@
+{
+  "reportId": "external-evidence-blocker-ledger-schema11-v1",
+  "generatedAt": "2026-10-17T15:16:57Z",
+  "modelState": "registered",
+  "architectureFreeze": {
+    "status": "active",
+    "preservedContracts": [
+      "semantic detector and uncertainty contracts",
+      "anonymous temporary tracking and continuity limits",
+      "spatial event and access-correlation contracts",
+      "persisted situations, incidents, review revisions, evidence and audit",
+      "public-control, authorized-representative, runtime, RTSP and acceptance evidence separation"
+    ],
+    "deferred": [
+      "pose",
+      "action recognition",
+      "Re-ID",
+      "advanced anomaly detection",
+      "prediction",
+      "digital twin"
+    ],
+    "promotion": "blocked; YOLOX-S remains REGISTERED"
+  },
+  "sourceTraceability": {
+    "status": "IMMUTABLE_TREE_ID_APPROVED_FOR_CURRENT_ACCEPTANCE",
+    "manifest": "evaluation/reports/source-traceability-manifest-2026-10-17.json",
+    "gitDirectoryPresent": false,
+    "revision": null,
+    "remote": null,
+    "alternateAuthoritativeCheckoutFound": false,
+    "sourceTreeSha256": "9ec2229cde311029cd54bb9568a426a3614382c03829535b365b0720316517fa",
+    "sourceFileCount": 201,
+    "sourceTotalBytes": 3894261,
+    "approval": {
+      "status": "approved",
+      "approvedAt": "2026-10-17T15:16:57Z",
+      "scope": "Current SURAKSHA schema-11 acceptance process only.",
+      "sourceTreeSha256": "9ec2229cde311029cd54bb9568a426a3614382c03829535b365b0720316517fa",
+      "packageLockSha256": "84f465a82dce4fd6d93ce9ee213e1c6398d0f8e49d130acec3312209070fc45f"
+    }
+  },
+  "localExecution": {
+    "environment": {
+      "defaultNode": "v22.23.3",
+      "acceptanceNode": "v24.21.0",
+      "platform": "linux",
+      "arch": "x64",
+      "nativeWindowsAvailable": false,
+      "powershellAvailable": false,
+      "pwshAvailable": false,
+      "cmdAvailable": false,
+      "wineAvailable": false
+    },
+    "passedControls": [
+      "schema source check reports 11 under Node 24",
+      "npm ls --depth=0",
+      "semantic model hash verification",
+      "browser install command",
+      "format check",
+      "ESLint",
+      "Vite production build",
+      "authorized/evaluation tests: 11 passed, 0 failed, 0 skipped"
+    ],
+    "blockedOrNonAcceptance": [
+      "release preflight could not open node_modules/electron/dist/version",
+      "desktop build requires native Windows Node 24 and project-local Windows Electron",
+      "media installer is Windows-only and failed closed",
+      "full Linux regression: 345 total, 314 passed, 22 failed, 9 skipped",
+      "RTSP browser fixture could not start its Windows broker",
+      "desktop tests: 17 total, 9 passed, 0 failed, 8 skipped",
+      "backup/restore lifecycle was not run; only CLI help was checked"
+    ],
+    "latestAlignmentReport": "evaluation/reports/schema11-external-acceptance-alignment-2026-10-17.md"
+  },
+  "schema11ReleaseAcceptance": {
+    "status": "BLOCKED_SCHEMA11_NOT_ACCEPTED",
+    "currentSourceSchema": 11,
+    "historicalReceiptsExcluded": [
+      "release-preflight-windows-v2.json",
+      "release-verification-windows-v2.json",
+      "windows-full-regression-v4.log",
+      "windows-desktop-tests-v4.log",
+      "windows-browser-tests-v3.log"
+    ],
+    "requiredEvidence": [
+      "source-traceability manifest and recorded manifest hash",
+      "native Windows Node 24 runtime receipt",
+      "Electron 44.5.1 and project-local dependency receipt",
+      "schema-11 migration and full regression TAP log with zero skips",
+      "schema-11 packaged manifest and portable verification",
+      "packaged YOLOX-S model hash/load receipt",
+      "FFmpeg/MediaMTX fixture receipt",
+      "persisted recording retention and backup/restore receipt",
+      "packaged browser/operator walkthrough"
+    ],
+    "latestAttempt": "evaluation/reports/schema11-acceptance-attempt-2026-10-15.json",
+    "latestAlignmentReport": "evaluation/reports/schema11-external-acceptance-alignment-2026-10-17.md",
+    "externalGatesRemainSeparate": [
+      "authorized actual RTSP source",
+      "representative authorized annotated footage",
+      "independent annotation adjudication",
+      "persisted RTSP capacity and stability",
+      "human accessibility/operator sign-off"
+    ]
+  },
+  "entries": [
+    {
+      "id": "authorized-footage",
+      "gate": "Authorized representative footage",
+      "owner": "User/data owner and recording operator",
+      "status": "BLOCKED_USER_INPUT",
+      "missingEvidence": "No authorized_local media has been registered. Schema-2 intake tooling and fail-closed validation are ready; public Creative Commons clips remain control evidence only.",
+      "kind": "data_and_user_authorization",
+      "nextAction": "Record consenting-participant or authorized local-camera sequences using the intake kit, preserve hash-addressed consent/license and review records, hash originals, and register a schema-2 manifest.",
+      "procedure": "evaluation/AUTHORIZED_FOOTAGE_INTAKE_KIT.md; evaluation/reports/authorized-intake-readiness-2026-10-15-v2.md; node scripts/register-authorized-dataset.mjs --manifest <manifest.json> --media-root <media-root> --authorization-root <controlled-evidence-root>",
+      "expectedArtifact": "Printed registeredManifestPath and registration-receipt.json under .local/evaluation/authorized/<dataset-id>/<version>/, plus immutable media/derivative hashes and authorization records under a controlled local evaluation directory",
+      "acceptanceCriteria": "Every source asset has consent/license basis, owner, date, permitted use, original SHA-256, transform provenance and explicit scenario status.",
+      "astraCanProceed": false,
+      "requiresUserInput": true
+    },
+    {
+      "id": "annotation-adjudication",
+      "gate": "Independent annotation review",
+      "owner": "Independent reviewer and named adjudicator",
+      "status": "BLOCKED_INDEPENDENT_REVIEW",
+      "missingEvidence": "The current public sequence is AI-assisted single-reviewer data with adjudication pending; no authorized sequence has two-person agreement/adjudication.",
+      "kind": "independent_human_review",
+      "nextAction": "Have an independent reviewer label the prescribed sample, compare boxes/classes/IDs/occlusion/ignore/event labels, and adjudicate disagreements without changing the original annotation silently.",
+      "procedure": "evaluation/AUTHORIZED_FOOTAGE_INTAKE_KIT.md; record reviewer and adjudication JSON beside the dataset manifest.",
+      "expectedArtifact": "annotation-review-v1.json with reviewer identities/roles, disagreement counts, adjudication decisions, timestamps and final manifest hash",
+      "acceptanceCriteria": "All promotion-relevant sequences are independently reviewed or explicitly marked unresolved; disagreements and ignore regions are traceable.",
+      "astraCanProceed": false,
+      "requiresUserInput": true
+    },
+    {
+      "id": "detection-tracking",
+      "gate": "Representative detection and sequence tracking evaluation",
+      "owner": "Astra after authorized data and adjudication are supplied",
+      "status": "YELLOW_INSUFFICIENT_DATA",
+      "missingEvidence": "Current evidence is sparse public control plus one public single-person sequence; required supported classes, multi-person continuity, occlusion and error taxonomy are incomplete.",
+      "kind": "data_and_evaluation",
+      "nextAction": "Run the unchanged detector against the authorized versioned set, then publish per-class detection, calibration, HOTA/IDF1/MOTA/MOTP, switches, fragments, loss/recovery and ranked errors.",
+      "procedure": "npm run semantic:authorized-sequence -- --manifest <registered-manifest.json> --media-root <media-root> --output <report.json>; npm run semantic:sequence-repeatability -- when two unchanged repeats exist",
+      "expectedArtifact": "authorized detection/tracking/calibration reports plus raw prediction receipts and baseline/change comparison",
+      "acceptanceCriteria": "Claims are limited to covered scenarios/classes; sequence IDs and annotation review are complete; no promotion conclusion is made from public-only or single-person data.",
+      "astraCanProceed": true,
+      "requiresUserInput": true
+    },
+    {
+      "id": "rtsp",
+      "gate": "Actual RTSP ingestion and operational semantic workflow",
+      "owner": "Supported Windows operator and authorized source owner",
+      "status": "BLOCKED_SCHEMA11_WINDOWS_AND_AUTHORIZED_SOURCE_PENDING",
+      "missingEvidence": "The current schema-11 Windows fixture and packaged live receipt have not been generated in this gate. An actual authorized local RTSP source and its normal/authorized/ambiguous/no-match operational controls also remain unrun.",
+      "kind": "supported_environment_and_external_source",
+      "nextAction": "Preserve the passing fixture receipts, then run an authorized local RTSP source through REAL RTSP → DECODING → DETECTION → TRACKING → TRAJECTORY → EVENT → SITUATION → REVIEW → EVIDENCE → AUDIT and record all access controls.",
+      "procedure": "docs/WINDOWS_RELEASE_RTSP_ACCEPTANCE.md; generate schema11-labeled receipts under the controlled evidence directory.",
+      "expectedArtifact": "rtsp-validation-schema11-v1.json/.md with decoder receipts, frame counts, source reconnect behavior, latency, CPU/RAM, queue/drops, incident/review/audit IDs and screenshots.",
+      "acceptanceCriteria": "Actual RTSP decoder path completes without substituted PNG-only evidence; disconnect/reconnect and normal/authorized/ambiguous/unauthorized controls are recorded.",
+      "astraCanProceed": false,
+      "requiresUserInput": true
+    },
+    {
+      "id": "windows-release",
+      "gate": "Windows application release",
+      "owner": "Supported Windows release operator",
+      "status": "BLOCKED_SCHEMA11_PACKAGE_UNAVAILABLE",
+      "missingEvidence": "The checked-in portable artifact is schema 9 and historical preflight/verification receipts do not certify the current schema-11 source. A new schema-11 package and receipts are required.",
+      "kind": "supported_environment",
+      "nextAction": "Run the definitive schema-11 Windows procedure and generate new receipts without overwriting historical files.",
+      "procedure": "docs/WINDOWS_RELEASE_RTSP_ACCEPTANCE.md; release-preflight-windows-schema11-v1.json; release-verification-windows-schema11-v1.json",
+      "expectedArtifact": "schema-11 preflight, package manifest, model/media receipts, portable verification, desktop/browser logs and full current Windows TAP log.",
+      "acceptanceCriteria": "Native Windows Node major 24, Electron 44.5.1, packaged manifest schemaVersion 11, current model hash/load and complete current suite with zero skips all pass.",
+      "astraCanProceed": false,
+      "requiresUserInput": false,
+      "requiresEnvironmentOwner": true
+    },
+    {
+      "id": "backup-publication",
+      "gate": "Backup, restoration and race-safe publication",
+      "owner": "Supported Windows release operator",
+      "status": "BLOCKED_SCHEMA11_WINDOWS_PUBLICATION_PENDING",
+      "missingEvidence": "Linux intentionally refuses race-safe publication, and the historical Windows backup/publication receipts target schema 9/older source. Current schema-11 live-recording backup/restore has not been executed.",
+      "kind": "supported_environment",
+      "nextAction": "Run the unchanged Windows maintenance suite and a persisted RECORD→HASH→PLAYBACK→BACKUP→RESTORE→VERIFY→AUDIT drill using schema 11 live-recording files.",
+      "procedure": "docs/WINDOWS_RELEASE_RTSP_ACCEPTANCE.md; backup/restore logs under the schema-11 evidence directory",
+      "expectedArtifact": "Windows TAP log, source/WAL/SHM hashes, live-recordings manifest and hashes, isolated restore receipt, tombstone/preservation audit receipt and verified package inventory.",
+      "acceptanceCriteria": "Current schema-11 backup/restore and publication tests pass unchanged; no source mutation, overwrite, traversal or evidence-retention violation occurs.",
+      "astraCanProceed": false,
+      "requiresUserInput": false,
+      "requiresEnvironmentOwner": true
+    },
+    {
+      "id": "browser",
+      "gate": "Browser launch and strengthened walkthrough",
+      "owner": "WSL administrator or supported Windows/CI operator",
+      "status": "BLOCKED_SCHEMA11_PACKAGED_WALKTHROUGH_PENDING",
+      "missingEvidence": "Existing visual/keyboard receipts are historical and do not identify a schema-11 packaged live surface. A current packaged browser/operator walkthrough is required; human accessibility sign-off remains separate.",
+      "kind": "environment",
+      "nextAction": "Obtain human operator/assistive-technology sign-off and complete the remaining keyboard checklist rows against the same supported browser receipt.",
+      "procedure": "docs/WINDOWS_RELEASE_RTSP_ACCEPTANCE.md; evaluation/ACCESSIBILITY_OPERATOR_CHECKLIST.md",
+      "expectedArtifact": "schema-11 packaged walkthrough JSON/MD, screenshots, review revision/evidence hash/audit receipt and separate keyboard walkthrough.",
+      "acceptanceCriteria": "All requested surfaces open in the same isolated run; keyboard navigation has a separate recorded pass; review persists after reload and machine evidence remains unchanged.",
+      "astraCanProceed": false,
+      "requiresUserInput": true,
+      "requiresEnvironmentOwner": false
+    },
+    {
+      "id": "accessibility",
+      "gate": "Keyboard and accessibility acceptance",
+      "owner": "Operator reviewer with browser access",
+      "status": "YELLOW_AUTOMATED_KEYBOARD_PASSED_HUMAN_REVIEW_PENDING",
+      "missingEvidence": "The supported Windows automated keyboard receipt passes reached surfaces, visible focus and modal restoration with no page errors. Human operator/assistive-technology sign-off and the unrun expired-media/error announcement cases remain.",
+      "kind": "operator_acceptance",
+      "nextAction": "Have an operator reviewer complete the remaining checklist rows and record assistive-technology/focus issue disposition.",
+      "procedure": "evaluation/ACCESSIBILITY_OPERATOR_CHECKLIST.md; current automated receipt is evaluation/reports/keyboard-walkthrough-v1.json.",
+      "expectedArtifact": "keyboard-walkthrough-v1.json, screenshots/trace, focus/aria issue log, expired-media/error-state checks and reviewer sign-off.",
+      "acceptanceCriteria": "Every required workflow is reachable without a pointer, focus is visible and ordered, dialogs escape/restore focus, controls expose names/state, error/loading/expired-media states are announced, and no critical issue remains unresolved.",
+      "astraCanProceed": false,
+      "requiresUserInput": true
+    },
+    {
+      "id": "stability",
+      "gate": "Long-run stability and drift investigation",
+      "owner": "Astra for direct profiles; supported Windows operator for RTSP/database",
+      "status": "YELLOW_DIRECT_REPEATS_DRIFT_RTSP_PENDING",
+      "missingEvidence": "Two isolated Node 24 direct-engine repeats now exist. One crossed the RSS threshold and the other crossed a transient latency threshold; native runtime allocation/warm-up behavior remains unconfirmed, and RTSP/database/reconnect stability is unmeasured.",
+      "kind": "performance_evaluation",
+      "nextAction": "Compare the two completed isolated Node 24 receipts, preserve the native-allocation/warm-up hypothesis as unconfirmed, and separately run persisted RTSP/database stability on Windows.",
+      "procedure": "evaluation/reports/long-run-stability-node24-isolated-1.json; evaluation/reports/long-run-stability-node24-isolated-2.json; then execute the Windows RTSP/reconnect workload procedure.",
+      "expectedArtifact": "Two comparable stability JSON/MD reports with model/orchestration fractions, RSS/heap/native caveats, snapshots, CPU, queue/drops and run-interference receipt; current investigation status is evaluation/reports/stability-drift-investigation-v1.json.",
+      "acceptanceCriteria": "Drift is explained or reproducibly bounded under equivalent conditions; no GREEN stability claim before persisted RTSP/database/reconnect evidence exists.",
+      "astraCanProceed": false,
+      "requiresUserInput": false,
+      "requiresEnvironmentOwner": true
+    },
+    {
+      "id": "workload",
+      "gate": "Operational workload capacity",
+      "owner": "Supported Windows operator and authorized scene owner",
+      "status": "YELLOW_REAL_CAPACITY_NOT_MEASURED",
+      "missingEvidence": "Synthetic 1/2/4-stream and PNG direct runs exist, but real RTSP offered load, 1/3/10-person scenarios, queueing, drops and sustained capacity are not measured.",
+      "kind": "data_and_supported_environment",
+      "nextAction": "Use authorized staged sequences and actual RTSP sources; measure offered FPS, end-to-end latency, CPU, RSS, queue depth, dropped frames, reconnects and thermal/resource constraints.",
+      "procedure": "evaluation/WORKLOAD_CAPACITY_PROTOCOL.md; Windows RTSP fixture for controlled 1/3/10 streams and authorized local source for scene load.",
+      "expectedArtifact": "workload-capacity-v1.json/.md with per-scenario/per-stream receipts and explicit saturation boundary; current blocked receipt is evaluation/reports/workload-capacity-v1.json.",
+      "acceptanceCriteria": "Capacity claims are tied to actual RTSP and tested scene load; synthetic/runtime results remain clearly labeled controls.",
+      "astraCanProceed": false,
+      "requiresUserInput": true
+    },
+    {
+      "id": "promotion",
+      "gate": "YOLOX-S promotion",
+      "owner": "Model approver after all evidence gates close",
+      "status": "BLOCKED_REGISTERED",
+      "missingEvidence": "Representative authorized evaluation, independent annotation review, RTSP/Windows, capacity, stability and all failure gates are incomplete.",
+      "kind": "lifecycle_decision",
+      "nextAction": "Do not invoke promotion. Complete the ledger entries and obtain explicit approval only after lifecycle requirements are met.",
+      "procedure": "Inspect models/opencv-yolox-s-promotion.json; do not run npm run semantic:promote for approval/production.",
+      "expectedArtifact": "Complete promotion evidence bundle and authorized approver record, only if all gates pass.",
+      "acceptanceCriteria": "No promotion while any required gate is Yellow/Orange/blocked; model remains REGISTERED during this phase.",
+      "astraCanProceed": false,
+      "requiresUserInput": true
+    }
+  ],
+  "decision": "The current phase is evidence closure and supported-environment acceptance. No architecture expansion or model promotion is authorized.",
+  "latestGateRepair": {
+    "report": "C:\\SurakshaEvidence\\schema11-gate-repair-20261022T113500Z\\reports\\gate-repair-report.json",
+    "generatedAt": "2026-10-22T11:35:00Z",
+    "status": "TARGETED_REPAIR_VERIFIED_FULL_ACCEPTANCE_PAUSED",
+    "historicalAcceptancePreserved": "C:\\SurakshaEvidence\\schema11-20261022T043529Z-approved-repair\\reports\\acceptance-report.json",
+    "browserReadiness": "PASSED_CONFIGURED_EXECUTABLE_EXISTS_AND_LAUNCHES",
+    "browserTests": "25_PASSED_0_FAILED_0_SKIPPED",
+    "desktopTests": "17_PASSED_0_FAILED_0_SKIPPED",
+    "rtspLiveTest": "1_PASSED_0_FAILED_0_SKIPPED",
+    "backupRestore": "PASSED_ISOLATED_REAL_SEGMENTS_HASH_PLAYBACK_RESTART_AUDIT",
+    "operatorWalkthrough": "PASSED_WITH_SOURCE_VIDEO_INCIDENT_PLAYBACK_GAP",
+    "sourceApproval": {
+      "status": "NEW_APPROVAL_REQUIRED",
+      "manifest": "evaluation/reports/source-traceability-manifest-2026-10-22-browser-rtsp-repaired.json",
+      "fileCount": 203,
+      "totalBytes": 3916818,
+      "sourceTreeSha256": "ceb77d7edac832c2ce47182f34ce731b93afa90a922f64ae3889a723b7f0f358",
+      "packageLockSha256": "84f465a82dce4fd6d93ce9ee213e1c6398d0f8e49d130acec3312209070fc45f",
+      "orchestratorSha256": "ea325d060040d80c2fab974422bd15e67cd61745cad82c63e2d64d8c029fc252"
+    },
+    "gateStates": {
+      "release": "BLOCKED",
+      "liveTracking": "NOT GREEN",
+      "model": "REGISTERED"
+    }
+  },
+  "latestFullAcceptance": {
+    "report": "C:\\SurakshaEvidence\\schema11-20261022T-approved-browser-rtsp-full\\reports\\acceptance-report.json",
+    "generatedAt": "2026-10-22T11:54:19.865Z",
+    "status": "FAILED_FULL_REGRESSION_NEW_APPROVAL_INVALIDATED",
+    "summary": {
+      "passed": 9,
+      "failed": 1,
+      "blocked": 1,
+      "skipped": 0,
+      "unexecuted": 6
+    },
+    "failure": "Full Node 24 regression found two Windows portability assertions in tests/browser-readiness.test.mjs. The assertions were repaired after the run; no retry was started.",
+    "sourceBeforeAfterUnchanged": true,
+    "orchestratorBeforeAfterUnchanged": true,
+    "sourceApprovalInvalidated": {
+      "newFileCount": 203,
+      "newTotalBytes": 3916999,
+      "newSourceTreeSha256": "049399283690a1a7c36ec60b9526c77da0658cdc042ff7e7781000b9326f1bc7",
+      "newOrchestratorSha256": "68e382fd94421cd1fb2e44ef42a716dd164d0e424b7148c79c8ebf22441709ad",
+      "reason": "Post-run test repair changed source and orchestrator identity. Explicit approval is required before another full attempt."
+    },
+    "gateStates": {
+      "release": "BLOCKED",
+      "liveTracking": "NOT GREEN",
+      "model": "REGISTERED"
+    }
+  },
+  "latestAutonomousOrchestration": {
+    "report": "C:\\SurakshaEvidence\\schema11-20261026-native-fresh-20261026T100457Z\\reports\\acceptance-report.json",
+    "generatedAt": "2026-10-26T10:25:20.078Z",
+    "mode": "windows-acceptance",
+    "summary": {
+      "passed": 17,
+      "failed": 0,
+      "blocked": 3,
+      "skipped": 0,
+      "unexecuted": 0
+    },
+    "sourceTreeSha256": "b2f566b64e556e1accda1e3b4ef9fae8722eff219f767837bb4c1c72576eebf4",
+    "packageLockSha256": "84f465a82dce4fd6d93ce9ee213e1c6398d0f8e49d130acec3312209070fc45f",
+    "gateStates": {
+      "release": "BLOCKED",
+      "liveTracking": "NOT GREEN",
+      "model": "REGISTERED"
+    }
+  },
+  "latestOrchestratorRepair": {
+    "report": "evaluation/reports/windows-orchestrator-repair-2026-10-21.md",
+    "generatedAt": "2026-10-21T14:02:30Z",
+    "status": "FIX_VERIFIED_LOCALLY_NATIVE_WINDOWS_RETRY_PENDING",
+    "rootCause": "Windows npm.cmd shim was passed directly to child_process.spawn with shell:false, producing spawn EINVAL before any child process ran.",
+    "previousEvidenceInvalidated": "C:\\SurakshaEvidence\\schema11-20261021T132437933Z-0dcad2e5370f28",
+    "sourceTreeSha256": "9ec2229cde311029cd54bb9568a426a3614382c03829535b365b0720316517fa",
+    "packageLockSha256": "84f465a82dce4fd6d93ce9ee213e1c6398d0f8e49d130acec3312209070fc45f",
+    "orchestratorSha256": "6aa1c49ecfcc39ec806131afcf7eea7bfee580634e2585856bbf571d0d2829e7",
+    "nativeWindowsSmokeRequired": true,
+    "gateStates": {
+      "release": "BLOCKED",
+      "liveTracking": "NOT GREEN",
+      "model": "REGISTERED"
+    }
+  }
+}

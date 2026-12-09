@@ -1,0 +1,143 @@
+{
+  "generatedAt": "2026-10-12T16:14:43.364Z",
+  "logSha256": "dbc2c45245040af7f13739646337913d181a680a72f635e3adf270bae1a35f16",
+  "summary": {
+    "tests": 294,
+    "pass": 274,
+    "fail": 13,
+    "skipped": 7
+  },
+  "runtimeDuringAuditedRun": "v24.21.0",
+  "decoderProbe": {
+    "path": "/mnt/c/Suraksha/.local/media-tools/ffmpeg/ffmpeg-n9.0-latest-win64-lgpl-shared-9.0/bin/ffmpeg.exe",
+    "exitStatus": 0,
+    "signal": null,
+    "errorCode": null,
+    "stderr": ""
+  },
+  "failures": [
+    {
+      "name": "offline backup/restore preserves measured runs, review revisions and PNGs while revoking authority",
+      "previous267PassBaseline": "unknown_raw_log_not_available",
+      "previous257PassBaseline": "failed",
+      "latestResult": "failed",
+      "classification": "windows_publication_prerequisite_failure",
+      "evidence": "Failure stack is destinationPath in server/maintenance.mjs: Race-safe new-directory publication currently requires Windows Node.js.",
+      "action": "Repeat unchanged test on supported Windows Node 24 with approved decoder/publication tooling."
+    },
+    {
+      "name": "API startup holds the installation lock until close; backup then succeeds offline",
+      "previous267PassBaseline": "unknown_raw_log_not_available",
+      "previous257PassBaseline": "failed",
+      "latestResult": "failed",
+      "classification": "windows_publication_prerequisite_failure",
+      "evidence": "Failure stack is destinationPath in server/maintenance.mjs: Race-safe new-directory publication currently requires Windows Node.js.",
+      "action": "Repeat unchanged test on supported Windows Node 24 with approved decoder/publication tooling."
+    },
+    {
+      "name": "offline round trip preserves accounts/reports/closed frames and expiry, invalidates sessions and feed credentials, and never changes source",
+      "previous267PassBaseline": "unknown_raw_log_not_available",
+      "previous257PassBaseline": "failed",
+      "latestResult": "failed",
+      "classification": "windows_publication_prerequisite_failure",
+      "evidence": "Failure stack is destinationPath in server/maintenance.mjs: Race-safe new-directory publication currently requires Windows Node.js.",
+      "action": "Repeat unchanged test on supported Windows Node 24 with approved decoder/publication tooling."
+    },
+    {
+      "name": "built-in SQLite snapshot includes uncheckpointed WAL without changing source DB or WAL",
+      "previous267PassBaseline": "unknown_raw_log_not_available",
+      "previous257PassBaseline": "failed",
+      "latestResult": "failed",
+      "classification": "windows_publication_prerequisite_failure",
+      "evidence": "Failure stack is destinationPath in server/maintenance.mjs: Race-safe new-directory publication currently requires Windows Node.js.",
+      "action": "Repeat unchanged test on supported Windows Node 24 with approved decoder/publication tooling."
+    },
+    {
+      "name": "backup and restore reject missing, tampered, corrupt, unexpected, traversal and malformed inputs",
+      "previous267PassBaseline": "unknown_raw_log_not_available",
+      "previous257PassBaseline": "failed",
+      "latestResult": "failed",
+      "classification": "windows_publication_prerequisite_failure",
+      "evidence": "Failure stack is destinationPath in server/maintenance.mjs: Race-safe new-directory publication currently requires Windows Node.js.",
+      "action": "Repeat unchanged test on supported Windows Node 24 with approved decoder/publication tooling."
+    },
+    {
+      "name": "existing files, nonempty directories and empty directories are never overwritten",
+      "previous267PassBaseline": "unknown_raw_log_not_available",
+      "previous257PassBaseline": "failed",
+      "latestResult": "failed",
+      "classification": "windows_publication_prerequisite_failure",
+      "evidence": "Failure stack is destinationPath in server/maintenance.mjs: Race-safe new-directory publication currently requires Windows Node.js.",
+      "action": "Repeat unchanged test on supported Windows Node 24 with approved decoder/publication tooling."
+    },
+    {
+      "name": "Windows publication refuses an empty target created after initial destination validation",
+      "previous267PassBaseline": "unknown_raw_log_not_available",
+      "previous257PassBaseline": "failed",
+      "latestResult": "failed",
+      "classification": "windows_publication_prerequisite_failure",
+      "evidence": "Failure stack is destinationPath in server/maintenance.mjs: Race-safe new-directory publication currently requires Windows Node.js.",
+      "action": "Repeat unchanged test on supported Windows Node 24 with approved decoder/publication tooling."
+    },
+    {
+      "name": "symlink/junction media, backup roots and destination ancestors are rejected without traversal",
+      "previous267PassBaseline": "unknown_raw_log_not_available",
+      "previous257PassBaseline": "failed",
+      "latestResult": "failed",
+      "classification": "windows_publication_prerequisite_failure",
+      "evidence": "Failure stack is destinationPath in server/maintenance.mjs: Race-safe new-directory publication currently requires Windows Node.js.",
+      "action": "Repeat unchanged test on supported Windows Node 24 with approved decoder/publication tooling."
+    },
+    {
+      "name": "backup, setup and API entry points refuse a busy lock before opening a database or port",
+      "previous267PassBaseline": "unknown_raw_log_not_available",
+      "previous257PassBaseline": "failed",
+      "latestResult": "failed",
+      "classification": "windows_publication_prerequisite_failure",
+      "evidence": "Failure stack is destinationPath in server/maintenance.mjs: Race-safe new-directory publication currently requires Windows Node.js.",
+      "action": "Repeat unchanged test on supported Windows Node 24 with approved decoder/publication tooling."
+    },
+    {
+      "name": "source schema refusal never migrates, hard links cannot bypass ownership, and journal recovery is never attempted",
+      "previous267PassBaseline": "unknown_raw_log_not_available",
+      "previous257PassBaseline": "failed",
+      "latestResult": "failed",
+      "classification": "windows_publication_prerequisite_failure",
+      "evidence": "Failure stack is destinationPath in server/maintenance.mjs: Race-safe new-directory publication currently requires Windows Node.js.",
+      "action": "Repeat unchanged test on supported Windows Node 24 with approved decoder/publication tooling."
+    },
+    {
+      "name": "CLI strict arguments, backup/restore success, sanitized failures, and setup preflight do not expose secrets",
+      "previous267PassBaseline": "unknown_raw_log_not_available",
+      "previous257PassBaseline": "failed",
+      "latestResult": "failed",
+      "classification": "windows_publication_prerequisite_failure",
+      "evidence": "Failure stack is destinationPath in server/maintenance.mjs: Race-safe new-directory publication currently requires Windows Node.js.",
+      "action": "Repeat unchanged test on supported Windows Node 24 with approved decoder/publication tooling."
+    },
+    {
+      "name": "empty installation without media can round trip, and open captures retain state for startup recovery",
+      "previous267PassBaseline": "unknown_raw_log_not_available",
+      "previous257PassBaseline": "failed",
+      "latestResult": "failed",
+      "classification": "windows_publication_prerequisite_failure",
+      "evidence": "Failure stack is destinationPath in server/maintenance.mjs: Race-safe new-directory publication currently requires Windows Node.js.",
+      "action": "Repeat unchanged test on supported Windows Node 24 with approved decoder/publication tooling."
+    },
+    {
+      "name": "offline network-sample recovery preserves provenance/media and never reconnects a source",
+      "previous267PassBaseline": "unknown_raw_log_not_available",
+      "previous257PassBaseline": "failed",
+      "latestResult": "failed",
+      "classification": "windows_publication_prerequisite_failure",
+      "evidence": "Failure stack is destinationPath in server/maintenance.mjs: Race-safe new-directory publication currently requires Windows Node.js.",
+      "action": "Repeat unchanged test on supported Windows Node 24 with approved decoder/publication tooling."
+    }
+  ],
+  "comparison": {
+    "historicalBaseline": "The older 267-pass/13-failure raw TAP log is not available, so individual transitions from that baseline cannot be established.",
+    "prior23ToCurrent": "Compared with the immediately previous 294-test Node 24 run, nine decoder-dependent failures resolved; the remaining 13 failure names are Windows publication/backup prerequisites.",
+    "newlyNamedFailures": [],
+    "conclusion": "Current semantic, decoder and persistence workflows pass in this environment. The remaining failures all require Windows race-safe publication/backup tooling; the retention test passes only after bounded asynchronous observation."
+  }
+}

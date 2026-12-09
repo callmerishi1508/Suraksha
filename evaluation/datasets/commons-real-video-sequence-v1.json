@@ -1,0 +1,243 @@
+{
+  "id": "commons-real-video-sequence-v1",
+  "version": "1.0.0",
+  "title": "Walking in the sands reviewed sampled sequence",
+  "kind": "public_sequence_annotation",
+  "status": "ai_assisted_single_reviewer_pending_adjudication",
+  "purpose": "Sequence-level detection and temporary-track evaluation of an appropriately licensed public clip; not authorized site evidence and not model-promotion evidence.",
+  "sourceDataset": "commons-real-video-v1",
+  "clipId": "walking-in-sands",
+  "license": "CC BY 3.0",
+  "author": "sgu18ify",
+  "source": "https://commons.wikimedia.org/wiki/File:Walking_in_the_sands.webm",
+  "mediaPath": ".local/evaluation/media/walking-in-sands.webm",
+  "mediaSha256": "f0d21f5f6e085cb8f613b02803b99c4b01a2d002300872760df2a8d5580114ef",
+  "derivativeManifest": ".local/evaluation/media/walking-in-sands-api-frames/manifest.json",
+  "derivativeTransform": "Decoded source frames at sourceFrame 0,30,...,510 and explicitly labeled nearest-neighbor 640x360 PNG derivatives for the bounded capture contract.",
+  "annotationProtocol": {
+    "reviewedAt": "2026-10-09",
+    "reviewerRole": "local validation operator",
+    "independentReviewers": 1,
+    "reviewMethod": "AI-assisted frame-by-frame visual review of all 18 sampled derivatives; one visible person annotated with a normalized bounding box and the same sequence track reference.",
+    "categorySet": ["person"],
+    "visibilityLabels": ["visible"],
+    "occlusionLabels": ["none", "minor"],
+    "ignorePolicy": "No ignored person or object region was added. Coastline, water, rocks and wave pixels are background and were not annotated.",
+    "adjudication": "Independent adjudication is pending; use for engineering sequence checks and error review only."
+  },
+  "frames": [
+    {
+      "frameId": "frame-001",
+      "sequence": 1,
+      "sourceFrame": 0,
+      "timestampMs": 0,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.48, "y": 0.19, "width": 0.13, "height": 0.77 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-002",
+      "sequence": 2,
+      "sourceFrame": 30,
+      "timestampMs": 1000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.45, "y": 0.27, "width": 0.12, "height": 0.65 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-003",
+      "sequence": 3,
+      "sourceFrame": 60,
+      "timestampMs": 2000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.41, "y": 0.34, "width": 0.1, "height": 0.52 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-004",
+      "sequence": 4,
+      "sourceFrame": 90,
+      "timestampMs": 3000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.37, "y": 0.33, "width": 0.07, "height": 0.48 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-005",
+      "sequence": 5,
+      "sourceFrame": 120,
+      "timestampMs": 4000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.28, "y": 0.35, "width": 0.08, "height": 0.45 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-006",
+      "sequence": 6,
+      "sourceFrame": 150,
+      "timestampMs": 5000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.3, "y": 0.36, "width": 0.07, "height": 0.45 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-007",
+      "sequence": 7,
+      "sourceFrame": 180,
+      "timestampMs": 6000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.29, "y": 0.37, "width": 0.07, "height": 0.46 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-008",
+      "sequence": 8,
+      "sourceFrame": 210,
+      "timestampMs": 7000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.34, "y": 0.38, "width": 0.07, "height": 0.44 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-009",
+      "sequence": 9,
+      "sourceFrame": 240,
+      "timestampMs": 8000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.36, "y": 0.38, "width": 0.07, "height": 0.47 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-010",
+      "sequence": 10,
+      "sourceFrame": 270,
+      "timestampMs": 9000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.34, "y": 0.41, "width": 0.08, "height": 0.46 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-011",
+      "sequence": 11,
+      "sourceFrame": 300,
+      "timestampMs": 10000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.32, "y": 0.44, "width": 0.07, "height": 0.45 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-012",
+      "sequence": 12,
+      "sourceFrame": 330,
+      "timestampMs": 11000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.31, "y": 0.46, "width": 0.07, "height": 0.45 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-013",
+      "sequence": 13,
+      "sourceFrame": 360,
+      "timestampMs": 12000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.39, "y": 0.44, "width": 0.07, "height": 0.44 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-014",
+      "sequence": 14,
+      "sourceFrame": 390,
+      "timestampMs": 13000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.44, "y": 0.43, "width": 0.07, "height": 0.45 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-015",
+      "sequence": 15,
+      "sourceFrame": 420,
+      "timestampMs": 14000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.48, "y": 0.43, "width": 0.07, "height": 0.45 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-016",
+      "sequence": 16,
+      "sourceFrame": 450,
+      "timestampMs": 15000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.43, "y": 0.39, "width": 0.07, "height": 0.43 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-017",
+      "sequence": 17,
+      "sourceFrame": 480,
+      "timestampMs": 16000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.36, "y": 0.36, "width": 0.08, "height": 0.45 },
+      "visibility": "visible",
+      "occlusion": "none"
+    },
+    {
+      "frameId": "frame-018",
+      "sequence": 18,
+      "sourceFrame": 510,
+      "timestampMs": 17000,
+      "trackId": "P-SANDS-SEQ-01",
+      "category": "person",
+      "bbox": { "x": 0.32, "y": 0.36, "width": 0.08, "height": 0.44 },
+      "visibility": "visible",
+      "occlusion": "none"
+    }
+  ],
+  "coverage": {
+    "reviewedFrames": 18,
+    "sequenceDurationMs": 17000,
+    "tracks": 1,
+    "objects": 18,
+    "classes": ["person"],
+    "multiPerson": false,
+    "objectClassesMissing": ["vehicle", "backpack", "book", "bottle", "laptop", "phone"],
+    "limitations": [
+      "This is one public single-person sequence sampled every 1 second; it does not establish crowded-scene, occlusion, multi-person or capacity performance.",
+      "The boxes are reviewed normalized annotations on 640x360 derivatives, not a complete annotation of every source frame.",
+      "Single-reviewer labels require independent adjudication before use as promotion-grade ground truth."
+    ]
+  },
+  "promotionUse": "not_authorized"
+}

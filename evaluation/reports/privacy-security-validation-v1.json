@@ -1,0 +1,23 @@
+{
+  "reportId": "privacy-security-validation-v1",
+  "status": "local_foundation_validated",
+  "validated": [
+    "workspace and site scope",
+    "viewer versus administrator permissions",
+    "session and CSRF boundaries",
+    "exact local Origin handling",
+    "sensitive incident/evidence access scope",
+    "retention expiry and truthful evidence-unavailable state",
+    "append-only audit behavior",
+    "secure model/configuration provenance boundaries",
+    "no identity or face-recognition output"
+  ],
+  "remaining": [
+    "deployment-specific redaction policy",
+    "MFA/SSO external authentication",
+    "enterprise secrets management and fleet policy",
+    "Windows release verification"
+  ],
+  "classification": "GREEN for current local workflow foundations; YELLOW/ORANGE for future deployment maturity.",
+  "promotionState": "registered"
+}

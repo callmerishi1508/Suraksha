@@ -1,0 +1,48 @@
+{
+  "reportId": "workload-benchmark-v1",
+  "status": "control_only_real_capacity_pending",
+  "syntheticControl": {
+    "oneStream": {
+      "aggregateFps": 1.4762,
+      "averageInferenceMs": 215.7,
+      "p95Ms": 245.5,
+      "cpuPercent": 27.0,
+      "rssMb": 206
+    },
+    "twoStreams": {
+      "aggregateFps": 2.0528,
+      "averageInferenceMs": 517.6,
+      "p95Ms": 837.6,
+      "cpuPercent": 77.6,
+      "rssMb": 432
+    },
+    "fourStreams": {
+      "aggregateFps": 1.7534,
+      "averageInferenceMs": 1443.1,
+      "p95Ms": 2369.7,
+      "cpuPercent": 80.4,
+      "rssMb": 720
+    },
+    "interpretation": "Synthetic flat-frame runtime overhead only; not scene accuracy or RTSP capacity."
+  },
+  "realVideoControl": {
+    "frames": 75,
+    "clipsCompleted": 4,
+    "clipsFailed": 1,
+    "latestObservedAggregateFps": 3.3879,
+    "latestObservedCpuPercent": 48.84,
+    "latestObservedPeakRssMb": 392.6,
+    "framesDropped": 0,
+    "queueDepth": 0,
+    "interpretation": "Four public clips in one CPU process; not a stream-capacity claim."
+  },
+  "personWorkloads": {
+    "one": "not_run",
+    "three": "not_run",
+    "ten": "not_run",
+    "twentyFive": "not_run"
+  },
+  "gpuVramThermal": "not_measured",
+  "protocol": "evaluation/WORKLOAD_CAPACITY_PROTOCOL.md",
+  "nextRequirement": "Run controlled real multi-person and multi-stream workloads after authorized footage and RTSP are available."
+}

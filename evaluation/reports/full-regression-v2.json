@@ -1,0 +1,41 @@
+{
+  "reportId": "full-regression-v2",
+  "generatedAt": "2026-10-13T03:42:11Z",
+  "command": "npm test",
+  "status": "environment_blocked",
+  "tests": 294,
+  "passed": 274,
+  "failed": 13,
+  "skipped": 7,
+  "cancelled": 0,
+  "todo": 0,
+  "environment": {
+    "platform": "WSL2 Linux",
+    "node": "v24.21.0",
+    "windowsFfmpegFixture": "not executable in this environment",
+    "windowsMediamtxFixture": "not executable in this environment",
+    "windowsPublication": "requires Windows Node.js",
+    "releasePreflight": "blocked: Build the Windows desktop using Windows Node 24 and the project-local Windows Electron installation."
+  },
+  "failureGroups": [
+    {
+      "group": "windows_publication_backup_recovery",
+      "count": 13,
+      "effect": "Offline backup/publication and related lifecycle tests require Windows race-safe directory publication.",
+      "classification": "blocked_by_environment",
+      "representativeError": "Race-safe new-directory publication currently requires Windows Node.js."
+    }
+  ],
+  "semanticTargetedRegression": {
+    "status": "passed",
+    "scope": "semantic persistence, provider-load retry/audit, persisted low-confidence no-event recovery, persisted tracking-loss metrics/audit, ambiguity/suppression/stale controls, model unavailable, timeout, invalid frame, HOTA known answers and evaluation harness"
+  },
+  "comparisonToPrevious": {
+    "previousRecorded": "294 tests / 274 passed / 13 failed / 7 skipped under the same WSL2 Node 24 gate",
+    "newTests": 0,
+    "newSemanticRegressionNames": [],
+    "interpretation": "The rerun reproduces the prior result. No new semantic or application failure appeared; the same 13 publication/backup tests remain blocked by the supported Windows publication prerequisite."
+  },
+  "promotionState": "registered",
+  "nextRequirement": "Repeat npm test, the browser/RTSP suites, desktop tests and release preflight on Windows Node 24 with approved local tooling; preserve the exact TAP logs and exit codes."
+}

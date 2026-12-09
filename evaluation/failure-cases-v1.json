@@ -1,0 +1,110 @@
+[
+  {
+    "id": "camera_disconnected",
+    "expected": "Sampling stops or becomes unavailable; no stale frame is treated as current.",
+    "status": "covered_by_existing_source_tests",
+    "evidence": "camera-preview disconnect tests and network lease termination tests",
+    "limitation": "Not a Windows RTSP semantic end-to-end run."
+  },
+  {
+    "id": "stream_stalled",
+    "expected": "Freshness becomes stale and no new semantic result is committed.",
+    "status": "covered_by_existing_source_tests",
+    "evidence": "stale delivery, stalled health probe and network freshness tests",
+    "limitation": "Not a Windows RTSP semantic end-to-end run."
+  },
+  {
+    "id": "bad_frame",
+    "expected": "Frame is rejected with an explicit semantic frame error.",
+    "status": "passed"
+  },
+  {
+    "id": "real_video_input_dimensions",
+    "expected": "A real clip exceeding the bounded PNG dimensions fails closed with SEMANTIC_FRAME_DIMENSIONS and no substitute inference.",
+    "status": "passed",
+    "classification": "unsupported_input_dimensions",
+    "evidence": "commons-real-video-v1 hong-kong-pasejo",
+    "followUp": "Measure an explicitly labeled resize-to-1280 comparison before considering preprocessing changes."
+  },
+  {
+    "id": "missing_frame",
+    "expected": "Gap is disclosed and continuity is not silently bridged.",
+    "status": "covered_by_existing_gap_tests",
+    "evidence": "visual-change receipt-gap tests reset continuity",
+    "limitation": "Semantic detector sequence-gap behavior remains to be measured on RTSP."
+  },
+  {
+    "id": "corrupted_input",
+    "expected": "Inference fails without substitute detections or incidents.",
+    "status": "passed"
+  },
+  {
+    "id": "model_missing",
+    "expected": "Run fails with SEMANTIC_MODEL_UNAVAILABLE and commits no inference.",
+    "status": "passed"
+  },
+  {
+    "id": "model_load_failure",
+    "expected": "Run fails with a provider/model load error and commits no inference.",
+    "status": "passed",
+    "evidence": "Injected provider session failure returns SEMANTIC_MODEL_LOAD_FAILED, commits no semantic detections and appends analysis.failed audit."
+  },
+  {
+    "id": "model_timeout",
+    "expected": "Frame inference stops at the configured timeout.",
+    "status": "passed"
+  },
+  {
+    "id": "slow_inference",
+    "expected": "Latency is recorded and timeout behavior is explicit.",
+    "status": "passed"
+  },
+  {
+    "id": "queue_overload",
+    "expected": "No unbounded queue is created; admission returns ANALYSIS_BUSY.",
+    "status": "covered_by_existing_analysis_tests"
+  },
+  {
+    "id": "database_unavailable",
+    "expected": "Commit fails closed and does not claim semantic success.",
+    "status": "covered_by_audit_failure_tests",
+    "evidence": "audit/database failure tests roll back analysis and preserve failed state",
+    "limitation": "A physically unavailable database process was not injected into an RTSP run."
+  },
+  {
+    "id": "storage_full",
+    "expected": "Evidence/storage failure remains visible and does not fabricate retained evidence.",
+    "status": "covered_by_existing_storage_tests",
+    "evidence": "capture storage budget, worker failure and cleanup retry tests",
+    "limitation": "Long-run semantic evidence growth remains unmeasured."
+  },
+  {
+    "id": "tracking_loss",
+    "expected": "Track continuity is broken or marked uncertain; IDs are not silently reused.",
+    "status": "passed",
+    "evidence": "Semantic pipeline gap test records trackLosses=1, trackRecoveries=0, creates a new temporary ID and preserves a continuity limitation."
+  },
+  {
+    "id": "confidence_below_threshold",
+    "expected": "Detection is filtered and no unsupported event is created.",
+    "status": "passed",
+    "evidence": "YOLOX output-decoder threshold test removes a 0.2 candidate at the 0.35 threshold and retains a 0.9 candidate."
+  },
+  {
+    "id": "invalid_geometry",
+    "expected": "Zone is rejected before analysis admission.",
+    "status": "covered_by_existing_analysis_tests"
+  },
+  {
+    "id": "duplicate_event",
+    "expected": "Duplicate event identity is rejected or deduplicated without a second incident.",
+    "status": "passed",
+    "evidence": "Semantic analysis admission rejects duplicate access event IDs with INVALID_BODY."
+  },
+  {
+    "id": "stale_event",
+    "expected": "Event outside correlation tolerance does not suppress or create an unsupported match.",
+    "status": "passed",
+    "evidence": "Persisted semantic stale-access control creates one review situation and zero suppressions."
+  }
+]

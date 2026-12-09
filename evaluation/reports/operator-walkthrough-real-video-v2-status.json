@@ -1,0 +1,41 @@
+{
+  "reportId": "operator-walkthrough-real-video-v2-status",
+  "generatedAt": "2026-10-13T06:28:23Z",
+  "validationRun": "real-api-validation-1791872790655",
+  "status": "passed",
+  "intendedSteps": [
+    "LOGIN",
+    "SITE",
+    "CAMERA",
+    "ANALYSIS",
+    "DETECTIONS",
+    "TRACKS",
+    "EVENTS",
+    "INCIDENT",
+    "WHY",
+    "REVIEW",
+    "INVESTIGATION",
+    "EVIDENCE",
+    "AUDIT"
+  ],
+  "persistedApiEvidence": {
+    "reviewRevision": 2,
+    "evidenceHashesVerified": true,
+    "listedIncidentIdsUnique": true,
+    "auditReviewPresent": true
+  },
+  "browser": {
+    "browserPath": ".local/windows-browsers/chromium-1243/chrome-win64/chrome.exe",
+    "runtime": "Chrome for Testing 153.0.8010.12",
+    "screenshotsCaptured": true,
+    "screenshotDirectory": ".local/evaluation/real-api-validation-1791872790655/browser-1791872893805",
+    "keyboardWorkflow": "separate receipt evaluation/reports/keyboard-walkthrough-v1.json"
+  },
+  "fullReceipt": "evaluation/reports/operator-walkthrough-real-video-v2.json",
+  "previousSuccessfulWalkthrough": "evaluation/reports/operator-walkthrough-real-video-v1.json",
+  "limitations": [
+    "This receipt validates the persisted public-video workflow on the Windows browser host; it is not site commissioning or continuous RTSP acceptance.",
+    "Keyboard-only accessibility acceptance remains a separate operator checklist and was not inferred from this visual walkthrough.",
+    "The public sequence remains control evidence, not authorized representative site evidence."
+  ]
+}

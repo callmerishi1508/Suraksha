@@ -1,0 +1,94 @@
+{
+  "reportId": "keyboard-walkthrough-v1",
+  "generatedAt": "2026-10-13T06:49:12.919Z",
+  "status": "passed",
+  "environment": {
+    "platform": "win32",
+    "node": "v24.16.0",
+    "browser": "153.0.8010.12",
+    "databasePath": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\suraksha.sqlite",
+    "origin": "http://127.0.0.1:5275",
+    "screenshotDirectory": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\keyboard-1791874147861"
+  },
+  "steps": [
+    {
+      "id": "01-login",
+      "label": "LOGIN keyboard form",
+      "status": "passed",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\keyboard-1791874147861\\01-login.png",
+      "elapsedMs": 1050
+    },
+    {
+      "id": "02-site",
+      "label": "SITE keyboard navigation",
+      "status": "passed",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\keyboard-1791874147861\\02-site.png",
+      "elapsedMs": 289
+    },
+    {
+      "id": "03-camera",
+      "label": "Cameras keyboard navigation",
+      "status": "passed",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\keyboard-1791874147861\\03-camera.png",
+      "elapsedMs": 172
+    },
+    {
+      "id": "04-analysis",
+      "label": "Analysis lab keyboard navigation",
+      "status": "passed",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\keyboard-1791874147861\\04-analysis.png",
+      "elapsedMs": 334
+    },
+    {
+      "id": "05-incidents",
+      "label": "Incidents keyboard navigation",
+      "status": "passed",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\keyboard-1791874147861\\05-incidents.png",
+      "elapsedMs": 222
+    },
+    {
+      "id": "06-investigation",
+      "label": "Investigate keyboard navigation",
+      "status": "passed",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\keyboard-1791874147861\\06-investigation.png",
+      "elapsedMs": 287
+    },
+    {
+      "id": "07-evidence",
+      "label": "Evidence keyboard navigation",
+      "status": "passed",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\keyboard-1791874147861\\07-evidence.png",
+      "elapsedMs": 610
+    },
+    {
+      "id": "08-administration",
+      "label": "Administration keyboard navigation",
+      "status": "passed",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\keyboard-1791874147861\\08-administration.png",
+      "elapsedMs": 265
+    },
+    {
+      "id": "09-modal",
+      "label": "Modal Escape and focus restoration",
+      "status": "passed",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\keyboard-1791874147861\\09-modal.png",
+      "elapsedMs": 338
+    }
+  ],
+  "issues": [],
+  "pageErrors": [],
+  "acceptance": {
+    "keyboardOnly": "passed",
+    "visibleFocus": "passed",
+    "modalEscapeAndFocusRestore": "passed",
+    "logicalTabOrder": "partially_observed; full operator sign-off remains required",
+    "accessibleNamesAndState": "passed_for_reached_controls",
+    "errorLoadingExpiredMediaAnnouncements": "not_run_in_this_keyboard_receipt",
+    "pageAndConsoleErrors": "passed"
+  },
+  "limitations": [
+    "This automated receipt exercises keyboard activation and focus restoration on the supported application surfaces; human accessibility sign-off remains required.",
+    "It does not infer WCAG conformance or replace assistive-technology review."
+  ],
+  "promotionState": "registered"
+}

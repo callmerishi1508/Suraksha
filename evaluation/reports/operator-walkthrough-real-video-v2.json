@@ -1,0 +1,196 @@
+{
+  "reportId": "operator-walkthrough-real-video-v2",
+  "generatedAt": "2026-10-13T06:28:23.030Z",
+  "databasePath": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\suraksha.sqlite",
+  "origin": "http://127.0.0.1:5274",
+  "siteId": "5c116b32-1a4f-445a-a929-ce60678a6bdd",
+  "incidentId": "f6080266-a6cd-4d0c-bf1c-d2c167fa2900",
+  "runId": "17e6f210-997e-456c-9476-02b418328781",
+  "runtime": {
+    "node": "v24.16.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "review": {
+    "beforeRevision": 1,
+    "afterRevision": 2,
+    "state": "investigating",
+    "note": "Automated public-video browser validation: saved-frame workflow checked; not a human operational finding.",
+    "persistedAfterReload": true
+  },
+  "verifiedFrames": [
+    {
+      "frameId": "ebb89e64-3eb0-4925-96c6-c3b536f91e25",
+      "sha256": "133cb7b9ac565bd7524eb9c88503f440df7085053a466bfff45686cab5778bb2"
+    },
+    {
+      "frameId": "a0ad6e5a-adeb-42b5-bc04-1fab6e644d89",
+      "sha256": "8f8fc30c11a9f8b77d56dec1cfdf1115cbef10c5a4f14d7e31471dd5d823347e"
+    },
+    {
+      "frameId": "02692848-7df1-4e13-8c5b-a9ac67d717b1",
+      "sha256": "4a905d9e04fd0f6e956bff5b79147336a1bea606bb6af0144864093417af630b"
+    },
+    {
+      "frameId": "431282b4-13ea-4ac6-9d22-b8f369ff7ba1",
+      "sha256": "7bd4ab10854338c62c1355237692b7ed74fc346316f12a9489f0939b321a8a2a"
+    },
+    {
+      "frameId": "baffdcea-473b-47e7-9847-93275cf72162",
+      "sha256": "44a5d66de61babdf80666e6651bd05782e778c937b2f7241c1254684e4a23bcc"
+    },
+    {
+      "frameId": "46430ef9-d953-48c6-9b3f-03ef7604a075",
+      "sha256": "97debb013750753507824c97bdc20fdcaab2e15d711f9aa25ce03c5482b90fbb"
+    },
+    {
+      "frameId": "42a621a6-9673-4e1d-adad-557c4e7e4042",
+      "sha256": "fb43cec4e8332906ae9dc1545a944cce9e454fe3b3f3d79df8484097a8b26dcf"
+    },
+    {
+      "frameId": "e20a08f7-1a57-457b-b25c-785be2a1394b",
+      "sha256": "fad0457e3354a5dccd7ad598ce8fc6c64b01ec53d5c3d2c750286677732b25c9"
+    },
+    {
+      "frameId": "bebe5fa2-9a01-4203-ab83-e76ff5d6806b",
+      "sha256": "d28f814a1dc6cbc01627d9f1248d0d2fbe138fc1b0478ea6edc0d72148109150"
+    },
+    {
+      "frameId": "9627038d-7281-4574-87c7-9c7f1bb00c9a",
+      "sha256": "4224af24ff53a83051d7e7b6e9f2c14cc23cc64a2364c610bf60d701211116b4"
+    },
+    {
+      "frameId": "cd371f23-ebca-4bfb-b6fd-c9fb482ff714",
+      "sha256": "a51701f78544e0f16b81c94b53c0d3a853809df8f4684453d2f105f7907d5a3a"
+    },
+    {
+      "frameId": "e61e0b17-9b7f-441a-b8be-8e4983d89f10",
+      "sha256": "fc8c4bfadecbea612a4ccb1d19e4d6624d8dc57c8b2b6f3b1a103de231bd7c9a"
+    },
+    {
+      "frameId": "6c48766d-c6cd-4acd-96e5-476c3b52164b",
+      "sha256": "02431dc853c941ddf7be15f7706571727968055cae70fb26702395616c1e1eab"
+    },
+    {
+      "frameId": "72d69a7e-2ce0-41b3-b8d6-f0d03f908b38",
+      "sha256": "663e8679c06c8fc24ccf5ed733811c48b34276007cb8057a3e9c7fc8d22e0c9b"
+    },
+    {
+      "frameId": "defc7a10-a303-4808-a4ca-fe49fe00ee9b",
+      "sha256": "2c47757fadda798e14ead37dfd9baaf47ff8af5a8500506747f27f29496038ff"
+    },
+    {
+      "frameId": "905a5e89-b453-4013-a26c-51f9aa3dad8b",
+      "sha256": "68d167746b78fd1b70a7386897a3d1b5e61fab514587e48bda70453668d28ff7"
+    },
+    {
+      "frameId": "4d30fed5-3be6-4864-a54c-0b9378f731f0",
+      "sha256": "6307e9f4b49c84e81eb795aa69270a5f4d827f12b9b323476d2cb8bc9e2abc88"
+    },
+    {
+      "frameId": "4968e9c5-faba-491e-8b4a-0f40441a7421",
+      "sha256": "b53f9a537a011638eb19d2dac73358ff7e2fc0e823cb76df001f14412e0515d2"
+    }
+  ],
+  "pageErrors": [],
+  "steps": [
+    {
+      "id": "01-login",
+      "label": "LOGIN",
+      "url": "http://127.0.0.1:5274/",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\browser-1791872893805\\01-login.png",
+      "sha256": "fabf8a4a19f1f51598df045a0bfadc41c34a121e7c066da563927fd2b60e2046"
+    },
+    {
+      "id": "02-site",
+      "label": "SITE",
+      "url": "http://127.0.0.1:5274/#sites",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\browser-1791872893805\\02-site.png",
+      "sha256": "87ce80ebcc5e89d3856990958504ba5979aa35b09204f66dde0c2c6492ca83bb"
+    },
+    {
+      "id": "03-camera",
+      "label": "CAMERA",
+      "url": "http://127.0.0.1:5274/#cameras",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\browser-1791872893805\\03-camera.png",
+      "sha256": "8334d28f23a2fb8cbcc7c02e273602a63642622838c4df9d1ef8bec4dd15166c"
+    },
+    {
+      "id": "04-analysis",
+      "label": "ANALYSIS",
+      "url": "http://127.0.0.1:5274/#analysis",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\browser-1791872893805\\04-analysis.png",
+      "sha256": "7f226ecd11124db0235ae3de424413b5b17a40cd9d3f319aa469e8db9402de4e"
+    },
+    {
+      "id": "05-detections",
+      "label": "DETECTIONS",
+      "url": "http://127.0.0.1:5274/#analysis",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\browser-1791872893805\\05-detections.png",
+      "sha256": "850657c5bf6660d993d6167fc323d75f17397d13837c586e10faf0b7f893cf63"
+    },
+    {
+      "id": "06-tracks",
+      "label": "TRACKS",
+      "url": "http://127.0.0.1:5274/#analysis",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\browser-1791872893805\\06-tracks.png",
+      "sha256": "8d6a20c06ece30c3e770175102dcb8b6e860e122c67fc05b94e5968cff6373e8"
+    },
+    {
+      "id": "07-events",
+      "label": "EVENTS",
+      "url": "http://127.0.0.1:5274/#analysis",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\browser-1791872893805\\07-events.png",
+      "sha256": "850657c5bf6660d993d6167fc323d75f17397d13837c586e10faf0b7f893cf63"
+    },
+    {
+      "id": "08-incident",
+      "label": "INCIDENT",
+      "url": "http://127.0.0.1:5274/#incidents?incident=f6080266-a6cd-4d0c-bf1c-d2c167fa2900",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\browser-1791872893805\\08-incident.png",
+      "sha256": "9d7c7aad7c38a891e77cf0da5858d81797c957c04991ac3ba27097c2534308a3"
+    },
+    {
+      "id": "09-why",
+      "label": "WHY",
+      "url": "http://127.0.0.1:5274/#incidents?incident=f6080266-a6cd-4d0c-bf1c-d2c167fa2900",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\browser-1791872893805\\09-why.png",
+      "sha256": "4b8d3ba3288d8368f5a6e37189eef60bba9dc4bd3ae401b88c08357f5144c985"
+    },
+    {
+      "id": "10-review",
+      "label": "REVIEW",
+      "url": "http://127.0.0.1:5274/#incidents?incident=f6080266-a6cd-4d0c-bf1c-d2c167fa2900",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\browser-1791872893805\\10-review.png",
+      "sha256": "4ec43b3acb6dd777f53a2b8efc3bf219c878a8a1767a99ca51145a749f90e0ec"
+    },
+    {
+      "id": "11-investigation",
+      "label": "INVESTIGATION",
+      "url": "http://127.0.0.1:5274/#investigate",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\browser-1791872893805\\11-investigation.png",
+      "sha256": "3432f09f341e9b70272962c2beef7f686ff5df1d44cb00829b549faea95f4562"
+    },
+    {
+      "id": "12-evidence",
+      "label": "EVIDENCE",
+      "url": "http://127.0.0.1:5274/#evidence",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\browser-1791872893805\\12-evidence.png",
+      "sha256": "c2aa01fce3916a2ab92d8b1772f110e5000b2ab984ab806fb5db5e7413e54628"
+    },
+    {
+      "id": "13-audit",
+      "label": "AUDIT",
+      "url": "http://127.0.0.1:5274/#administration",
+      "screenshot": "C:\\Suraksha\\.local\\evaluation\\real-api-validation-1791872790655\\browser-1791872893805\\13-audit.png",
+      "sha256": "b3fff3c782de54ca50f64929075811031a85b136eee070df3e2b5a4ccd357f4a"
+    }
+  ],
+  "evidence": {
+    "detections": "Rendered semantic-detection overlays from persisted semanticDetections.",
+    "tracks": "Rendered temporary track trajectory SVG and data-track-id references.",
+    "events": "Rendered semantic observation receipt and temporal access correlation in the persisted run.",
+    "review": "Automated validation saved a revision-checked review via the UI, verified it after reload, and checked audit plus unchanged machine evidence. No human operational decision is claimed.",
+    "limitations": "The UI walkthrough is local browser evidence against a public-video validation database, not site commissioning or continuous RTSP acceptance."
+  }
+}

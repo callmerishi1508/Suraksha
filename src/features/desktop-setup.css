@@ -1,0 +1,11 @@
+.desktop-setup {
+  gap: 14px;
+}
+.desktop-setup .field-help {
+  margin: 0;
+}
+.access-card:has(.desktop-setup) {
+  max-width: 460px;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}

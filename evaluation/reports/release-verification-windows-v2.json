@@ -1,0 +1,15 @@
+{
+  "reportId": "release-verification-windows-v2",
+  "generatedAt": "2026-10-13T05:55:51Z",
+  "status": "passed",
+  "verified": true,
+  "manifestSha256": "ff0c0b27759892e885d78b054d84cb53ade649f2012680b5971d0cfd7d602412",
+  "manifestPinned": false,
+  "version": "0.1.0",
+  "schemaVersion": 9,
+  "files": 136,
+  "bytes": 422042751,
+  "publisherAuthenticated": false,
+  "command": "npm run verify:release -- --directory C:\\Suraksha\\release\\Suraksha-win32-x64",
+  "promotionState": "registered"
+}

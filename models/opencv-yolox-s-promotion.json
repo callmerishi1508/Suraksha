@@ -1,0 +1,9 @@
+{
+  "promotionVersion": "suraksha-model-promotion-v1",
+  "modelId": "yolox-s-coco",
+  "version": "2022nov",
+  "artifactSha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+  "state": "registered",
+  "history": [],
+  "reason": "Registered with verified Apache-2.0 provenance; authorized representative evaluation, matched input-preprocessing accuracy evidence, stable long-run behavior, remaining failure coverage and Windows/RTSP validation are incomplete."
+}

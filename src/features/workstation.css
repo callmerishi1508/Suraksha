@@ -1,0 +1,222 @@
+.incident-workspace-grid {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.incident-workspace-grid > *,
+.system-detail-grid > * {
+  min-width: 0;
+}
+.incident-workspace .notice > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.incident-workspace .table-scroll,
+.system-workspace .table-scroll {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+}
+.incident-workspace .analysis-table,
+.system-workspace .analysis-table {
+  min-width: 540px;
+}
+.incident-filters,
+.incident-frame-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.incident-filters {
+  padding: 14px;
+  border-bottom: 1px solid var(--line);
+}
+.incident-filters .button[aria-pressed='true'],
+.incident-frame-choices .button[aria-pressed='true'] {
+  background: #1b2a36;
+  border-color: var(--accent);
+  color: var(--text);
+}
+.incident-workspace-list {
+  display: flex;
+  flex-direction: column;
+  max-height: 650px;
+  overflow-y: auto;
+}
+.incident-workspace-list > button {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-left: 2px solid transparent;
+  padding: 17px 14px;
+  text-align: left;
+  background: transparent;
+}
+.incident-workspace-list > button[aria-pressed='true'] {
+  background: #172735;
+  border-left-color: var(--blue);
+}
+.incident-workspace-list strong,
+.incident-workspace-list span,
+.incident-workspace-list small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.incident-workspace-list strong {
+  font-size: 12px;
+}
+.incident-workspace-list span,
+.incident-workspace-list small {
+  color: var(--muted);
+  margin-top: 5px;
+  font-size: 10px;
+}
+.incident-workspace-list > p {
+  padding: 16px;
+}
+.incident-summary > p {
+  color: var(--secondary);
+  margin-top: 12px;
+  font-size: 12px;
+}
+.incident-summary code,
+.incident-provenance code {
+  overflow-wrap: anywhere;
+  font-size: 10px;
+}
+.incident-frame-choices {
+  margin-bottom: 16px;
+}
+.incident-frame {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #060b10;
+}
+.incident-frame .saved-frame-view {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+.incident-frame .saved-frame-view img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: contain;
+}
+.incident-frame video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.incident-zone {
+  position: absolute;
+  border: 1px dashed var(--amber);
+  background: #dfb56b0d;
+  pointer-events: none;
+}
+.incident-provenance {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+.incident-provenance > div,
+.system-facts > div {
+  display: grid;
+  grid-template-columns: 145px minmax(0, 1fr);
+  gap: 14px;
+  font-size: 11px;
+}
+.incident-provenance dt,
+.system-facts dt {
+  color: var(--muted);
+}
+.incident-provenance dd,
+.system-facts dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.incident-limits {
+  padding: 16px 32px;
+  color: var(--secondary);
+  font-size: 12px;
+  line-height: 1.9;
+}
+.system-status-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.system-status {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--amber);
+  background: #101a23;
+}
+.system-status.operational,
+.system-status.live {
+  border-top-color: var(--green);
+}
+.system-status.unavailable {
+  border-top-color: #dc9292;
+}
+.system-status > span {
+  display: block;
+  color: var(--muted);
+  font: 9px var(--mono);
+  text-transform: uppercase;
+}
+.system-status strong {
+  display: block;
+  margin-top: 9px;
+  font: 20px var(--mono);
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+.system-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.system-facts {
+  display: grid;
+  gap: 15px;
+  padding: 20px;
+}
+.system-reasons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.system-reasons li {
+  color: var(--amber);
+  border: 1px solid #594a2d;
+  padding: 7px;
+  font-size: 10px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1050px) {
+  .incident-workspace-grid,
+  .system-detail-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .incident-workspace-list {
+    max-height: 250px;
+  }
+}
+@media (max-width: 640px) {
+  .system-status-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .incident-provenance > div,
+  .system-facts > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "reportId": "rtsp-validation-v1",
+  "status": "windows_fixture_passed_authorized_local_source_pending",
+  "testedPath": "REAL RTSP → decode → capture → sampling → semantic inference → tracking → trajectory → zone → event → situation → incident → UI → investigation → evidence",
+  "completedStages": [
+    "Windows Node 24 synthetic RTSP broker",
+    "FFmpeg decode",
+    "four-stream live wall",
+    "decoder receipt and fresh-frame checks",
+    "network PNG sampling",
+    "packaged desktop RTSP path",
+    "browser RTSP wall path",
+    "semantic analysis of packaged sampled RTSP frames",
+    "decoder interruption and resource cleanup"
+  ],
+  "environment": {
+    "platform": "Windows via supported Node executable",
+    "node": "v24.16.0 host / Electron embedded Node 24.21.0",
+    "approvedWindowsFfmpeg": true,
+    "mediamtxWindowsFixture": true,
+    "linuxFfmpegOnPath": false,
+    "linuxEquivalentUsed": false,
+    "fixtureReceipts": [
+      "evaluation/reports/windows-full-regression-v4.log",
+      "evaluation/reports/windows-desktop-tests-v4.log",
+      "evaluation/reports/windows-browser-tests-v3.log"
+    ]
+  },
+  "blocker": "An actual authorized local RTSP source and its normal/authorized/ambiguous/no-match operational controls have not been supplied or run. The bounded PNG capture workflow is not treated as RTSP evidence.",
+  "procedure": "docs/WINDOWS_RELEASE_RTSP_ACCEPTANCE.md",
+  "latestLocalReleasePreflight": "blocked_before_execution: Windows Node 24 and project-local Windows Electron are required",
+  "requiredWindowsCommands": [
+    "npm run media:install",
+    "npm run test",
+    "npm run test:desktop",
+    "npm run test:browser",
+    "npm run build:desktop",
+    "npm run release:preflight",
+    "npm run verify:release"
+  ],
+  "nextRequirement": "Run an authorized local RTSP source through the same application path and preserve source authorization, reconnect behavior, workload/resource measurements and review/audit receipts.",
+  "promotionState": "registered"
+}

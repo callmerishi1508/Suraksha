@@ -1,0 +1,152 @@
+{
+  "manifestId": "suraksha-source-traceability-schema11-2026-10-22-browser-rtsp-repaired",
+  "generatedAt": "2026-10-22T11:04:51Z",
+  "status": "SOURCE_CHANGED_NEW_APPROVAL_REQUIRED",
+  "authority": {
+    "checkoutName": "Suraksha",
+    "gitDirectoryPresent": false,
+    "revision": null,
+    "remote": null,
+    "sourceRevisionClaim": false,
+    "alternateAuthoritativeCheckoutFound": false,
+    "searchSummary": "Candidate manifest generated after the Playwright browser readiness, packaged wall layout, browser wall diagnostics, and acceptance documentation repairs. The checkout has no .git directory.",
+    "approval": {
+      "status": "pending_user_approval",
+      "approvedAt": null,
+      "approvedSourceTreeSha256": null,
+      "approvedPackageLockSha256": null,
+      "approvedOrchestratorSha256": null,
+      "scope": "Current SURAKSHA schema-11 acceptance process only.",
+      "instruction": "Obtain explicit source-owner approval for this post-regression-repair identity before updating the orchestrator's approved constants or starting another full acceptance attempt."
+    }
+  },
+  "sourceTree": {
+    "algorithm": "Sort every file under sourceRoots by workspace-relative POSIX path; canonicalize each row as path + tab + byte length + tab + lowercase SHA-256 + newline; SHA-256 the resulting UTF-8 bytes.",
+    "sourceRoots": [
+      "desktop",
+      "server",
+      "scripts",
+      "src",
+      "tests",
+      "docs",
+      "evaluation/datasets",
+      "evaluation/AUTHORIZED_FOOTAGE_INTAKE_KIT.md",
+      "evaluation/EXTERNAL_EVIDENCE_RELEASE_CHECKLIST.md",
+      "evaluation/README.md",
+      "package.json",
+      "package-lock.json",
+      ".prettierrc.json",
+      ".prettierignore",
+      "eslint.config.js",
+      "playwright.config.js",
+      "vite.config.js",
+      "index.html"
+    ],
+    "fileCount": 203,
+    "totalBytes": 3916999,
+    "sourceTreeSha256": "049399283690a1a7c36ec60b9526c77da0658cdc042ff7e7781000b9326f1bc7"
+  },
+  "componentHashes": {
+    "package.json": {
+      "sha256": "4b5037fe7663153451a4815357f909a5fe08aea6982bfe4d8c9645dce493321c"
+    },
+    "package-lock.json": {
+      "sha256": "84f465a82dce4fd6d93ce9ee213e1c6398d0f8e49d130acec3312209070fc45f"
+    },
+    "server/database.mjs": {
+      "sha256": "9b266999d6da716d627770cdc74805a1334267655ecffd9b303822e19458ba06"
+    },
+    "docs/WINDOWS_RELEASE_RTSP_ACCEPTANCE.md": {
+      "sha256": "26439313d8e976fc171b6b5efd8c877115a2fd1f98dd130f1baee21f6126506b"
+    },
+    "evaluation/datasets/authorized-representative-v1-plan.json": {
+      "sha256": "5f43473310a58a3d7f186ca71bb1f3a3fe24b7025abd24877e95b7d15b654286"
+    }
+  },
+  "orchestratorIdentity": {
+    "fileCount": 3,
+    "totalBytes": 64971,
+    "orchestratorSha256": "68e382fd94421cd1fb2e44ef42a716dd164d0e424b7148c79c8ebf22441709ad",
+    "files": [
+      {
+        "path": "tools/acceptance-orchestrator.mjs",
+        "bytes": 58793,
+        "sha256": "4c6051213f15c2de7127182959d38639872bcaef70b83afb71a8049efa3980ff"
+      },
+      {
+        "path": "tools/README.md",
+        "bytes": 4926,
+        "sha256": "cc171d215e556e7da974ac45a7d8f73e2030d2ad61939ef998f1e45d8fda9b9a"
+      },
+      {
+        "path": "tools/run-schema11-acceptance.ps1",
+        "bytes": 1252,
+        "sha256": "e97fc14cf1405c06c0dd56bc1ee78054b871e207a1be25d6be94d30231e175f6"
+      }
+    ]
+  },
+  "dependencies": {
+    "nodeRequirement": ">=24.0.0 <25",
+    "electron": "44.5.1",
+    "lockfileSha256": "84f465a82dce4fd6d93ce9ee213e1c6398d0f8e49d130acec3312209070fc45f",
+    "installedDependencyReceipt": "Native Node 24 browser readiness verified the configured Windows Chromium headless-shell executable exists and launches; the next full acceptance attempt requires this candidate identity to be approved."
+  },
+  "runtimeAssets": {
+    "electron": {
+      "path": "node_modules/electron/dist/version",
+      "expectedVersion": "44.5.1",
+      "status": "present_and_launch_verified_on_native_windows"
+    },
+    "browser": {
+      "path": ".local/browsers/chromium_headless_shell-1243/chrome-headless-shell-win64/chrome-headless-shell.exe",
+      "browserVersion": "153.0.8010.12",
+      "status": "present_and_launch_verified_on_native_windows"
+    },
+    "model": {
+      "path": ".local/models/opencv-yolox/object_detection_yolox_2022nov.onnx",
+      "sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+      "status": "present_and_hash_verified"
+    },
+    "ffmpeg": {
+      "path": ".local/media-tools/ffmpeg/ffmpeg-n9.0-latest-win64-lgpl-shared-9.0/bin/ffmpeg.exe",
+      "sha256": "f2f10171723ce54438dad4a084bde1dfd79f17567a80169ad90ea98524ebc705",
+      "status": "present_and_executed_on_native_windows"
+    },
+    "mediamtx": {
+      "path": ".local/rtsp-test-tools-v1.21.1/extracted/mediamtx.exe",
+      "sha256": "7de0b5c1060f716cc813c6fab302c938f1fe7faccbd92eba6567f3bf18c9054e",
+      "version": "1.21.1",
+      "status": "present_and_executed_on_native_windows"
+    }
+  },
+  "targetedVerification": {
+    "browserInstall": "passed with installedPathExists=true and launchability.status=passed",
+    "browserTests": "25 passed, 0 skipped with RTSP, analysis and preview fixtures enabled",
+    "desktopTests": "17 passed, 0 skipped",
+    "rtspLiveTest": "1 passed, 0 skipped",
+    "operatorWalkthrough": "packaged LOGIN/SITE/LIVE CAMERA/START ANALYSIS/TRACKING/VIRTUAL FOLLOW/INCIDENT/REVIEW/INVESTIGATION/AUDIT passed; source-video incident playback remained blocked because the synthetic run produced no live event",
+    "fullRegressionRepair": "Native full regression exposed two Windows path/fixture expectation assertions in tests/browser-readiness.test.mjs; both now pass under native Windows and Linux. A new source approval is required before retry."
+  },
+  "observedEnvironment": {
+    "acceptanceNode": "v24.16.0",
+    "platform": "win32",
+    "arch": "x64",
+    "nativeWindowsAvailable": true,
+    "powershellAvailable": true,
+    "cmdAvailable": true,
+    "wineAvailable": false
+  },
+  "acceptanceUse": {
+    "copyIntoEvidenceAs": "source-traceability-manifest.json",
+    "recordManifestFileSha256": true,
+    "historicalReceiptsMayBeCompared": false,
+    "currentSchema": 11,
+    "approvalRequiredBeforeAcceptance": true
+  },
+  "priorApprovalInvalidated": {
+    "invalidatedAt": "2026-10-22T12:02:05Z",
+    "approvedSourceTreeSha256": "ceb77d7edac832c2ce47182f34ce731b93afa90a922f64ae3889a723b7f0f358",
+    "approvedOrchestratorSha256": "ea325d060040d80c2fab974422bd15e67cd61745cad82c63e2d64d8c029fc252",
+    "reason": "The native full regression exposed and repaired Windows portability assertions in tests/browser-readiness.test.mjs, changing the source identity."
+  }
+}

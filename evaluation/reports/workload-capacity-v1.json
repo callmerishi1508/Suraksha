@@ -1,0 +1,50 @@
+{
+  "reportId": "workload-capacity-v1",
+  "generatedAt": "2026-10-13T03:42:11Z",
+  "status": "blocked_authorized_rtsp_not_available",
+  "protocol": "evaluation/WORKLOAD_CAPACITY_PROTOCOL.md",
+  "environment": {
+    "platform": "WSL2 Linux",
+    "node": "v24.21.0",
+    "ffmpegOnPath": false,
+    "mediamtxFixture": "Windows-only and unavailable",
+    "authorizedRepresentativeMedia": false
+  },
+  "rows": [
+    { "id": "W1", "status": "blocked", "reason": "No authorized RTSP source." },
+    {
+      "id": "W2",
+      "status": "blocked",
+      "reason": "No three-stream RTSP fixture in this environment."
+    },
+    { "id": "W3", "status": "not_run", "reason": "Ten-stream capacity must not be fabricated." },
+    {
+      "id": "W4",
+      "status": "blocked",
+      "reason": "No authorized multi-person scene and RTSP source."
+    },
+    {
+      "id": "W5",
+      "status": "blocked",
+      "reason": "No authorized object-scene sequence and RTSP source."
+    },
+    {
+      "id": "W6",
+      "status": "blocked",
+      "reason": "Persisted RTSP/database stability is a Windows gate."
+    }
+  ],
+  "controlEvidence": {
+    "syntheticRuntime": "evaluation/reports/semantic-runtime-baseline.json",
+    "publicRealVideo": "evaluation/reports/workload-benchmark-v1.json",
+    "interpretation": "Controls only; no real RTSP capacity claim."
+  },
+  "requiredMeasurements": [
+    "offered and decoded FPS",
+    "p50/p95/p99 end-to-end latency",
+    "CPU, RSS, heap and available memory",
+    "queue depth, backpressure and dropped frames",
+    "storage/WAL growth, reconnects and audit-linked workflow IDs"
+  ],
+  "promotionState": "registered"
+}

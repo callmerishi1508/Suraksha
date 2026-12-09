@@ -1,0 +1,29 @@
+{
+  "reportId": "investigation-validation-v1",
+  "status": "single_camera_passed",
+  "validationRun": "real-api-validation-1791820023200",
+  "validatedChain": [
+    "incident",
+    "video frame manifest",
+    "track",
+    "trajectory",
+    "zone events",
+    "WHY",
+    "supporting evidence",
+    "human review",
+    "audit"
+  ],
+  "evidence": "Persisted public walking-in-sands API validation run; 18 supporting evidence references on the no-match situation, all derivative bytes hash-verified on read.",
+  "negativeControls": {
+    "confirmedAuthorization": "zero situations and one suppression",
+    "ambiguousAuthorization": "one review situation and zero suppressions"
+  },
+  "notClaimed": [
+    "cross-camera continuity",
+    "identity",
+    "Re-ID",
+    "natural-language investigation",
+    "multi-camera reconstruction"
+  ],
+  "promotionState": "registered"
+}

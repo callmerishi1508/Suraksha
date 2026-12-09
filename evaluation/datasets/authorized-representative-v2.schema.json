@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "suraksa.authorized-evaluation.v2",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "version",
+    "kind",
+    "status",
+    "promotionUse",
+    "scenarioCoverage",
+    "authorizationRecords",
+    "assets",
+    "sequences",
+    "derivativeManifest",
+    "annotationManifest",
+    "annotationReview"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 2 },
+    "kind": { "const": "authorized_local" },
+    "status": { "enum": ["intake_pending", "registered"] },
+    "promotionUse": { "const": "not_authorized" },
+    "scenarioCoverage": { "type": "array", "minItems": 16, "maxItems": 16 },
+    "authorizationRecords": { "type": "array", "minItems": 1 },
+    "assets": { "type": "array", "minItems": 1 },
+    "sequences": { "type": "array", "minItems": 1 },
+    "annotationReview": { "type": "object" }
+  },
+  "additionalProperties": true
+}

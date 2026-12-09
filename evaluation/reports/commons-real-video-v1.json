@@ -1,0 +1,1366 @@
+{
+  "evaluationVersion": "suraksha-evaluation-v1",
+  "generatedAt": "2026-10-09T11:40:53.054Z",
+  "model": {
+    "contractVersion": "suraksha-intelligence-contract-v1",
+    "providerId": "opencv-zoo",
+    "modelId": "yolox-s-coco",
+    "version": "2022nov",
+    "artifactSha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+    "status": "registered",
+    "runtime": "cpu",
+    "capabilities": ["detection", "supported_classes", "cpu_inference"],
+    "input": {
+      "media": "png-frame",
+      "colorSpace": "rgb",
+      "minimumWidth": 32,
+      "minimumHeight": 32
+    },
+    "outputSchemaVersion": "v1",
+    "license": {
+      "name": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/opencv/opencv_zoo/main/models/object_detection_yolox/LICENSE",
+      "reviewStatus": "cleared",
+      "evidenceRef": "docs/MODEL_PROVENANCE.md"
+    },
+    "failureModes": [
+      "COCO-trained detector has not been site-calibrated.",
+      "Small-object and occlusion performance is unmeasured for the local site.",
+      "No identity, intent, threat or criminality classification is available."
+    ]
+  },
+  "dataset": {
+    "id": "commons-real-video-v1",
+    "version": "1.0.0",
+    "title": "Wikimedia Commons real-video semantic keyframe set",
+    "kind": "public_benchmark",
+    "license": "Per-clip Creative Commons licenses recorded in each clip entry",
+    "provenance": "Downloaded from Wikimedia Commons original-file URLs on 2026-10-06 for local evaluation; no customer or government footage.",
+    "frameCount": 6,
+    "videoCount": 5,
+    "scenarios": [
+      {
+        "id": "outdoor",
+        "status": "registered"
+      },
+      {
+        "id": "multiple_people",
+        "status": "registered"
+      },
+      {
+        "id": "vehicle",
+        "status": "registered"
+      },
+      {
+        "id": "bright_light",
+        "status": "registered"
+      },
+      {
+        "id": "sparse",
+        "status": "registered"
+      },
+      {
+        "id": "frame_entry_exit",
+        "status": "registered"
+      },
+      {
+        "id": "crowded",
+        "status": "registered"
+      },
+      {
+        "id": "camera_angle",
+        "status": "registered"
+      },
+      {
+        "id": "indoor",
+        "status": "registered"
+      },
+      {
+        "id": "portrait_camera",
+        "status": "registered"
+      },
+      {
+        "id": "stationary_people",
+        "status": "registered"
+      }
+    ],
+    "classes": ["person", "vehicle"]
+  },
+  "configuration": {
+    "id": "commons-real-video-v1-config",
+    "version": "1.0.0",
+    "iouThreshold": 0.5,
+    "confidenceThreshold": 0.35,
+    "trackingIouThreshold": 0.5,
+    "operatingConditions": ["public Creative Commons videos", "PNG keyframe sampling", "CPU-only"],
+    "expectedClasses": ["person", "vehicle"],
+    "canonicalMappings": {
+      "vehicle": "car, motorcycle, bus, train, truck"
+    }
+  },
+  "runtime": {
+    "provider": "cpu",
+    "selectedProvider": "cpu",
+    "fallbackProvider": "cpu",
+    "fallbackReason": "cuda_unavailable_or_not_bundled",
+    "clipsPassed": 4,
+    "clipsFailed": 1,
+    "frames": 75,
+    "detections": 300,
+    "aggregateFps": 2.845139251996101,
+    "averageCpuPercent": 47.05375627458878,
+    "peakRssBytes": 419893248,
+    "framesDropped": 0,
+    "queueDepth": 0
+  },
+  "hardware": {
+    "platform": "linux",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "logicalCores": 12,
+    "totalMemoryBytes": 8163377152,
+    "node": "v24.21.0"
+  },
+  "detection": {
+    "metricVersion": "suraksha-evaluation-v1",
+    "method": "greedy-frame-class-IoU; AP uses interpolated 11-point precision-recall; canonical classes are evaluated after mapping",
+    "iouThreshold": 0.5,
+    "overall": {
+      "predictions": 12,
+      "groundTruth": 11,
+      "truePositives": 8,
+      "falsePositives": 4,
+      "falseNegatives": 3,
+      "meanIoU": 0.8204603306736672,
+      "precision": 0.6666666666666666,
+      "recall": 0.7272727272727273,
+      "f1": 0.6956521739130435,
+      "map": 0.8636363636363636
+    },
+    "perClass": {
+      "person": {
+        "predictions": 11,
+        "groundTruth": 10,
+        "truePositives": 7,
+        "falsePositives": 4,
+        "falseNegatives": 3,
+        "meanIoU": 0.8100258638549759,
+        "precision": 0.6363636363636364,
+        "recall": 0.7,
+        "f1": 0.6666666666666666
+      },
+      "vehicle": {
+        "predictions": 1,
+        "groundTruth": 1,
+        "truePositives": 1,
+        "falsePositives": 0,
+        "falseNegatives": 0,
+        "meanIoU": 0.8935015984045063,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    "confidence": {
+      "count": 12,
+      "minimum": 0.3517642833461565,
+      "maximum": 0.9169474301599578,
+      "mean": 0.7283854001553921,
+      "p50": 0.7613218391218979,
+      "p95": 0.9095878633793291
+    },
+    "canonicalMappings": {
+      "vehicle": "car, motorcycle, bus, train, truck"
+    }
+  },
+  "tracking": {
+    "metricVersion": "tracking-metrics-v2",
+    "method": "HOTA follows TrackEval-style global association alignment and Hungarian matching across IoU thresholds 0.05–0.95; IDF1/MOTA/MOTP use frame-wise greedy IoU assignment by canonical category without identity interpolation",
+    "hota": 0.7187505576469079,
+    "hotaAtConfiguredThreshold": 0.7302967433402214,
+    "hotaDetectionAccuracyAtConfiguredThreshold": 0.5333333333333333,
+    "hotaAssociationAccuracyAtConfiguredThreshold": 1,
+    "hotaByThreshold": [
+      {
+        "threshold": 0.05,
+        "detectionAccuracy": 0.9166666666666666,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.7070013583552092,
+        "hota": 0.9574271077563381
+      },
+      {
+        "threshold": 0.1,
+        "detectionAccuracy": 0.9166666666666666,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.7070013583552092,
+        "hota": 0.9574271077563381
+      },
+      {
+        "threshold": 0.15,
+        "detectionAccuracy": 0.9166666666666666,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.7070013583552092,
+        "hota": 0.9574271077563381
+      },
+      {
+        "threshold": 0.2,
+        "detectionAccuracy": 0.9166666666666666,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.7070013583552092,
+        "hota": 0.9574271077563381
+      },
+      {
+        "threshold": 0.25,
+        "detectionAccuracy": 0.9166666666666666,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.7070013583552092,
+        "hota": 0.9574271077563381
+      },
+      {
+        "threshold": 0.3,
+        "detectionAccuracy": 0.9166666666666666,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.7070013583552092,
+        "hota": 0.9574271077563381
+      },
+      {
+        "threshold": 0.35,
+        "detectionAccuracy": 0.9166666666666666,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.7070013583552092,
+        "hota": 0.9574271077563381
+      },
+      {
+        "threshold": 0.4,
+        "detectionAccuracy": 0.6428571428571429,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.7804803858745799,
+        "hota": 0.8017837257372732
+      },
+      {
+        "threshold": 0.45,
+        "detectionAccuracy": 0.6428571428571429,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.7804803858745799,
+        "hota": 0.8017837257372732
+      },
+      {
+        "threshold": 0.5,
+        "detectionAccuracy": 0.5333333333333333,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.8204603306736672,
+        "hota": 0.7302967433402214
+      },
+      {
+        "threshold": 0.55,
+        "detectionAccuracy": 0.5333333333333333,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.8204603306736672,
+        "hota": 0.7302967433402214
+      },
+      {
+        "threshold": 0.6,
+        "detectionAccuracy": 0.4375,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.8586380963651322,
+        "hota": 0.6614378277661477
+      },
+      {
+        "threshold": 0.65,
+        "detectionAccuracy": 0.4375,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.8586380963651322,
+        "hota": 0.6614378277661477
+      },
+      {
+        "threshold": 0.7,
+        "detectionAccuracy": 0.35294117647058826,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.8929745399475636,
+        "hota": 0.5940885257860046
+      },
+      {
+        "threshold": 0.75,
+        "detectionAccuracy": 0.35294117647058826,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.8929745399475636,
+        "hota": 0.5940885257860046
+      },
+      {
+        "threshold": 0.8,
+        "detectionAccuracy": 0.35294117647058826,
+        "associationAccuracy": 1,
+        "localizationAccuracy": 0.8929745399475636,
+        "hota": 0.5940885257860046
+      },
+      {
+        "threshold": 0.85,
+        "detectionAccuracy": 0.2777777777777778,
+        "associationAccuracy": 0.8,
+        "localizationAccuracy": 0.9024551031606578,
+        "hota": 0.4714045207910317
+      },
+      {
+        "threshold": 0.9,
+        "detectionAccuracy": 0.09523809523809523,
+        "associationAccuracy": 0.5,
+        "localizationAccuracy": 0.9324054069879462,
+        "hota": 0.21821789023599236
+      },
+      {
+        "threshold": 0.95,
+        "detectionAccuracy": 0.045454545454545456,
+        "associationAccuracy": 0.2,
+        "localizationAccuracy": 0.9512620793108567,
+        "hota": 0.09534625892455924
+      }
+    ],
+    "idf1": 0.6956521739130435,
+    "mota": 0.36363636363636365,
+    "motp": 0.8204603306736673,
+    "idTruePositive": 8,
+    "idFalsePositive": 4,
+    "idFalseNegative": 3,
+    "idSwitches": 0,
+    "fragmentations": 0,
+    "trackLosses": 3,
+    "trackRecoveries": 0,
+    "evaluatedFrames": 6,
+    "groundTruthObjects": 11
+  },
+  "calibration": {
+    "metricVersion": "suraksha-evaluation-v1",
+    "method": "ten equal-width confidence bins; accuracy means matched at configured IoU threshold",
+    "expectedCalibrationError": 0.2935615391653581,
+    "bins": [
+      {
+        "lower": 0,
+        "upper": 0.1,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.3,
+        "count": 0,
+        "meanConfidence": 0,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.3,
+        "upper": 0.4,
+        "count": 1,
+        "meanConfidence": 0.3517642833461565,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "count": 1,
+        "meanConfidence": 0.48269288422445555,
+        "accuracy": 1
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6,
+        "count": 2,
+        "meanConfidence": 0.5680382404205204,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.7,
+        "count": 1,
+        "meanConfidence": 0.6438408717373036,
+        "accuracy": 0
+      },
+      {
+        "lower": 0.7,
+        "upper": 0.8,
+        "count": 1,
+        "meanConfidence": 0.7613218391218979,
+        "accuracy": 1
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "count": 4,
+        "meanConfidence": 0.8845982872636409,
+        "accuracy": 1
+      },
+      {
+        "lower": 0.9,
+        "upper": 1,
+        "count": 2,
+        "meanConfidence": 0.9132676467696434,
+        "accuracy": 1
+      }
+    ],
+    "limitations": [
+      "Calibration requires representative labeled data; synthetic calibration must not be promoted as site evidence."
+    ]
+  },
+  "latency": {
+    "count": 75,
+    "averageMs": 300.00387770666674,
+    "p50Ms": 260.0960419999974,
+    "p95Ms": 418.5870649999997,
+    "p99Ms": 421.94876699999804,
+    "maximumMs": 448.6234549999972
+  },
+  "failureTests": [
+    {
+      "scenario": "nikon-d300s-test-video-01",
+      "status": "passed",
+      "expected": "Decode and run the current semantic pipeline; preserve failures explicitly.",
+      "errorCode": null,
+      "failureClassification": null
+    },
+    {
+      "scenario": "el-saladillo-maracaibo",
+      "status": "passed",
+      "expected": "Decode and run the current semantic pipeline; preserve failures explicitly.",
+      "errorCode": null,
+      "failureClassification": null
+    },
+    {
+      "scenario": "praha-flood-traffic",
+      "status": "passed",
+      "expected": "Decode and run the current semantic pipeline; preserve failures explicitly.",
+      "errorCode": null,
+      "failureClassification": null
+    },
+    {
+      "scenario": "hong-kong-pasejo",
+      "status": "failed",
+      "expected": "Decode and run the current semantic pipeline; preserve failures explicitly.",
+      "errorCode": "SEMANTIC_FRAME_DIMENSIONS",
+      "failureClassification": {
+        "status": "confirmed",
+        "category": "unsupported_input_dimensions",
+        "layer": "bounded_input_validation",
+        "rootCause": "The decoded PNG width or height exceeds the current 1280-pixel bounded frame contract before model inference.",
+        "operatorOutcome": "The clip fails closed with no detections, events, situations or evidence committed.",
+        "nextMeasurement": "Run a separately labeled resize-to-1280 comparison; do not silently resize the control baseline."
+      }
+    },
+    {
+      "scenario": "walking-in-sands",
+      "status": "passed",
+      "expected": "Decode and run the current semantic pipeline; preserve failures explicitly.",
+      "errorCode": null,
+      "failureClassification": null
+    }
+  ],
+  "repeatability": {
+    "status": "repeatability_pending_second_real_run",
+    "digest": "a4bfa7cb7de29b39a227aa080c578bf9886f556a802dcf54a5d3f0752e054047",
+    "repeats": 1
+  },
+  "promotion": {
+    "state": "registered",
+    "eligible": false,
+    "reason": "Public keyframe benchmark only; representative authorized local evaluation, second repeat and RTSP validation remain incomplete."
+  },
+  "receipt": {
+    "contractVersion": "suraksha-intelligence-contract-v1",
+    "type": "evaluation_receipt",
+    "evaluationId": "commons-real-video-v1-config",
+    "evaluationVersion": "suraksha-evaluation-v1",
+    "generatedAt": "2026-10-09T11:40:53.054Z",
+    "model": {
+      "contractVersion": "suraksha-intelligence-contract-v1",
+      "providerId": "opencv-zoo",
+      "modelId": "yolox-s-coco",
+      "version": "2022nov",
+      "artifactSha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+      "status": "registered",
+      "runtime": "cpu",
+      "capabilities": ["detection", "supported_classes", "cpu_inference"],
+      "input": {
+        "media": "png-frame",
+        "colorSpace": "rgb",
+        "minimumWidth": 32,
+        "minimumHeight": 32
+      },
+      "outputSchemaVersion": "v1",
+      "license": {
+        "name": "Apache-2.0",
+        "source": "https://raw.githubusercontent.com/opencv/opencv_zoo/main/models/object_detection_yolox/LICENSE",
+        "reviewStatus": "cleared",
+        "evidenceRef": "docs/MODEL_PROVENANCE.md"
+      },
+      "failureModes": [
+        "COCO-trained detector has not been site-calibrated.",
+        "Small-object and occlusion performance is unmeasured for the local site.",
+        "No identity, intent, threat or criminality classification is available."
+      ]
+    },
+    "dataset": {
+      "id": "commons-real-video-v1",
+      "version": "1.0.0",
+      "frameCount": 6
+    },
+    "metrics": {
+      "detection": {
+        "metricVersion": "suraksha-evaluation-v1",
+        "method": "greedy-frame-class-IoU; AP uses interpolated 11-point precision-recall; canonical classes are evaluated after mapping",
+        "iouThreshold": 0.5,
+        "overall": {
+          "predictions": 12,
+          "groundTruth": 11,
+          "truePositives": 8,
+          "falsePositives": 4,
+          "falseNegatives": 3,
+          "meanIoU": 0.8204603306736672,
+          "precision": 0.6666666666666666,
+          "recall": 0.7272727272727273,
+          "f1": 0.6956521739130435,
+          "map": 0.8636363636363636
+        },
+        "perClass": {
+          "person": {
+            "predictions": 11,
+            "groundTruth": 10,
+            "truePositives": 7,
+            "falsePositives": 4,
+            "falseNegatives": 3,
+            "meanIoU": 0.8100258638549759,
+            "precision": 0.6363636363636364,
+            "recall": 0.7,
+            "f1": 0.6666666666666666
+          },
+          "vehicle": {
+            "predictions": 1,
+            "groundTruth": 1,
+            "truePositives": 1,
+            "falsePositives": 0,
+            "falseNegatives": 0,
+            "meanIoU": 0.8935015984045063,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          }
+        },
+        "confidence": {
+          "count": 12,
+          "minimum": 0.3517642833461565,
+          "maximum": 0.9169474301599578,
+          "mean": 0.7283854001553921,
+          "p50": 0.7613218391218979,
+          "p95": 0.9095878633793291
+        },
+        "canonicalMappings": {
+          "vehicle": "car, motorcycle, bus, train, truck"
+        }
+      },
+      "tracking": {
+        "metricVersion": "tracking-metrics-v2",
+        "method": "HOTA follows TrackEval-style global association alignment and Hungarian matching across IoU thresholds 0.05–0.95; IDF1/MOTA/MOTP use frame-wise greedy IoU assignment by canonical category without identity interpolation",
+        "hota": 0.7187505576469079,
+        "hotaAtConfiguredThreshold": 0.7302967433402214,
+        "hotaDetectionAccuracyAtConfiguredThreshold": 0.5333333333333333,
+        "hotaAssociationAccuracyAtConfiguredThreshold": 1,
+        "hotaByThreshold": [
+          {
+            "threshold": 0.05,
+            "detectionAccuracy": 0.9166666666666666,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.7070013583552092,
+            "hota": 0.9574271077563381
+          },
+          {
+            "threshold": 0.1,
+            "detectionAccuracy": 0.9166666666666666,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.7070013583552092,
+            "hota": 0.9574271077563381
+          },
+          {
+            "threshold": 0.15,
+            "detectionAccuracy": 0.9166666666666666,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.7070013583552092,
+            "hota": 0.9574271077563381
+          },
+          {
+            "threshold": 0.2,
+            "detectionAccuracy": 0.9166666666666666,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.7070013583552092,
+            "hota": 0.9574271077563381
+          },
+          {
+            "threshold": 0.25,
+            "detectionAccuracy": 0.9166666666666666,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.7070013583552092,
+            "hota": 0.9574271077563381
+          },
+          {
+            "threshold": 0.3,
+            "detectionAccuracy": 0.9166666666666666,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.7070013583552092,
+            "hota": 0.9574271077563381
+          },
+          {
+            "threshold": 0.35,
+            "detectionAccuracy": 0.9166666666666666,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.7070013583552092,
+            "hota": 0.9574271077563381
+          },
+          {
+            "threshold": 0.4,
+            "detectionAccuracy": 0.6428571428571429,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.7804803858745799,
+            "hota": 0.8017837257372732
+          },
+          {
+            "threshold": 0.45,
+            "detectionAccuracy": 0.6428571428571429,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.7804803858745799,
+            "hota": 0.8017837257372732
+          },
+          {
+            "threshold": 0.5,
+            "detectionAccuracy": 0.5333333333333333,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.8204603306736672,
+            "hota": 0.7302967433402214
+          },
+          {
+            "threshold": 0.55,
+            "detectionAccuracy": 0.5333333333333333,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.8204603306736672,
+            "hota": 0.7302967433402214
+          },
+          {
+            "threshold": 0.6,
+            "detectionAccuracy": 0.4375,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.8586380963651322,
+            "hota": 0.6614378277661477
+          },
+          {
+            "threshold": 0.65,
+            "detectionAccuracy": 0.4375,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.8586380963651322,
+            "hota": 0.6614378277661477
+          },
+          {
+            "threshold": 0.7,
+            "detectionAccuracy": 0.35294117647058826,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.8929745399475636,
+            "hota": 0.5940885257860046
+          },
+          {
+            "threshold": 0.75,
+            "detectionAccuracy": 0.35294117647058826,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.8929745399475636,
+            "hota": 0.5940885257860046
+          },
+          {
+            "threshold": 0.8,
+            "detectionAccuracy": 0.35294117647058826,
+            "associationAccuracy": 1,
+            "localizationAccuracy": 0.8929745399475636,
+            "hota": 0.5940885257860046
+          },
+          {
+            "threshold": 0.85,
+            "detectionAccuracy": 0.2777777777777778,
+            "associationAccuracy": 0.8,
+            "localizationAccuracy": 0.9024551031606578,
+            "hota": 0.4714045207910317
+          },
+          {
+            "threshold": 0.9,
+            "detectionAccuracy": 0.09523809523809523,
+            "associationAccuracy": 0.5,
+            "localizationAccuracy": 0.9324054069879462,
+            "hota": 0.21821789023599236
+          },
+          {
+            "threshold": 0.95,
+            "detectionAccuracy": 0.045454545454545456,
+            "associationAccuracy": 0.2,
+            "localizationAccuracy": 0.9512620793108567,
+            "hota": 0.09534625892455924
+          }
+        ],
+        "idf1": 0.6956521739130435,
+        "mota": 0.36363636363636365,
+        "motp": 0.8204603306736673,
+        "idTruePositive": 8,
+        "idFalsePositive": 4,
+        "idFalseNegative": 3,
+        "idSwitches": 0,
+        "fragmentations": 0,
+        "trackLosses": 3,
+        "trackRecoveries": 0,
+        "evaluatedFrames": 6,
+        "groundTruthObjects": 11
+      },
+      "calibration": {
+        "metricVersion": "suraksha-evaluation-v1",
+        "method": "ten equal-width confidence bins; accuracy means matched at configured IoU threshold",
+        "expectedCalibrationError": 0.2935615391653581,
+        "bins": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "count": 0,
+            "meanConfidence": 0,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "count": 0,
+            "meanConfidence": 0,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "count": 0,
+            "meanConfidence": 0,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "count": 1,
+            "meanConfidence": 0.3517642833461565,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "count": 1,
+            "meanConfidence": 0.48269288422445555,
+            "accuracy": 1
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "count": 2,
+            "meanConfidence": 0.5680382404205204,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "count": 1,
+            "meanConfidence": 0.6438408717373036,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "count": 1,
+            "meanConfidence": 0.7613218391218979,
+            "accuracy": 1
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "count": 4,
+            "meanConfidence": 0.8845982872636409,
+            "accuracy": 1
+          },
+          {
+            "lower": 0.9,
+            "upper": 1,
+            "count": 2,
+            "meanConfidence": 0.9132676467696434,
+            "accuracy": 1
+          }
+        ],
+        "limitations": [
+          "Calibration requires representative labeled data; synthetic calibration must not be promoted as site evidence."
+        ]
+      },
+      "latency": {
+        "count": 75,
+        "averageMs": 300.00387770666674,
+        "p50Ms": 260.0960419999974,
+        "p95Ms": 418.5870649999997,
+        "p99Ms": 421.94876699999804,
+        "maximumMs": 448.6234549999972
+      }
+    },
+    "operatingConditions": ["public Creative Commons videos", "PNG keyframe sampling", "CPU-only"],
+    "limitations": [
+      "Benchmark scope and scenario coverage are limited to the registered dataset manifest.",
+      "Accuracy and calibration results must not be generalized beyond the recorded dataset and configuration."
+    ],
+    "configuration": {
+      "id": "commons-real-video-v1-config",
+      "version": "1.0.0",
+      "iouThreshold": 0.5,
+      "confidenceThreshold": 0.35,
+      "trackingIouThreshold": 0.5,
+      "operatingConditions": [
+        "public Creative Commons videos",
+        "PNG keyframe sampling",
+        "CPU-only"
+      ],
+      "expectedClasses": ["person", "vehicle"],
+      "canonicalMappings": {
+        "vehicle": "car, motorcycle, bus, train, truck"
+      }
+    },
+    "runtime": {
+      "provider": "cpu",
+      "selectedProvider": "cpu",
+      "fallbackProvider": "cpu",
+      "fallbackReason": "cuda_unavailable_or_not_bundled",
+      "clipsPassed": 4,
+      "clipsFailed": 1,
+      "frames": 75,
+      "detections": 300,
+      "aggregateFps": 2.845139251996101,
+      "averageCpuPercent": 47.05375627458878,
+      "peakRssBytes": 419893248,
+      "framesDropped": 0,
+      "queueDepth": 0
+    },
+    "hardware": {
+      "platform": "linux",
+      "kernel": "6.6.87.2-microsoft-standard-WSL2",
+      "logicalCores": 12,
+      "totalMemoryBytes": 8163377152,
+      "node": "v24.21.0"
+    },
+    "failureTests": [
+      {
+        "scenario": "nikon-d300s-test-video-01",
+        "status": "passed",
+        "expected": "Decode and run the current semantic pipeline; preserve failures explicitly.",
+        "errorCode": null,
+        "failureClassification": null
+      },
+      {
+        "scenario": "el-saladillo-maracaibo",
+        "status": "passed",
+        "expected": "Decode and run the current semantic pipeline; preserve failures explicitly.",
+        "errorCode": null,
+        "failureClassification": null
+      },
+      {
+        "scenario": "praha-flood-traffic",
+        "status": "passed",
+        "expected": "Decode and run the current semantic pipeline; preserve failures explicitly.",
+        "errorCode": null,
+        "failureClassification": null
+      },
+      {
+        "scenario": "hong-kong-pasejo",
+        "status": "failed",
+        "expected": "Decode and run the current semantic pipeline; preserve failures explicitly.",
+        "errorCode": "SEMANTIC_FRAME_DIMENSIONS",
+        "failureClassification": {
+          "status": "confirmed",
+          "category": "unsupported_input_dimensions",
+          "layer": "bounded_input_validation",
+          "rootCause": "The decoded PNG width or height exceeds the current 1280-pixel bounded frame contract before model inference.",
+          "operatorOutcome": "The clip fails closed with no detections, events, situations or evidence committed.",
+          "nextMeasurement": "Run a separately labeled resize-to-1280 comparison; do not silently resize the control baseline."
+        }
+      },
+      {
+        "scenario": "walking-in-sands",
+        "status": "passed",
+        "expected": "Decode and run the current semantic pipeline; preserve failures explicitly.",
+        "errorCode": null,
+        "failureClassification": null
+      }
+    ],
+    "repeatability": {
+      "status": "repeatability_pending_second_real_run",
+      "digest": "a4bfa7cb7de29b39a227aa080c578bf9886f556a802dcf54a5d3f0752e054047",
+      "repeats": 1
+    }
+  },
+  "baselineName": "PUBLIC REAL-VIDEO CONTROL BASELINE",
+  "baselineInterpretation": {
+    "headline": "USEFUL INITIAL BASELINE",
+    "limitation": "NOT MODEL PROMOTION EVIDENCE",
+    "rationale": "The benchmark uses public footage and sparse manual keyframe annotations; it is not representative authorized local evidence."
+  },
+  "acceptedBaseline": {
+    "clipsRegistered": 5,
+    "clipsCompleted": 4,
+    "clipsFailed": 1,
+    "precision": 0.6667,
+    "recall": 0.7273,
+    "meanIoU": 0.8205,
+    "idf1": 0.6957,
+    "mota": 0.3636,
+    "motp": 0.8205,
+    "averageInferenceMs": 261.7,
+    "p95InferenceMs": 384.4,
+    "annotatedObjects": 11,
+    "annotatedKeyframes": 6
+  },
+  "sourceDataset": {
+    "id": "commons-real-video-v1",
+    "version": "1.0.0",
+    "title": "Wikimedia Commons real-video semantic keyframe set",
+    "kind": "public_benchmark",
+    "license": "Per-clip Creative Commons licenses recorded in each clip entry",
+    "provenance": "Downloaded from Wikimedia Commons original-file URLs on 2026-10-06 for local evaluation; no customer or government footage.",
+    "groundTruthDefinition": "Manual normalized bounding boxes and track references on selected keyframes only. Unannotated frames are excluded from accuracy metrics but remain in runtime/tracking workflow runs.",
+    "classes": ["person", "vehicle"],
+    "clips": [
+      {
+        "id": "nikon-d300s-test-video-01",
+        "mediaPath": ".local/evaluation/media/nikon-d300s-test-video-01.ogv",
+        "mediaSha256": "63fe68df98fe0db202c612b24cd4c1f54ecbc5a0b6fd0354ca46353b00f531fe",
+        "source": "https://commons.wikimedia.org/wiki/File:Nikon_D300s_Test_Video_01.ogv",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/0/05/Nikon_D300s_Test_Video_01.ogv",
+        "license": "CC BY-SA 3.0",
+        "author": "ShakataGaNai",
+        "scenario": ["outdoor", "multiple_people", "vehicle", "bright_light"],
+        "annotationFrames": ["frame-001"],
+        "groundTruth": [
+          {
+            "frameId": "frame-001",
+            "trackId": "P-NIKON-01",
+            "category": "person",
+            "bbox": {
+              "x": 0.28,
+              "y": 0.31,
+              "width": 0.08,
+              "height": 0.38
+            }
+          },
+          {
+            "frameId": "frame-001",
+            "trackId": "P-NIKON-02",
+            "category": "person",
+            "bbox": {
+              "x": 0.49,
+              "y": 0.19,
+              "width": 0.1,
+              "height": 0.45
+            }
+          }
+        ]
+      },
+      {
+        "id": "el-saladillo-maracaibo",
+        "mediaPath": ".local/evaluation/media/el-saladillo-maracaibo.ogv",
+        "mediaSha256": "ffa021c85ab4bf392ba41049aae6f2346e2fc7bdfac29ac11cca7f10021ec21b",
+        "source": "https://commons.wikimedia.org/wiki/File:El_Saladillo_de_Maracaibo_calle_Carabobo.ogv",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/d/d1/El_Saladillo_de_Maracaibo_calle_Carabobo.ogv",
+        "license": "CC0",
+        "author": "Wilfredor",
+        "scenario": ["outdoor", "sparse", "bright_light", "frame_entry_exit"],
+        "annotationFrames": ["frame-010"],
+        "groundTruth": [
+          {
+            "frameId": "frame-010",
+            "trackId": "P-SALADILLO-01",
+            "category": "person",
+            "bbox": {
+              "x": 0.47,
+              "y": 0.14,
+              "width": 0.21,
+              "height": 0.46
+            }
+          }
+        ]
+      },
+      {
+        "id": "praha-flood-traffic",
+        "mediaPath": ".local/evaluation/media/praha-flood-traffic.ogv",
+        "mediaSha256": "8bbc5fcb12daf7f01e74adf97147e37e320e6b31588d3f03912049be5f4a2271",
+        "source": "https://commons.wikimedia.org/wiki/File:Praha,_doprava_p%C5%99i_povodni_2013_(002).ogv",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Praha%2C_doprava_p%C5%99i_povodni_2013_%28002%29.ogv",
+        "license": "CC BY-SA 3.0",
+        "author": "Juandev",
+        "scenario": ["outdoor", "multiple_people", "crowded", "vehicle", "camera_angle"],
+        "annotationFrames": ["frame-001"],
+        "groundTruth": [
+          {
+            "frameId": "frame-001",
+            "trackId": "P-PRAHA-01",
+            "category": "person",
+            "bbox": {
+              "x": 0.09,
+              "y": 0.56,
+              "width": 0.06,
+              "height": 0.16
+            }
+          },
+          {
+            "frameId": "frame-001",
+            "trackId": "P-PRAHA-02",
+            "category": "person",
+            "bbox": {
+              "x": 0.25,
+              "y": 0.53,
+              "width": 0.06,
+              "height": 0.14
+            }
+          },
+          {
+            "frameId": "frame-001",
+            "trackId": "P-PRAHA-03",
+            "category": "person",
+            "bbox": {
+              "x": 0.49,
+              "y": 0.53,
+              "width": 0.06,
+              "height": 0.13
+            }
+          },
+          {
+            "frameId": "frame-001",
+            "trackId": "P-PRAHA-04",
+            "category": "person",
+            "bbox": {
+              "x": 0.55,
+              "y": 0.54,
+              "width": 0.04,
+              "height": 0.1
+            }
+          },
+          {
+            "frameId": "frame-001",
+            "trackId": "vehicle",
+            "category": "vehicle",
+            "bbox": {
+              "x": 0,
+              "y": 0.52,
+              "width": 0.12,
+              "height": 0.16
+            }
+          }
+        ]
+      },
+      {
+        "id": "hong-kong-pasejo",
+        "mediaPath": ".local/evaluation/media/hong-kong-pasejo.webm",
+        "mediaSha256": "5d15fffccf4ffbc95c8a1a56f7a7f83373bdfee162118192e38e9cb4b82da894",
+        "source": "https://commons.wikimedia.org/wiki/File:Pasejo_en_Hong_Kong_Island_(2014).webm",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Pasejo_en_Hong_Kong_Island_%282014%29.webm",
+        "license": "CC BY-SA 4.0",
+        "author": "RG72",
+        "scenario": ["indoor", "sparse", "portrait_camera"],
+        "annotationFrames": [],
+        "groundTruth": [],
+        "expectedValidation": "blocked_by_input_dimensions",
+        "failureAnalysis": {
+          "status": "confirmed",
+          "category": "unsupported_input_dimensions",
+          "layer": "bounded_input_validation",
+          "rootCause": "The decoded PNG width or height exceeds the current 1280-pixel bounded frame contract before model inference.",
+          "operatorOutcome": "The clip fails closed with no detections, events, situations or evidence committed.",
+          "nextMeasurement": "Run a separately labeled resize-to-1280 comparison; do not silently resize the control baseline."
+        }
+      },
+      {
+        "id": "walking-in-sands",
+        "mediaPath": ".local/evaluation/media/walking-in-sands.webm",
+        "mediaSha256": "f0d21f5f6e085cb8f613b02803b99c4b01a2d002300872760df2a8d5580114ef",
+        "source": "https://commons.wikimedia.org/wiki/File:Walking_in_the_sands.webm",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/3/30/Walking_in_the_sands.webm",
+        "license": "CC BY 3.0",
+        "author": "sgu18ify",
+        "scenario": ["outdoor", "sparse", "bright_light", "stationary_people"],
+        "annotationFrames": ["frame-001", "frame-010", "frame-018"],
+        "groundTruth": [
+          {
+            "frameId": "frame-001",
+            "trackId": "P-SANDS-01",
+            "category": "person",
+            "bbox": {
+              "x": 0.48,
+              "y": 0.19,
+              "width": 0.13,
+              "height": 0.77
+            }
+          },
+          {
+            "frameId": "frame-010",
+            "trackId": "P-SANDS-01",
+            "category": "person",
+            "bbox": {
+              "x": 0.34,
+              "y": 0.41,
+              "width": 0.08,
+              "height": 0.46
+            }
+          },
+          {
+            "frameId": "frame-018",
+            "trackId": "P-SANDS-01",
+            "category": "person",
+            "bbox": {
+              "x": 0.31,
+              "y": 0.37,
+              "width": 0.09,
+              "height": 0.44
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "clips": [
+    {
+      "id": "nikon-d300s-test-video-01",
+      "license": "CC BY-SA 3.0",
+      "author": "ShakataGaNai",
+      "scenario": ["outdoor", "multiple_people", "vehicle", "bright_light"],
+      "mediaSha256": "63fe68df98fe0db202c612b24cd4c1f54ecbc5a0b6fd0354ca46353b00f531fe",
+      "annotationFrames": ["frame-001"],
+      "status": "passed",
+      "runtime": {
+        "frames": 15,
+        "detections": 41,
+        "tracks": 11,
+        "situations": 9,
+        "inferenceMs": 5163.284742,
+        "averageInferenceMs": 246.13718146666685,
+        "modelInferenceMs": 3692.0577220000027,
+        "orchestrationMs": 1471.227019999997,
+        "fps": 2.9051274042635398,
+        "runtime": "cpu",
+        "provider": "cpu",
+        "cpu": {
+          "userMs": 24768.304,
+          "systemMs": 269.711,
+          "utilizationPercent": 40.41034640270087,
+          "logicalCores": 12
+        },
+        "latency": {
+          "averageMs": 246.13718146666685,
+          "p50Ms": 243.7007590000003,
+          "p95Ms": 266.97792500000014,
+          "p99Ms": 266.97792500000014,
+          "maximumMs": 333.59946500000024
+        },
+        "framesDropped": 0,
+        "queueDepth": 0,
+        "streams": 1,
+        "rssBytes": 285446144,
+        "memoryProfile": {
+          "rssStartBytes": 70217728,
+          "rssEndBytes": 285315072,
+          "rssGrowthBytes": 215097344,
+          "peakRssBytes": 285315072,
+          "heapUsedStartBytes": 7262776,
+          "heapUsedEndBytes": 8032592,
+          "heapUsedGrowthBytes": 769816
+        },
+        "trackLosses": 11,
+        "trackRecoveries": 0
+      },
+      "annotatedPredictionCount": 2,
+      "annotatedGroundTruthCount": 2,
+      "situationCount": 9,
+      "suppressionCount": 0
+    },
+    {
+      "id": "el-saladillo-maracaibo",
+      "license": "CC0",
+      "author": "Wilfredor",
+      "scenario": ["outdoor", "sparse", "bright_light", "frame_entry_exit"],
+      "mediaSha256": "ffa021c85ab4bf392ba41049aae6f2346e2fc7bdfac29ac11cca7f10021ec21b",
+      "annotationFrames": ["frame-010"],
+      "status": "passed",
+      "runtime": {
+        "frames": 15,
+        "detections": 4,
+        "tracks": 1,
+        "situations": 1,
+        "inferenceMs": 5477.853264,
+        "averageInferenceMs": 306.4658493333336,
+        "modelInferenceMs": 4596.987740000004,
+        "orchestrationMs": 880.8655239999962,
+        "fps": 2.7382989790140533,
+        "runtime": "cpu",
+        "provider": "cpu",
+        "cpu": {
+          "userMs": 31879.626,
+          "systemMs": 320.041,
+          "utilizationPercent": 48.98461959482916,
+          "logicalCores": 12
+        },
+        "latency": {
+          "averageMs": 306.4658493333336,
+          "p50Ms": 245.84208300000137,
+          "p95Ms": 418.5870649999997,
+          "p99Ms": 418.5870649999997,
+          "maximumMs": 418.98668499999985
+        },
+        "framesDropped": 0,
+        "queueDepth": 0,
+        "streams": 1,
+        "rssBytes": 378281984,
+        "memoryProfile": {
+          "rssStartBytes": 285446144,
+          "rssEndBytes": 378281984,
+          "rssGrowthBytes": 92835840,
+          "peakRssBytes": 423333888,
+          "heapUsedStartBytes": 8376816,
+          "heapUsedEndBytes": 7615768,
+          "heapUsedGrowthBytes": -761048
+        },
+        "trackLosses": 1,
+        "trackRecoveries": 0
+      },
+      "annotatedPredictionCount": 1,
+      "annotatedGroundTruthCount": 1,
+      "situationCount": 1,
+      "suppressionCount": 0
+    },
+    {
+      "id": "praha-flood-traffic",
+      "license": "CC BY-SA 3.0",
+      "author": "Juandev",
+      "scenario": ["outdoor", "multiple_people", "crowded", "vehicle", "camera_angle"],
+      "mediaSha256": "8bbc5fcb12daf7f01e74adf97147e37e320e6b31588d3f03912049be5f4a2271",
+      "annotationFrames": ["frame-001"],
+      "status": "passed",
+      "runtime": {
+        "frames": 27,
+        "detections": 236,
+        "tracks": 24,
+        "situations": 23,
+        "inferenceMs": 9027.869628999999,
+        "averageInferenceMs": 315.420792592593,
+        "modelInferenceMs": 8516.36140000001,
+        "orchestrationMs": 511.5082289999882,
+        "fps": 2.9907388021276446,
+        "runtime": "cpu",
+        "provider": "cpu",
+        "cpu": {
+          "userMs": 54956.195,
+          "systemMs": 293.705,
+          "utilizationPercent": 50.99938880977536,
+          "logicalCores": 12
+        },
+        "latency": {
+          "averageMs": 315.420792592593,
+          "p50Ms": 330.7982809999994,
+          "p95Ms": 409.6544900000008,
+          "p99Ms": 412.4410280000011,
+          "maximumMs": 416.7053220000016
+        },
+        "framesDropped": 0,
+        "queueDepth": 0,
+        "streams": 1,
+        "rssBytes": 398012416,
+        "memoryProfile": {
+          "rssStartBytes": 378281984,
+          "rssEndBytes": 398012416,
+          "rssGrowthBytes": 19730432,
+          "peakRssBytes": 442507264,
+          "heapUsedStartBytes": 7971496,
+          "heapUsedEndBytes": 10296480,
+          "heapUsedGrowthBytes": 2324984
+        },
+        "trackLosses": 15,
+        "trackRecoveries": 0
+      },
+      "annotatedPredictionCount": 6,
+      "annotatedGroundTruthCount": 5,
+      "situationCount": 23,
+      "suppressionCount": 0
+    },
+    {
+      "id": "hong-kong-pasejo",
+      "license": "CC BY-SA 4.0",
+      "author": "RG72",
+      "scenario": ["indoor", "sparse", "portrait_camera"],
+      "mediaSha256": "5d15fffccf4ffbc95c8a1a56f7a7f83373bdfee162118192e38e9cb4b82da894",
+      "annotationFrames": [],
+      "status": "failed",
+      "errorCode": "SEMANTIC_FRAME_DIMENSIONS",
+      "error": "Semantic detector frame dimensions are outside the bounded range.",
+      "failureClassification": {
+        "status": "confirmed",
+        "category": "unsupported_input_dimensions",
+        "layer": "bounded_input_validation",
+        "rootCause": "The decoded PNG width or height exceeds the current 1280-pixel bounded frame contract before model inference.",
+        "operatorOutcome": "The clip fails closed with no detections, events, situations or evidence committed.",
+        "nextMeasurement": "Run a separately labeled resize-to-1280 comparison; do not silently resize the control baseline."
+      }
+    },
+    {
+      "id": "walking-in-sands",
+      "license": "CC BY 3.0",
+      "author": "sgu18ify",
+      "scenario": ["outdoor", "sparse", "bright_light", "stationary_people"],
+      "mediaSha256": "f0d21f5f6e085cb8f613b02803b99c4b01a2d002300872760df2a8d5580114ef",
+      "annotationFrames": ["frame-001", "frame-010", "frame-018"],
+      "status": "passed",
+      "runtime": {
+        "frames": 18,
+        "detections": 19,
+        "tracks": 2,
+        "situations": 1,
+        "inferenceMs": 6554.053887000002,
+        "averageInferenceMs": 316.3824425555548,
+        "modelInferenceMs": 5694.883965999987,
+        "orchestrationMs": 859.1699210000152,
+        "fps": 2.7463918225791657,
+        "runtime": "cpu",
+        "provider": "cpu",
+        "cpu": {
+          "userMs": 37429.132,
+          "systemMs": 181.178,
+          "utilizationPercent": 47.82067029104973,
+          "logicalCores": 12
+        },
+        "latency": {
+          "averageMs": 316.3824425555548,
+          "p50Ms": 271.56168799999796,
+          "p95Ms": 421.94876699999804,
+          "p99Ms": 421.94876699999804,
+          "maximumMs": 448.6234549999972
+        },
+        "framesDropped": 0,
+        "queueDepth": 0,
+        "streams": 1,
+        "rssBytes": 419893248,
+        "memoryProfile": {
+          "rssStartBytes": 382668800,
+          "rssEndBytes": 419893248,
+          "rssGrowthBytes": 37224448,
+          "peakRssBytes": 419893248,
+          "heapUsedStartBytes": 7909256,
+          "heapUsedEndBytes": 9651312,
+          "heapUsedGrowthBytes": 1742056
+        },
+        "trackLosses": 0,
+        "trackRecoveries": 0
+      },
+      "annotatedPredictionCount": 3,
+      "annotatedGroundTruthCount": 3,
+      "situationCount": 1,
+      "suppressionCount": 0
+    }
+  ],
+  "annotationScope": "Only manually annotated keyframes contribute detection/tracking metrics; all sampled frames contribute runtime results."
+}

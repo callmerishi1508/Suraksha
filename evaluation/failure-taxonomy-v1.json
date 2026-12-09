@@ -1,0 +1,81 @@
+{
+  "id": "semantic-real-video-failure-taxonomy-v1",
+  "version": "1.0.0",
+  "status": "initial_public_baseline",
+  "scope": "Public real-video control baseline; error ranking will be revised after authorized representative annotations.",
+  "rankedCurrentObservations": [
+    {
+      "rank": 1,
+      "category": "sparse_evaluation_coverage",
+      "severity": "evaluation_blocker",
+      "evidence": "11 manually annotated objects across 6 keyframes",
+      "interpretation": "The result cannot support site or production accuracy claims.",
+      "nextAction": "Collect and annotate representative sequences before model changes."
+    },
+    {
+      "rank": 2,
+      "category": "detection_mismatch",
+      "severity": "measured",
+      "evidence": "4 false positives and 3 false negatives in the accepted public baseline",
+      "interpretation": "Manual review is required to classify class confusion, small/distant subjects, occlusion, lighting and annotation disagreement.",
+      "nextAction": "Attach representative frame references and assign an error subtype."
+    },
+    {
+      "rank": 3,
+      "category": "track_loss",
+      "severity": "measured",
+      "evidence": "3 track losses in the accepted public baseline",
+      "interpretation": "The sparse keyframe sample cannot distinguish detector miss, association failure, occlusion or annotation gap.",
+      "nextAction": "Run longer multi-person sequences with reviewed ground-truth IDs and HOTA."
+    },
+    {
+      "rank": 4,
+      "category": "unsupported_input_dimensions",
+      "severity": "preserved_failure",
+      "evidence": "hong-kong-pasejo returned SEMANTIC_FRAME_DIMENSIONS",
+      "interpretation": "The bounded PNG contract rejected a decoded width or height above 1280 before model inference.",
+      "nextAction": "Measure an explicitly labeled resize-to-1280 comparison; do not silently alter the control baseline."
+    },
+    {
+      "rank": 5,
+      "category": "confidence_calibration",
+      "severity": "measured",
+      "evidence": "Accepted public baseline ECE is approximately 0.2936",
+      "interpretation": "Raw detector confidence should not be treated as event confidence or risk.",
+      "nextAction": "Recalculate calibration on the authorized representative set before threshold tuning."
+    },
+    {
+      "rank": 6,
+      "category": "long_run_resource_drift",
+      "severity": "observed_stability_gap",
+      "evidence": "30-minute repeated real-video semantic-engine run: RSS growth 93.7 MB and average latency drift 117.3 ms; zero queue depth and dropped frames.",
+      "interpretation": "The run completed, but stable long-run operation is not established. RTSP, database and storage behavior were not part of this direct-engine run.",
+      "nextAction": "Profile memory and latency drift, repeat with persisted API and RTSP when the environment is available."
+    }
+  ],
+  "requiredErrorLabels": [
+    "missed_person",
+    "wrong_class",
+    "duplicate_detection",
+    "low_confidence_detection",
+    "small_object_miss",
+    "occlusion_miss",
+    "low_light_miss",
+    "motion_blur_miss",
+    "track_switch",
+    "track_fragmentation",
+    "track_loss",
+    "track_recovery",
+    "false_zone_event",
+    "incorrect_event_correlation",
+    "input_dimension_failure",
+    "decoder_failure",
+    "storage_or_evidence_failure"
+  ],
+  "confidenceSeparation": {
+    "modelConfidence": "Raw detector confidence attached to a detection.",
+    "systemEventConfidence": "Measured confidence in the derived event correlation.",
+    "riskPriority": "Human-review prioritization; not a probability that an incident is true."
+  },
+  "promotionState": "registered"
+}

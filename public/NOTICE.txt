@@ -1,0 +1,23 @@
+SURAKSHA frontend third-party notices
+
+The frontend uses these third-party runtime libraries and font assets:
+- React and React DOM (Meta Platforms, Inc. and affiliates): MIT.
+- Scheduler (Meta Platforms, Inc. and affiliates): MIT.
+- Lucide React icons: ISC; see the complete included license for inherited notices.
+- Inter font, distributed via @fontsource-variable/inter: SIL Open Font License 1.1.
+- IBM Plex Mono font, distributed via @fontsource/ibm-plex-mono: SIL Open Font License 1.1.
+
+Complete license and copyright notices accompany this build under /licenses/.
+Fonts are served locally. No font CDN, third-party analytics, model weights or
+training datasets are used by the active application.
+
+The Windows desktop uses Electron 44.5.1 (MIT) and its Chromium/embedded Node
+runtime. The portable folder retains Electron's LICENSE and Chromium's complete
+third-party notices. Chromium's required ffmpeg.dll is part of that runtime.
+The application's external RTSP ffmpeg.exe is not bundled: operators separately
+select an approved runtime and must review its licenses, source/distribution and
+patent obligations. MediaMTX is used only by isolated synthetic RTSP tests and
+is not included in the application.
+
+This notice is not a full software bill of materials or a legal compliance
+certification. Review all dependencies and distribution terms before release.

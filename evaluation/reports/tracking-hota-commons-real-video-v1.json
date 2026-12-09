@@ -1,0 +1,26 @@
+{
+  "reportId": "tracking-hota-commons-real-video-v1",
+  "status": "public_control_sparse",
+  "sourceReport": "evaluation/reports/commons-real-video-v1.json",
+  "modelState": "registered",
+  "metricVersion": "tracking-metrics-v2",
+  "sequenceScope": {
+    "evaluatedFrames": 6,
+    "groundTruthObjects": 11,
+    "authorizedMultiPersonSequences": false,
+    "oneThreeTenTwentyFivePersonWorkloads": "not_run"
+  },
+  "metrics": {
+    "hota": 0.7188,
+    "hotaAtConfiguredThreshold": 0.7303,
+    "idF1": 0.6957,
+    "mota": 0.3636,
+    "motp": 0.8205,
+    "idSwitches": 0,
+    "fragmentations": 0,
+    "trackLosses": 3,
+    "trackRecoveries": 0
+  },
+  "interpretation": "HOTA is now measured across IoU thresholds, but the sparse keyframe sample is insufficient evidence of sequence tracking quality.",
+  "nextRequirement": "Run reviewed multi-person authorized sequences with stable ground-truth IDs and meaningful 1/3/10-person workloads. Attempt 25 only if measurable."
+}

@@ -1,0 +1,31 @@
+{
+  "reportId": "full-regression-v4",
+  "generatedAt": "2026-10-13T07:08:00Z",
+  "command": "node --test --test-concurrency=1 tests/*.test.mjs",
+  "status": "passed_supported_windows",
+  "tests": 318,
+  "passed": 318,
+  "failed": 0,
+  "skipped": 0,
+  "cancelled": 0,
+  "todo": 0,
+  "environment": {
+    "platform": "Windows",
+    "nodeHost": "v24.16.0",
+    "projectElectron": "44.5.1",
+    "embeddedNode": "24.21.0",
+    "ffmpeg": "project-local pinned Windows x64 runtime",
+    "mediamtx": "project-local v1.21.1 Windows fixture",
+    "testConcurrency": 1,
+    "rtspFixture": true,
+    "analysisFixture": true
+  },
+  "evidenceLog": "evaluation/reports/windows-full-regression-v4.log",
+  "comparison": {
+    "priorSupportedRun": "evaluation/reports/full-regression-v3.json",
+    "newFailures": 0,
+    "newSemanticRegressionNames": []
+  },
+  "promotionState": "registered",
+  "nextRequirement": "Run the separate authorized local RTSP source, representative dataset, human accessibility sign-off, workload capacity and persisted RTSP/database stability gates."
+}

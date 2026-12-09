@@ -1,0 +1,176 @@
+{
+  "reportVersion": "semantic-runtime-benchmark-v1",
+  "generatedAt": "2026-10-06T11:13:24.905Z",
+  "model": {
+    "contractVersion": "suraksha-intelligence-contract-v1",
+    "providerId": "opencv-zoo",
+    "modelId": "yolox-s-coco",
+    "version": "2022nov",
+    "artifactSha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+    "status": "registered",
+    "runtime": "cpu",
+    "capabilities": ["detection", "supported_classes", "cpu_inference"],
+    "input": {
+      "media": "png-frame",
+      "colorSpace": "rgb",
+      "minimumWidth": 32,
+      "minimumHeight": 32
+    },
+    "outputSchemaVersion": "v1",
+    "license": {
+      "name": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/opencv/opencv_zoo/main/models/object_detection_yolox/LICENSE",
+      "reviewStatus": "cleared",
+      "evidenceRef": "docs/MODEL_PROVENANCE.md"
+    },
+    "failureModes": [
+      "COCO-trained detector has not been site-calibrated.",
+      "Small-object and occlusion performance is unmeasured for the local site.",
+      "No identity, intent, threat or criminality classification is available."
+    ]
+  },
+  "input": {
+    "width": 320,
+    "height": 240,
+    "frameCountPerStream": 3,
+    "bytesSha256": "192039ec6016f70245db9ca1bf7851bbea9ac151a5562952dbf1e0086ec4f51c",
+    "kind": "synthetic-flat-frame-runtime-control"
+  },
+  "hardware": {
+    "platform": "linux",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "logicalCores": 12,
+    "totalMemoryBytes": 8163377152,
+    "node": "v24.21.0"
+  },
+  "idle": {
+    "elapsedMs": 251.33479799999986,
+    "cpuPercent": 0.09164402827074246,
+    "rssBytes": 68501504
+  },
+  "workloads": [
+    {
+      "streams": 1,
+      "frames": 3,
+      "detections": 0,
+      "wallClockMs": 2032.197135,
+      "aggregateFps": 1.4762347354652678,
+      "averageInferenceMs": 215.7458133333336,
+      "p95InferenceMs": 245.47270800000024,
+      "cpuPercent": 27.008809359432544,
+      "rssBytes": 215568384,
+      "runtime": "cpu",
+      "provider": "cpu",
+      "providerTelemetry": {
+        "availableProviders": [
+          {
+            "name": "cpu",
+            "bundled": true
+          },
+          {
+            "name": "webgpu",
+            "bundled": true
+          },
+          {
+            "name": "cuda",
+            "bundled": false
+          },
+          {
+            "name": "tensorrt",
+            "bundled": false
+          }
+        ],
+        "selectedProvider": "cpu",
+        "fallbackProvider": "cpu",
+        "fallbackReason": "cuda_unavailable_or_not_bundled"
+      },
+      "framesDropped": 0,
+      "queueDepth": 0
+    },
+    {
+      "streams": 2,
+      "frames": 6,
+      "detections": 0,
+      "wallClockMs": 2922.8671400000003,
+      "aggregateFps": 2.0527789025675656,
+      "averageInferenceMs": 517.5786223333334,
+      "p95InferenceMs": 837.6172640000004,
+      "cpuPercent": 77.57233650152614,
+      "rssBytes": 453332992,
+      "runtime": "cpu",
+      "provider": "cpu",
+      "providerTelemetry": {
+        "availableProviders": [
+          {
+            "name": "cpu",
+            "bundled": true
+          },
+          {
+            "name": "webgpu",
+            "bundled": true
+          },
+          {
+            "name": "cuda",
+            "bundled": false
+          },
+          {
+            "name": "tensorrt",
+            "bundled": false
+          }
+        ],
+        "selectedProvider": "cpu",
+        "fallbackProvider": "cpu",
+        "fallbackReason": "cuda_unavailable_or_not_bundled"
+      },
+      "framesDropped": 0,
+      "queueDepth": 0
+    },
+    {
+      "streams": 4,
+      "frames": 12,
+      "detections": 0,
+      "wallClockMs": 6843.7196349999995,
+      "aggregateFps": 1.7534324373298207,
+      "averageInferenceMs": 1443.0829342499994,
+      "p95InferenceMs": 2369.6607879999992,
+      "cpuPercent": 80.36225610226947,
+      "rssBytes": 755175424,
+      "runtime": "cpu",
+      "provider": "cpu",
+      "providerTelemetry": {
+        "availableProviders": [
+          {
+            "name": "cpu",
+            "bundled": true
+          },
+          {
+            "name": "webgpu",
+            "bundled": true
+          },
+          {
+            "name": "cuda",
+            "bundled": false
+          },
+          {
+            "name": "tensorrt",
+            "bundled": false
+          }
+        ],
+        "selectedProvider": "cpu",
+        "fallbackProvider": "cpu",
+        "fallbackReason": "cuda_unavailable_or_not_bundled"
+      },
+      "framesDropped": 0,
+      "queueDepth": 0
+    }
+  ],
+  "limitations": [
+    "Synthetic flat frames measure runtime overhead only; they do not represent scene complexity or accuracy.",
+    "CPU percentage is process CPU time normalized by logical CPU count, not a host-wide utilization guarantee.",
+    "The workload uses retained-frame-like bytes and one local process; RTSP decode, storage and UI latency are excluded."
+  ],
+  "promotion": {
+    "state": "registered",
+    "eligible": false
+  }
+}

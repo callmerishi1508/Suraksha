@@ -1,0 +1,99 @@
+{
+  "reportId": "operator-ux-validation-v1",
+  "status": "visual_walkthrough_completed_repeat_blocked",
+  "validationRun": "real-api-validation-1791820023200",
+  "passed": [
+    "login",
+    "site and source selection through API",
+    "real public video capture",
+    "semantic detection and tracking",
+    "situation and incident creation",
+    "WHY payload",
+    "human review",
+    "evidence references",
+    "audit retrieval",
+    "visual browser walkthrough receipt from real-api-validation-1791533693927",
+    "authorized suppression explanation",
+    "ambiguous-access review explanation"
+  ],
+  "walkthrough": [
+    { "step": "LOGIN", "status": "passed_api", "evidence": "Proxy login returned HTTP 200." },
+    { "step": "SITE", "status": "passed_api", "evidence": "Validation site created and scoped." },
+    {
+      "step": "CAMERA",
+      "status": "passed_api",
+      "evidence": "Public clip source registered and capture API accepted 18 frames."
+    },
+    {
+      "step": "ANALYSIS",
+      "status": "passed_api",
+      "evidence": "Semantic analysis completed through persisted API."
+    },
+    {
+      "step": "DETECTIONS",
+      "status": "passed_persisted",
+      "evidence": "Semantic detections persisted and returned in run detail."
+    },
+    {
+      "step": "TRACKS",
+      "status": "passed_persisted",
+      "evidence": "Track payload and trajectory persisted."
+    },
+    {
+      "step": "EVENTS",
+      "status": "passed_persisted",
+      "evidence": "Zone and access-correlation events persisted."
+    },
+    {
+      "step": "INCIDENT",
+      "status": "passed_persisted",
+      "evidence": "No-match situation retrieved as incident."
+    },
+    {
+      "step": "WHY",
+      "status": "passed_persisted",
+      "evidence": "Facts, inferences and interpretation returned."
+    },
+    {
+      "step": "REVIEW",
+      "status": "passed_persisted",
+      "evidence": "Acknowledgment advanced review revision to 1."
+    },
+    {
+      "step": "INVESTIGATION",
+      "status": "passed_persisted",
+      "evidence": "Incident returned track, related events and evidence."
+    },
+    {
+      "step": "EVIDENCE",
+      "status": "passed_persisted",
+      "evidence": "18 supporting evidence references returned."
+    },
+    {
+      "step": "AUDIT",
+      "status": "passed_persisted",
+      "evidence": "Analysis/review audit entries confirmed."
+    },
+    {
+      "step": "VISUAL_BROWSER",
+      "status": "passed_previous_run_repeat_blocked",
+      "evidence": "The recorded browser walkthrough completed all requested surfaces in operator-walkthrough-real-video-v1.json; the strengthened repeat against the newest database could not launch Chromium because libnspr4.so is unavailable in the current WSL image."
+    }
+  ],
+  "uiAvailability": {
+    "validationUi": "http://127.0.0.1:5174/",
+    "httpServed": true,
+    "proxyLoginStatus": 200,
+    "browserVisualAutomation": "previous_run_passed_current_repeat_blocked",
+    "browserCommand": "npm run test:browser",
+    "browserResult": "Previous real-video walkthrough launched Chromium and captured all requested surfaces; current repeat failed before page launch because libnspr4.so is unavailable.",
+    "screenshots": "operator-walkthrough-real-video-v1 screenshots captured in the prior successful run"
+  },
+  "remaining": [
+    "keyboard workflow measurement",
+    "keyboard workflow measurement",
+    "live RTSP video-first operator validation",
+    "command-center navigation beyond the current Analysis Lab"
+  ],
+  "interpretation": "The persisted single-camera workflow and one visual browser walkthrough are proven; repeat validation, keyboard workflow and RTSP video-first acceptance remain incomplete."
+}

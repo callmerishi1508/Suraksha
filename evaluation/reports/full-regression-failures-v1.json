@@ -1,0 +1,78 @@
+{
+  "reportId": "full-regression-failures-v1",
+  "sourceReport": "evaluation/reports/full-regression-v1.json",
+  "comparison": {
+    "previousRecorded": "294 tests / 265 passed / 22 failed / 7 skipped under Node 24/Linux",
+    "currentRecorded": "294 tests / 274 passed / 13 failed / 7 skipped under Node 24/Linux; nine decoder-dependent failures resolved"
+  },
+  "failures": [
+    {
+      "name": "offline backup/restore preserves measured runs, review revisions and PNGs while revoking authority",
+      "group": "windows_publication_backup_recovery",
+      "classification": "blocked_by_environment"
+    },
+    {
+      "name": "API startup holds the installation lock until close; backup then succeeds offline",
+      "group": "windows_publication_backup_recovery",
+      "classification": "blocked_by_environment"
+    },
+    {
+      "name": "offline round trip preserves accounts/reports/closed frames and expiry, invalidates sessions and feed credentials, and never changes source",
+      "group": "windows_publication_backup_recovery",
+      "classification": "blocked_by_environment"
+    },
+    {
+      "name": "built-in SQLite snapshot includes uncheckpointed WAL without changing source DB or WAL",
+      "group": "windows_publication_backup_recovery",
+      "classification": "blocked_by_environment"
+    },
+    {
+      "name": "backup and restore reject missing, tampered, corrupt, unexpected, traversal and malformed inputs",
+      "group": "windows_publication_backup_recovery",
+      "classification": "blocked_by_environment"
+    },
+    {
+      "name": "existing files, nonempty directories and empty directories are never overwritten",
+      "group": "windows_publication_backup_recovery",
+      "classification": "blocked_by_environment"
+    },
+    {
+      "name": "Windows publication refuses an empty target created after initial destination validation",
+      "group": "windows_publication_backup_recovery",
+      "classification": "blocked_by_environment"
+    },
+    {
+      "name": "symlink/junction media, backup roots and destination ancestors are rejected without traversal",
+      "group": "windows_publication_backup_recovery",
+      "classification": "blocked_by_environment"
+    },
+    {
+      "name": "backup, setup and API entry points refuse a busy lock before opening a database or port",
+      "group": "windows_publication_backup_recovery",
+      "classification": "blocked_by_environment"
+    },
+    {
+      "name": "source schema refusal never migrates, hard links cannot bypass ownership, and journal recovery is never attempted",
+      "group": "windows_publication_backup_recovery",
+      "classification": "blocked_by_environment"
+    },
+    {
+      "name": "CLI strict arguments, backup/restore success, sanitized failures, and setup preflight do not expose secrets",
+      "group": "windows_publication_backup_recovery",
+      "classification": "blocked_by_environment"
+    },
+    {
+      "name": "empty installation without media can round trip, and open captures retain state for startup recovery",
+      "group": "windows_publication_backup_recovery",
+      "classification": "blocked_by_environment"
+    },
+    {
+      "name": "offline network-sample recovery preserves provenance/media and never reconnects a source",
+      "group": "windows_publication_backup_recovery",
+      "classification": "blocked_by_environment"
+    }
+  ],
+  "newSemanticRegressionNames": [],
+  "resolvedPreviousFailureCount": 9,
+  "requiredRecheck": "Run the same suite on Windows Node 24 with approved project-local Windows FFmpeg/MediaMTX/Electron/publication tooling."
+}

@@ -1,0 +1,151 @@
+{
+  "id": "commons-real-video-v1",
+  "version": "1.0.0",
+  "title": "Wikimedia Commons real-video semantic keyframe set",
+  "kind": "public_benchmark",
+  "license": "Per-clip Creative Commons licenses recorded in each clip entry",
+  "provenance": "Downloaded from Wikimedia Commons original-file URLs on 2026-10-06 for local evaluation; no customer or government footage.",
+  "groundTruthDefinition": "Manual normalized bounding boxes and track references on selected keyframes only. Unannotated frames are excluded from accuracy metrics but remain in runtime/tracking workflow runs.",
+  "classes": ["person", "vehicle"],
+  "clips": [
+    {
+      "id": "nikon-d300s-test-video-01",
+      "mediaPath": ".local/evaluation/media/nikon-d300s-test-video-01.ogv",
+      "mediaSha256": "63fe68df98fe0db202c612b24cd4c1f54ecbc5a0b6fd0354ca46353b00f531fe",
+      "source": "https://commons.wikimedia.org/wiki/File:Nikon_D300s_Test_Video_01.ogv",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/0/05/Nikon_D300s_Test_Video_01.ogv",
+      "license": "CC BY-SA 3.0",
+      "author": "ShakataGaNai",
+      "scenario": ["outdoor", "multiple_people", "vehicle", "bright_light"],
+      "annotationFrames": ["frame-001"],
+      "groundTruth": [
+        {
+          "frameId": "frame-001",
+          "trackId": "P-NIKON-01",
+          "category": "person",
+          "bbox": { "x": 0.28, "y": 0.31, "width": 0.08, "height": 0.38 }
+        },
+        {
+          "frameId": "frame-001",
+          "trackId": "P-NIKON-02",
+          "category": "person",
+          "bbox": { "x": 0.49, "y": 0.19, "width": 0.1, "height": 0.45 }
+        }
+      ]
+    },
+    {
+      "id": "el-saladillo-maracaibo",
+      "mediaPath": ".local/evaluation/media/el-saladillo-maracaibo.ogv",
+      "mediaSha256": "ffa021c85ab4bf392ba41049aae6f2346e2fc7bdfac29ac11cca7f10021ec21b",
+      "source": "https://commons.wikimedia.org/wiki/File:El_Saladillo_de_Maracaibo_calle_Carabobo.ogv",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/d/d1/El_Saladillo_de_Maracaibo_calle_Carabobo.ogv",
+      "license": "CC0",
+      "author": "Wilfredor",
+      "scenario": ["outdoor", "sparse", "bright_light", "frame_entry_exit"],
+      "annotationFrames": ["frame-010"],
+      "groundTruth": [
+        {
+          "frameId": "frame-010",
+          "trackId": "P-SALADILLO-01",
+          "category": "person",
+          "bbox": { "x": 0.47, "y": 0.14, "width": 0.21, "height": 0.46 }
+        }
+      ]
+    },
+    {
+      "id": "praha-flood-traffic",
+      "mediaPath": ".local/evaluation/media/praha-flood-traffic.ogv",
+      "mediaSha256": "8bbc5fcb12daf7f01e74adf97147e37e320e6b31588d3f03912049be5f4a2271",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha,_doprava_p%C5%99i_povodni_2013_(002).ogv",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Praha%2C_doprava_p%C5%99i_povodni_2013_%28002%29.ogv",
+      "license": "CC BY-SA 3.0",
+      "author": "Juandev",
+      "scenario": ["outdoor", "multiple_people", "crowded", "vehicle", "camera_angle"],
+      "annotationFrames": ["frame-001"],
+      "groundTruth": [
+        {
+          "frameId": "frame-001",
+          "trackId": "P-PRAHA-01",
+          "category": "person",
+          "bbox": { "x": 0.09, "y": 0.56, "width": 0.06, "height": 0.16 }
+        },
+        {
+          "frameId": "frame-001",
+          "trackId": "P-PRAHA-02",
+          "category": "person",
+          "bbox": { "x": 0.25, "y": 0.53, "width": 0.06, "height": 0.14 }
+        },
+        {
+          "frameId": "frame-001",
+          "trackId": "P-PRAHA-03",
+          "category": "person",
+          "bbox": { "x": 0.49, "y": 0.53, "width": 0.06, "height": 0.13 }
+        },
+        {
+          "frameId": "frame-001",
+          "trackId": "P-PRAHA-04",
+          "category": "person",
+          "bbox": { "x": 0.55, "y": 0.54, "width": 0.04, "height": 0.1 }
+        },
+        {
+          "frameId": "frame-001",
+          "trackId": "vehicle",
+          "category": "vehicle",
+          "bbox": { "x": 0.0, "y": 0.52, "width": 0.12, "height": 0.16 }
+        }
+      ]
+    },
+    {
+      "id": "hong-kong-pasejo",
+      "mediaPath": ".local/evaluation/media/hong-kong-pasejo.webm",
+      "mediaSha256": "5d15fffccf4ffbc95c8a1a56f7a7f83373bdfee162118192e38e9cb4b82da894",
+      "source": "https://commons.wikimedia.org/wiki/File:Pasejo_en_Hong_Kong_Island_(2014).webm",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Pasejo_en_Hong_Kong_Island_%282014%29.webm",
+      "license": "CC BY-SA 4.0",
+      "author": "RG72",
+      "scenario": ["indoor", "sparse", "portrait_camera"],
+      "annotationFrames": [],
+      "groundTruth": [],
+      "expectedValidation": "blocked_by_input_dimensions",
+      "failureAnalysis": {
+        "status": "confirmed",
+        "category": "unsupported_input_dimensions",
+        "layer": "bounded_input_validation",
+        "rootCause": "The decoded PNG width or height exceeds the current 1280-pixel bounded frame contract before model inference.",
+        "operatorOutcome": "The clip fails closed with no detections, events, situations or evidence committed.",
+        "nextMeasurement": "Run a separately labeled resize-to-1280 comparison; do not silently resize the control baseline."
+      }
+    },
+    {
+      "id": "walking-in-sands",
+      "mediaPath": ".local/evaluation/media/walking-in-sands.webm",
+      "mediaSha256": "f0d21f5f6e085cb8f613b02803b99c4b01a2d002300872760df2a8d5580114ef",
+      "source": "https://commons.wikimedia.org/wiki/File:Walking_in_the_sands.webm",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/3/30/Walking_in_the_sands.webm",
+      "license": "CC BY 3.0",
+      "author": "sgu18ify",
+      "scenario": ["outdoor", "sparse", "bright_light", "stationary_people"],
+      "annotationFrames": ["frame-001", "frame-010", "frame-018"],
+      "groundTruth": [
+        {
+          "frameId": "frame-001",
+          "trackId": "P-SANDS-01",
+          "category": "person",
+          "bbox": { "x": 0.48, "y": 0.19, "width": 0.13, "height": 0.77 }
+        },
+        {
+          "frameId": "frame-010",
+          "trackId": "P-SANDS-01",
+          "category": "person",
+          "bbox": { "x": 0.34, "y": 0.41, "width": 0.08, "height": 0.46 }
+        },
+        {
+          "frameId": "frame-018",
+          "trackId": "P-SANDS-01",
+          "category": "person",
+          "bbox": { "x": 0.31, "y": 0.37, "width": 0.09, "height": 0.44 }
+        }
+      ]
+    }
+  ]
+}

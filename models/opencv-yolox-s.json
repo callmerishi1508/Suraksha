@@ -1,0 +1,34 @@
+{
+  "providerId": "opencv-zoo",
+  "modelId": "yolox-s-coco",
+  "version": "2022nov",
+  "status": "registered",
+  "artifactSha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+  "artifactBytes": 35858002,
+  "artifactPath": ".local/models/opencv-yolox/object_detection_yolox_2022nov.onnx",
+  "source": "https://github.com/opencv/opencv_zoo/tree/main/models/object_detection_yolox",
+  "download": "https://media.githubusercontent.com/media/opencv/opencv_zoo/main/models/object_detection_yolox/object_detection_yolox_2022nov.onnx",
+  "license": {
+    "name": "Apache-2.0",
+    "source": "https://raw.githubusercontent.com/opencv/opencv_zoo/main/models/object_detection_yolox/LICENSE",
+    "evidenceRef": "docs/MODEL_PROVENANCE.md",
+    "reviewStatus": "cleared"
+  },
+  "classes": ["person", "vehicle", "backpack", "bottle", "laptop", "phone", "book"],
+  "canonicalMappings": {
+    "vehicle": ["car", "motorcycle", "bus", "train", "truck"],
+    "phone": ["cell phone"]
+  },
+  "defaultThresholds": {
+    "confidence": 0.35,
+    "nmsIoU": 0.5,
+    "zoneDwellMs": 5000,
+    "accessCorrelationMs": 5000
+  },
+  "limitations": [
+    "COCO-trained detector; local scenes, lighting and camera angles are not represented by this record.",
+    "The published COCO result is a model benchmark, not a site-specific accuracy claim.",
+    "No identity, intent, threat or criminality inference is produced.",
+    "Small objects such as phones, books and backpacks require representative local evaluation before operational promotion."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "reportId": "stability-drift-investigation-v1",
+  "generatedAt": "2026-10-13T03:42:11Z",
+  "status": "equivalent_node24_repeats_completed_rtsp_database_pending",
+  "currentEnvironment": {
+    "platform": "WSL2 Linux",
+    "node": "v24.21.0",
+    "modelArtifact": "present",
+    "browserOrBuildConcurrentWork": "not part of the next controlled run"
+  },
+  "historicalEvidence": [
+    "evaluation/reports/long-run-stability-original.json",
+    "evaluation/reports/long-run-stability-v1.json"
+  ],
+  "controlledReceipts": [
+    {
+      "path": "evaluation/reports/long-run-stability-node24-isolated-1.json",
+      "status": "completed_with_observed_drift",
+      "rssGrowthMiB": 79.3,
+      "latencyDriftMs": -555.8,
+      "peakRssMiB": 321.0,
+      "firstLatencyMs": 924.8,
+      "lastLatencyMs": 369.0
+    },
+    {
+      "path": "evaluation/reports/long-run-stability-node24-isolated-2.json",
+      "status": "completed_with_observed_drift",
+      "rssGrowthMiB": 51.3,
+      "latencyDriftMs": 76.9,
+      "peakRssMiB": 327.4,
+      "firstLatencyMs": 268.4,
+      "lastLatencyMs": 345.2
+    }
+  ],
+  "observedFindings": [
+    "The historical direct-engine runs are dominated by model inference time, not orchestration time.",
+    "JS heap growth is much smaller than RSS movement; native ONNX/runtime allocation or warm-up behavior remains a plausible source, not a confirmed root cause.",
+    "The two new profiles use Node 24 and isolated 30-minute direct-engine runs, but their RSS/latency behavior is not identical enough to establish a bounded stability rule.",
+    "The first-iteration latency includes model/runtime warm-up and is not a reliable steady-state baseline; this explains the direction difference in latency drift but does not explain RSS growth.",
+    "RTSP decoder, database/WAL, storage and reconnect behavior were not measured by either direct-engine run."
+  ],
+  "requiredRuns": [
+    "NODE_OPTIONS='' SEMANTIC_STABILITY_DURATION_MS=1800000 node scripts/benchmark-semantic-stability.mjs evaluation/reports/long-run-stability-node24-isolated-1.json",
+    "NODE_OPTIONS='' SEMANTIC_STABILITY_DURATION_MS=1800000 node scripts/benchmark-semantic-stability.mjs evaluation/reports/long-run-stability-node24-isolated-2.json"
+  ],
+  "decision": "Remain YELLOW. Equivalent direct repeats are complete but do not explain or bound RSS/native allocation behavior; do not declare stability or redesign the architecture until the supported RTSP/database/reconnect measurements exist.",
+  "promotionState": "registered"
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "planId": "authorized-representative-v1",
+  "version": "1.0.0",
+  "status": "intake_pending",
+  "datasetKind": "authorized_local",
+  "purpose": "Versioned representative local semantic evaluation set; not a production dataset and not a promotion result until all gates are complete.",
+  "provenanceRequirements": [
+    "Record consent or license basis for every source asset.",
+    "Record capture owner, capture date, camera/source identifier and permitted use.",
+    "Record immutable media SHA-256 and derived-frame SHA-256 values.",
+    "Keep raw authorized media outside the repository and retain only controlled local references where policy requires.",
+    "Do not include identity data, face galleries or unauthorized personal footage."
+  ],
+  "scenarioCatalog": {
+    "id": "authorized-representative-scenarios",
+    "version": "1.0.0"
+  },
+  "scenarioCoverage": [
+    { "id": "indoor", "status": "not_run" },
+    { "id": "outdoor", "status": "not_run" },
+    { "id": "single_person", "status": "not_run" },
+    { "id": "multi_person", "status": "not_run" },
+    { "id": "crowded", "status": "not_run" },
+    { "id": "occluded", "status": "not_run" },
+    { "id": "low_light", "status": "not_run" },
+    { "id": "small_distant_subjects", "status": "not_run" },
+    { "id": "camera_angle_variation", "status": "not_run" },
+    { "id": "motion_blur", "status": "not_run" },
+    { "id": "long_sequence", "status": "not_run" },
+    { "id": "object_scene", "status": "not_run" },
+    { "id": "zone_entry_exit", "status": "not_run" },
+    { "id": "authorized_suppression", "status": "not_run" },
+    { "id": "no_authorization_review", "status": "not_run" },
+    { "id": "ambiguous_authorization", "status": "not_run" }
+  ],
+  "requiredClasses": ["person", "vehicle", "backpack", "book", "bottle", "laptop", "phone"],
+  "annotationSchema": {
+    "frame": ["frameId", "sequence", "timestamp", "mediaSha256", "width", "height"],
+    "detection": ["category", "bboxNormalized", "visibility", "occluded", "truncated", "ignore"],
+    "tracking": ["groundTruthTrackId", "trackStart", "trackEnd", "occlusionSpans", "recoverySpans"],
+    "event": ["zoneEntry", "zoneExit", "dwellInterval", "accessEventReference", "reviewLabel"],
+    "quality": [
+      "annotator",
+      "reviewer",
+      "reviewedAt",
+      "disagreement",
+      "adjudicationNote",
+      "finalManifestSha256"
+    ]
+  },
+  "authorizationRequirements": [
+    "Every asset references a hash-verified authorization record.",
+    "The record explicitly permits evaluation, annotation, derivative generation, model inference and tracking.",
+    "The record contains a retention deadline, deletion contact and cleared privacy review."
+  ],
+  "coverageAcceptance": [
+    "Every listed scenario has an explicit status; missing scenarios are not treated as passes.",
+    "Sequences are long enough to contain entry, movement, occlusion or recovery behavior where the scenario requires it.",
+    "Multi-person sequences contain stable ground-truth IDs and reviewed identity continuity.",
+    "Object scenes contain reviewed labels for supported object classes when visible.",
+    "Sampling depth is increased until scenario errors and annotation uncertainty are characterized; no arbitrary frame-count target substitutes for coverage.",
+    "A second run or adjudication sample is used to detect annotation disagreement before model conclusions are made."
+  ],
+  "evaluationOutputs": [
+    "Per-class precision, recall, IoU and mAP.",
+    "Confidence calibration and raw model-confidence distributions.",
+    "HOTA, IDF1, ID switches, fragmentation, track loss and recovery.",
+    "FPS, latency percentiles, CPU, RAM, queue depth and dropped frames.",
+    "Ranked error taxonomy with representative frame references.",
+    "Separate RTSP and long-run stability reports.",
+    "Baseline/change/re-run comparison for every evidence-backed pipeline modification."
+  ],
+  "promotionState": "registered",
+  "promotionBlockers": [
+    "No authorized representative media registered yet.",
+    "Annotation depth and scenario coverage are incomplete.",
+    "HOTA and real multi-person tracking evidence are incomplete.",
+    "RTSP, long-run, Windows and full failure-gate validation are incomplete."
+  ]
+}

@@ -1,0 +1,226 @@
+.prototype-grid {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.prototype-grid > aside {
+  position: sticky;
+  top: 20px;
+}
+.prototype-workspace .section-tabs {
+  flex-wrap: wrap;
+}
+.prototype-workspace .section-tabs [aria-current='page'] {
+  color: var(--text);
+  border-bottom: 2px solid var(--accent);
+}
+.analysis-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.analysis-facts dt {
+  font: 9px var(--mono);
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  margin-bottom: 7px;
+}
+.analysis-facts dd {
+  margin: 0;
+  color: var(--secondary);
+  font-size: 12px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.analysis-zone-fields {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  border: 1px solid var(--line);
+  padding: 14px;
+}
+.analysis-zone-fields legend {
+  color: var(--muted);
+  font-size: 11px;
+  padding: 0 6px;
+}
+.analysis-frame-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 13px 0;
+}
+.analysis-frame-choices .button {
+  font-size: 10px;
+  min-height: 30px;
+  padding: 6px 9px;
+}
+.analysis-frame-choices [aria-pressed='true'] {
+  border-color: var(--accent);
+  color: var(--text);
+  background: var(--raised);
+}
+.analysis-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: #060b0f;
+}
+.analysis-frame .saved-frame-view {
+  height: 100%;
+  min-height: 0;
+  aspect-ratio: 16/9;
+}
+.analysis-frame .saved-frame-view img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+.analysis-zone {
+  position: absolute;
+  border: 2px dashed #bad2df;
+  pointer-events: none;
+  box-shadow: 0 0 0 1px #061019 inset;
+}
+.semantic-detection {
+  position: absolute;
+  border: 2px solid #8ee6ba;
+  pointer-events: none;
+  box-shadow: 0 0 0 1px #061019 inset;
+}
+.semantic-detection span {
+  position: absolute;
+  left: -2px;
+  top: -20px;
+  white-space: nowrap;
+  padding: 3px 5px;
+  color: #061019;
+  background: #8ee6ba;
+  font: 9px var(--mono);
+}
+.semantic-trajectory {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.semantic-trajectory polyline {
+  fill: none;
+  stroke: #f3c969;
+  stroke-width: 0.8;
+  vector-effect: non-scaling-stroke;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.analysis-hash {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 10px;
+  color: var(--muted);
+  padding: 14px 0;
+}
+.analysis-hash code {
+  font: 9px var(--mono);
+  overflow-wrap: anywhere;
+  color: var(--secondary);
+}
+.analysis-explanation {
+  color: var(--secondary);
+  font-size: 12px;
+  line-height: 1.9;
+  margin-bottom: 12px;
+}
+.analysis-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10px;
+  text-align: left;
+}
+.analysis-table th,
+.analysis-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.analysis-table th {
+  color: var(--muted);
+  font: 9px var(--mono);
+}
+.analysis-table td {
+  color: var(--secondary);
+}
+.analysis-limitations {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.9;
+  padding-left: 18px;
+}
+.analysis-bundle {
+  width: 100%;
+  min-height: 350px;
+  font: 10px var(--mono);
+  margin-top: 15px;
+  padding: 14px;
+  color: var(--secondary);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  resize: vertical;
+}
+.prototype-grid > .page-stack {
+  min-width: 0;
+}
+.prototype-workspace > .notice.info {
+  color: var(--secondary);
+  background: var(--surface);
+  border-color: var(--line);
+}
+.prototype-workspace .table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.prototype-workspace .field-help,
+.modal .field-help {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+.modal .check-field {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.modal .check-field input {
+  width: 16px;
+  min-width: 16px;
+  margin-top: 3px;
+}
+@media (max-width: 1100px) {
+  .prototype-grid {
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 13px;
+  }
+  .analysis-facts {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .prototype-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .prototype-grid > aside {
+    position: static;
+  }
+  .analysis-zone-fields {
+    grid-template-columns: 1fr 1fr;
+  }
+  .analysis-table {
+    min-width: 570px;
+  }
+}
